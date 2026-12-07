@@ -1,0 +1,28 @@
+{
+  "dataset": "exchange_rate",
+  "horizon": 720,
+  "mse": 0.8976627088738857,
+  "mae": 0.7250791981677591,
+  "test_windows": 798,
+  "best_epoch": 1,
+  "validation": [
+    3.576610803604126,
+    3.9286816120147705,
+    4.1991753578186035,
+    4.021292686462402
+  ],
+  "seconds": 2.1,
+  "peak_mib": 32.35,
+  "config": {
+    "seq_len": 336,
+    "pred_len": 720,
+    "enc_in": 8,
+    "individual": false,
+    "data": "custom",
+    "file": "exchange_rate.csv",
+    "batch": 32,
+    "learning_rate": 0.0005,
+    "lradj": "type1"
+  },
+  "seed": 2021
+}

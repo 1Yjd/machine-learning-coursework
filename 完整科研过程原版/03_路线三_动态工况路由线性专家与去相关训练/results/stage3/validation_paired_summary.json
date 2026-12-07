@@ -1,0 +1,4543 @@
+{
+  "split": "validation_only",
+  "matrix_complete_36_each": true,
+  "counts": {
+    "v0_mse": 36,
+    "r3_mse": 36,
+    "dlinear_s11": 36,
+    "r3_s11": 36
+  },
+  "interpretation": "Positive paired improvement means lower error. Settings are equally weighted; overlapping windows are not independent replicates.",
+  "matrix_comparisons": {
+    "architecture_under_mse": {
+      "matched_settings": 36,
+      "cases": [
+        "electricity_192",
+        "electricity_336",
+        "electricity_720",
+        "electricity_96",
+        "etth1_192",
+        "etth1_336",
+        "etth1_720",
+        "etth1_96",
+        "etth2_192",
+        "etth2_336",
+        "etth2_720",
+        "etth2_96",
+        "ettm1_192",
+        "ettm1_336",
+        "ettm1_720",
+        "ettm1_96",
+        "ettm2_192",
+        "ettm2_336",
+        "ettm2_720",
+        "ettm2_96",
+        "exchange_rate_192",
+        "exchange_rate_336",
+        "exchange_rate_720",
+        "exchange_rate_96",
+        "ili_24",
+        "ili_36",
+        "ili_48",
+        "ili_60",
+        "traffic_192",
+        "traffic_336",
+        "traffic_720",
+        "traffic_96",
+        "weather_192",
+        "weather_336",
+        "weather_720",
+        "weather_96"
+      ],
+      "MSE": {
+        "mean_relative_improvement_percent": 0.5801363597975842,
+        "median_relative_improvement_percent": 0.674410758229993,
+        "improved": 19,
+        "degraded": 17,
+        "by_dataset": {
+          "electricity": 1.7296473001517128,
+          "etth1": -1.9618894104398987,
+          "etth2": -3.587980863256387,
+          "ettm1": 0.6541973768032727,
+          "ettm2": -1.0891208053141643,
+          "exchange_rate": 2.4878342552936132,
+          "ili": 8.572029065200448,
+          "traffic": -3.046774111695089,
+          "weather": 1.46328443143475
+        }
+      },
+      "MAE": {
+        "mean_relative_improvement_percent": 1.4923299435763926,
+        "median_relative_improvement_percent": 0.7702073526987874,
+        "improved": 23,
+        "degraded": 13,
+        "by_dataset": {
+          "electricity": 1.4590757094179063,
+          "etth1": -0.2797665162052543,
+          "etth2": -1.7825851771214651,
+          "ettm1": 0.7320605948206965,
+          "ettm2": -0.23254611416325954,
+          "exchange_rate": 0.9222340604099153,
+          "ili": 11.36655113367203,
+          "traffic": 0.3257455486425226,
+          "weather": 0.9202002527144426
+        }
+      },
+      "diff_mse": {
+        "mean_relative_improvement_percent": 7.477198467290504,
+        "median_relative_improvement_percent": 2.9167657435939187,
+        "improved": 25,
+        "degraded": 11,
+        "by_dataset": {
+          "electricity": 1.4525895527546155,
+          "etth1": 1.675721793529719,
+          "etth2": -12.231112054623829,
+          "ettm1": 4.609579868777017,
+          "ettm2": 1.1108971399497234,
+          "exchange_rate": 41.36098266190359,
+          "ili": 24.541224502214465,
+          "traffic": -0.7802024557791387,
+          "weather": 5.555105196888366
+        }
+      },
+      "high_complex_l1": {
+        "mean_relative_improvement_percent": 4.658951068011661,
+        "median_relative_improvement_percent": 2.021678097637203,
+        "improved": 30,
+        "degraded": 6,
+        "by_dataset": {
+          "electricity": 0.6128510961605466,
+          "etth1": 1.0782996116618175,
+          "etth2": -2.9472059587698385,
+          "ettm1": 2.535455544204085,
+          "ettm2": 1.0043101334578113,
+          "exchange_rate": 18.452984436634253,
+          "ili": 16.546629425341834,
+          "traffic": 0.19950022479836294,
+          "weather": 4.447735098616079
+        }
+      }
+    },
+    "DLinear_joint_vs_mse": {
+      "matched_settings": 36,
+      "cases": [
+        "electricity_192",
+        "electricity_336",
+        "electricity_720",
+        "electricity_96",
+        "etth1_192",
+        "etth1_336",
+        "etth1_720",
+        "etth1_96",
+        "etth2_192",
+        "etth2_336",
+        "etth2_720",
+        "etth2_96",
+        "ettm1_192",
+        "ettm1_336",
+        "ettm1_720",
+        "ettm1_96",
+        "ettm2_192",
+        "ettm2_336",
+        "ettm2_720",
+        "ettm2_96",
+        "exchange_rate_192",
+        "exchange_rate_336",
+        "exchange_rate_720",
+        "exchange_rate_96",
+        "ili_24",
+        "ili_36",
+        "ili_48",
+        "ili_60",
+        "traffic_192",
+        "traffic_336",
+        "traffic_720",
+        "traffic_96",
+        "weather_192",
+        "weather_336",
+        "weather_720",
+        "weather_96"
+      ],
+      "MSE": {
+        "mean_relative_improvement_percent": 0.40545317514773865,
+        "median_relative_improvement_percent": 0.10627066745353408,
+        "improved": 30,
+        "degraded": 6,
+        "by_dataset": {
+          "electricity": 0.06283452838479198,
+          "etth1": 0.04164957774016598,
+          "etth2": 0.1024195128767752,
+          "ettm1": 0.10803498790666333,
+          "ettm2": 0.1396441266663495,
+          "exchange_rate": 2.499759471207652,
+          "ili": 0.5538893608332207,
+          "traffic": 0.014666381950961815,
+          "weather": 0.12618062876306735
+        }
+      },
+      "MAE": {
+        "mean_relative_improvement_percent": 0.23874240274151123,
+        "median_relative_improvement_percent": 0.10039488736812707,
+        "improved": 30,
+        "degraded": 6,
+        "by_dataset": {
+          "electricity": 0.08134856046606853,
+          "etth1": 0.040268928129011394,
+          "etth2": 0.05954345007415929,
+          "ettm1": 0.09487285560386416,
+          "ettm2": 0.09090907968944961,
+          "exchange_rate": 1.0482985376214253,
+          "ili": 0.47032415566401753,
+          "traffic": 0.15334869113787786,
+          "weather": 0.10976736628772743
+        }
+      },
+      "diff_mse": {
+        "mean_relative_improvement_percent": 3.1367884953017,
+        "median_relative_improvement_percent": 0.4474923865162961,
+        "improved": 28,
+        "degraded": 8,
+        "by_dataset": {
+          "electricity": 0.3073796200839696,
+          "etth1": -1.081994254682503,
+          "etth2": 0.5266113643157183,
+          "ettm1": 2.9142955326856566,
+          "ettm2": -0.05880259335879212,
+          "exchange_rate": 19.186644017302378,
+          "ili": 4.105526979490054,
+          "traffic": 0.006617971486280738,
+          "weather": 2.3248178203925356
+        }
+      },
+      "high_complex_l1": {
+        "mean_relative_improvement_percent": 1.854726781958516,
+        "median_relative_improvement_percent": 0.3390407409631535,
+        "improved": 30,
+        "degraded": 6,
+        "by_dataset": {
+          "electricity": 0.22151104009366374,
+          "etth1": -0.6193913799121153,
+          "etth2": 0.3286924165767563,
+          "ettm1": 1.4712476594710062,
+          "ettm2": -0.06018431165562832,
+          "exchange_rate": 11.065687750843573,
+          "ili": 2.4784335571519547,
+          "traffic": 0.01532921543608845,
+          "weather": 1.7912150896213452
+        }
+      }
+    },
+    "A_bal_joint_vs_mse": {
+      "matched_settings": 36,
+      "cases": [
+        "electricity_192",
+        "electricity_336",
+        "electricity_720",
+        "electricity_96",
+        "etth1_192",
+        "etth1_336",
+        "etth1_720",
+        "etth1_96",
+        "etth2_192",
+        "etth2_336",
+        "etth2_720",
+        "etth2_96",
+        "ettm1_192",
+        "ettm1_336",
+        "ettm1_720",
+        "ettm1_96",
+        "ettm2_192",
+        "ettm2_336",
+        "ettm2_720",
+        "ettm2_96",
+        "exchange_rate_192",
+        "exchange_rate_336",
+        "exchange_rate_720",
+        "exchange_rate_96",
+        "ili_24",
+        "ili_36",
+        "ili_48",
+        "ili_60",
+        "traffic_192",
+        "traffic_336",
+        "traffic_720",
+        "traffic_96",
+        "weather_192",
+        "weather_336",
+        "weather_720",
+        "weather_96"
+      ],
+      "MSE": {
+        "mean_relative_improvement_percent": 0.1420983181640646,
+        "median_relative_improvement_percent": 0.0135579589690904,
+        "improved": 27,
+        "degraded": 9,
+        "by_dataset": {
+          "electricity": 0.009350085131587527,
+          "etth1": -0.07559805857388358,
+          "etth2": 1.2365496743256292,
+          "ettm1": 0.015422287296701365,
+          "ettm2": -0.053877964412507584,
+          "exchange_rate": 0.3052837310677542,
+          "ili": 0.1419378185640613,
+          "traffic": -0.30775946733997417,
+          "weather": 0.007576757417213087
+        }
+      },
+      "MAE": {
+        "mean_relative_improvement_percent": 0.2234133138813787,
+        "median_relative_improvement_percent": 0.07709448545538122,
+        "improved": 31,
+        "degraded": 5,
+        "by_dataset": {
+          "electricity": 0.050277611332072425,
+          "etth1": 0.024025007693476153,
+          "etth2": 0.8646440472888067,
+          "ettm1": 0.012081370384214862,
+          "ettm2": 0.07240843425352639,
+          "exchange_rate": 0.38479725637518836,
+          "ili": 0.4251776402977525,
+          "traffic": 0.1266444191528604,
+          "weather": 0.05066403815451037
+        }
+      },
+      "diff_mse": {
+        "mean_relative_improvement_percent": -0.3174007642530325,
+        "median_relative_improvement_percent": 0.012021832658082321,
+        "improved": 22,
+        "degraded": 14,
+        "by_dataset": {
+          "electricity": 0.005153064694063403,
+          "etth1": 0.13028252261147732,
+          "etth2": 3.492686984187421,
+          "ettm1": 0.01795995020738017,
+          "ettm2": -0.04788376549817175,
+          "exchange_rate": -6.284758717913893,
+          "ili": -0.17620106975882177,
+          "traffic": -0.06265472484095758,
+          "weather": 0.06880887803420999
+        }
+      },
+      "high_complex_l1": {
+        "mean_relative_improvement_percent": -0.3523441248290571,
+        "median_relative_improvement_percent": 0.014281635115820368,
+        "improved": 23,
+        "degraded": 13,
+        "by_dataset": {
+          "electricity": 0.02825255517002745,
+          "etth1": 0.0738363175506157,
+          "etth2": 0.530894330679671,
+          "ettm1": 0.015022333789668774,
+          "ettm2": -0.00028198002753332396,
+          "exchange_rate": -4.14407607123905,
+          "ili": 0.17291746299281097,
+          "traffic": 0.013194256230805723,
+          "weather": 0.1391436713914701
+        }
+      }
+    },
+    "A_bal_joint_vs_DLinear_joint": {
+      "matched_settings": 36,
+      "cases": [
+        "electricity_192",
+        "electricity_336",
+        "electricity_720",
+        "electricity_96",
+        "etth1_192",
+        "etth1_336",
+        "etth1_720",
+        "etth1_96",
+        "etth2_192",
+        "etth2_336",
+        "etth2_720",
+        "etth2_96",
+        "ettm1_192",
+        "ettm1_336",
+        "ettm1_720",
+        "ettm1_96",
+        "ettm2_192",
+        "ettm2_336",
+        "ettm2_720",
+        "ettm2_96",
+        "exchange_rate_192",
+        "exchange_rate_336",
+        "exchange_rate_720",
+        "exchange_rate_96",
+        "ili_24",
+        "ili_36",
+        "ili_48",
+        "ili_60",
+        "traffic_192",
+        "traffic_336",
+        "traffic_720",
+        "traffic_96",
+        "weather_192",
+        "weather_336",
+        "weather_720",
+        "weather_96"
+      ],
+      "MSE": {
+        "mean_relative_improvement_percent": 0.31278699606949606,
+        "median_relative_improvement_percent": 1.0690983796670384,
+        "improved": 19,
+        "degraded": 17,
+        "by_dataset": {
+          "electricity": 1.6771275534853858,
+          "etth1": -2.0814108885904155,
+          "etth2": -2.407621277592814,
+          "ettm1": 0.5625320458028021,
+          "ettm2": -1.2730200106699425,
+          "exchange_rate": 0.18211453487167706,
+          "ili": 8.19127557475901,
+          "traffic": -3.3820446007453597,
+          "weather": 1.3461300333051207
+        }
+      },
+      "MAE": {
+        "mean_relative_improvement_percent": 1.472356256303432,
+        "median_relative_improvement_percent": 0.7884160552947606,
+        "improved": 23,
+        "degraded": 13,
+        "by_dataset": {
+          "electricity": 1.4284545406183125,
+          "etth1": -0.2947969910931769,
+          "etth2": -0.9624732764488636,
+          "ettm1": 0.6499081621809788,
+          "ettm2": -0.252301291901752,
+          "exchange_rate": 0.20066755028586558,
+          "ili": 11.321091715052436,
+          "traffic": 0.29908043788235417,
+          "weather": 0.8615754601547343
+        }
+      },
+      "diff_mse": {
+        "mean_relative_improvement_percent": 5.274944525269046,
+        "median_relative_improvement_percent": 1.441612585231855,
+        "improved": 24,
+        "degraded": 12,
+        "by_dataset": {
+          "electricity": 1.1540330614474708,
+          "etth1": 2.8448062495533524,
+          "etth2": -8.797428626129427,
+          "ettm1": 1.7648709692175109,
+          "ettm2": 1.1185274533955485,
+          "exchange_rate": 25.374087044331638,
+          "ili": 21.463789584830952,
+          "traffic": -0.8501428092611729,
+          "weather": 3.4019578000355377
+        }
+      },
+      "high_complex_l1": {
+        "mean_relative_improvement_percent": 2.688205007361891,
+        "median_relative_improvement_percent": 1.1275526090418764,
+        "improved": 29,
+        "degraded": 7,
+        "by_dataset": {
+          "electricity": 0.42042727646686706,
+          "etth1": 1.7557792225940283,
+          "etth2": -2.7356225351391483,
+          "ettm1": 1.0951074808170647,
+          "ettm2": 1.0608494851131218,
+          "exchange_rate": 4.927815795642998,
+          "ili": 14.623433127334412,
+          "traffic": 0.19737647796998492,
+          "weather": 2.848678735457691
+        }
+      }
+    },
+    "A_bal_joint_vs_DLinear_mse": {
+      "matched_settings": 36,
+      "cases": [
+        "electricity_192",
+        "electricity_336",
+        "electricity_720",
+        "electricity_96",
+        "etth1_192",
+        "etth1_336",
+        "etth1_720",
+        "etth1_96",
+        "etth2_192",
+        "etth2_336",
+        "etth2_720",
+        "etth2_96",
+        "ettm1_192",
+        "ettm1_336",
+        "ettm1_720",
+        "ettm1_96",
+        "ettm2_192",
+        "ettm2_336",
+        "ettm2_720",
+        "ettm2_96",
+        "exchange_rate_192",
+        "exchange_rate_336",
+        "exchange_rate_720",
+        "exchange_rate_96",
+        "ili_24",
+        "ili_36",
+        "ili_48",
+        "ili_60",
+        "traffic_192",
+        "traffic_336",
+        "traffic_720",
+        "traffic_96",
+        "weather_192",
+        "weather_336",
+        "weather_720",
+        "weather_96"
+      ],
+      "MSE": {
+        "mean_relative_improvement_percent": 0.7279928725525178,
+        "median_relative_improvement_percent": 1.181773546026188,
+        "improved": 19,
+        "degraded": 17,
+        "by_dataset": {
+          "electricity": 1.738849956206237,
+          "etth1": -2.0384751530040877,
+          "etth2": -2.2993921341983468,
+          "ettm1": 0.6695165534946701,
+          "ettm2": -1.1279457829124095,
+          "exchange_rate": 2.800451849344876,
+          "ili": 8.705024501847417,
+          "traffic": -3.366884799327879,
+          "weather": 1.4707908615221839
+        }
+      },
+      "MAE": {
+        "mean_relative_improvement_percent": 1.7116279801330045,
+        "median_relative_improvement_percent": 0.8863267153007115,
+        "improved": 25,
+        "degraded": 11,
+        "by_dataset": {
+          "electricity": 1.5086394985997842,
+          "etth1": -0.2546235852429163,
+          "etth2": -0.9011327684797593,
+          "ettm1": 0.7440135622020977,
+          "ettm2": -0.15878734808229822,
+          "exchange_rate": 1.3034669804404708,
+          "ili": 11.740750235486152,
+          "traffic": 0.4520026176998926,
+          "weather": 0.9703226285736166
+        }
+      },
+      "diff_mse": {
+        "mean_relative_improvement_percent": 7.3377254422168114,
+        "median_relative_improvement_percent": 2.3770073589535254,
+        "improved": 24,
+        "degraded": 12,
+        "by_dataset": {
+          "electricity": 1.4577278202063948,
+          "etth1": 1.8126150959066472,
+          "etth2": -8.228846016045821,
+          "ettm1": 4.626729715008048,
+          "ettm2": 1.0603862867301361,
+          "exchange_rate": 36.1227590917561,
+          "ili": 24.410982344176766,
+          "traffic": -0.8434207813769079,
+          "weather": 5.620595423589936
+        }
+      },
+      "high_complex_l1": {
+        "mean_relative_improvement_percent": 4.376017076481226,
+        "median_relative_improvement_percent": 1.5228638905918246,
+        "improved": 28,
+        "degraded": 8,
+        "by_dataset": {
+          "electricity": 0.640947499132985,
+          "etth1": 1.1536442761275578,
+          "etth2": -2.3980214964742674,
+          "ettm1": 2.550092196582565,
+          "ettm2": 1.0022596636194592,
+          "exchange_rate": 14.9409894836557,
+          "ili": 16.70019748192166,
+          "traffic": 0.21266885416614256,
+          "weather": 4.581375729599236
+        }
+      }
+    },
+    "dlinear_freqonly_vs_mse": {
+      "matched_settings": 5,
+      "cases": [
+        "etth2_96",
+        "ettm2_192",
+        "exchange_rate_720",
+        "ili_48",
+        "weather_96"
+      ],
+      "MSE": {
+        "mean_relative_improvement_percent": 0.24775611944303222,
+        "median_relative_improvement_percent": 0.13806960007116675,
+        "improved": 5,
+        "degraded": 0,
+        "by_dataset": {
+          "etth2": 0.11779399482277908,
+          "ettm2": 0.13806960007116675,
+          "exchange_rate": 0.766063702577291,
+          "ili": 0.20364461020381253,
+          "weather": 0.013208689540111784
+        }
+      },
+      "MAE": {
+        "mean_relative_improvement_percent": 0.14199683070530655,
+        "median_relative_improvement_percent": 0.07901410683600618,
+        "improved": 5,
+        "degraded": 0,
+        "by_dataset": {
+          "etth2": 0.07901410683600618,
+          "ettm2": 0.07603673148364187,
+          "exchange_rate": 0.34741821792821925,
+          "ili": 0.1605456915361403,
+          "weather": 0.04696940574252517
+        }
+      },
+      "diff_mse": {
+        "mean_relative_improvement_percent": 1.4406071314463809,
+        "median_relative_improvement_percent": 0.2146163726114314,
+        "improved": 5,
+        "degraded": 0,
+        "by_dataset": {
+          "etth2": 0.13831228813457885,
+          "ettm2": 0.08303105278310019,
+          "exchange_rate": 6.268833922384543,
+          "ili": 0.49824202131825146,
+          "weather": 0.2146163726114314
+        }
+      },
+      "high_complex_l1": {
+        "mean_relative_improvement_percent": 0.3045368559185335,
+        "median_relative_improvement_percent": 0.36674048545640714,
+        "improved": 5,
+        "degraded": 0,
+        "by_dataset": {
+          "etth2": 0.10189312279147433,
+          "ettm2": 0.02972419858869868,
+          "exchange_rate": 0.631275133667919,
+          "ili": 0.39305133908816847,
+          "weather": 0.36674048545640714
+        }
+      }
+    },
+    "dlinear_diffonly_vs_mse": {
+      "matched_settings": 5,
+      "cases": [
+        "etth2_96",
+        "ettm2_192",
+        "exchange_rate_720",
+        "ili_48",
+        "weather_96"
+      ],
+      "MSE": {
+        "mean_relative_improvement_percent": 1.0963084233735265,
+        "median_relative_improvement_percent": 0.17546401077996876,
+        "improved": 5,
+        "degraded": 0,
+        "by_dataset": {
+          "etth2": 0.2260126706552068,
+          "ettm2": 0.1321254093574309,
+          "exchange_rate": 4.829053911071124,
+          "ili": 0.17546401077996876,
+          "weather": 0.11888611500390223
+        }
+      },
+      "MAE": {
+        "mean_relative_improvement_percent": 0.5623929089964741,
+        "median_relative_improvement_percent": 0.129437910922936,
+        "improved": 5,
+        "degraded": 0,
+        "by_dataset": {
+          "etth2": 0.129437910922936,
+          "ettm2": 0.09067658593630012,
+          "exchange_rate": 2.3590816132283865,
+          "ili": 0.13164965167027365,
+          "weather": 0.1011187832244742
+        }
+      },
+      "diff_mse": {
+        "mean_relative_improvement_percent": 11.998688940866025,
+        "median_relative_improvement_percent": 1.6937746998976433,
+        "improved": 5,
+        "degraded": 0,
+        "by_dataset": {
+          "etth2": 0.6628129732648258,
+          "ettm2": 0.09233890076185691,
+          "exchange_rate": 54.79724639606115,
+          "ili": 2.7472717343446473,
+          "weather": 1.6937746998976433
+        }
+      },
+      "high_complex_l1": {
+        "mean_relative_improvement_percent": 4.751789708046828,
+        "median_relative_improvement_percent": 1.5333131642723874,
+        "improved": 4,
+        "degraded": 1,
+        "by_dataset": {
+          "etth2": 0.40631338953752705,
+          "ettm2": -0.2724083276571143,
+          "exchange_rate": 20.449573956840574,
+          "ili": 1.5333131642723874,
+          "weather": 1.642156357240765
+        }
+      }
+    },
+    "r3_freqonly_vs_mse": {
+      "matched_settings": 5,
+      "cases": [
+        "etth2_96",
+        "ettm2_192",
+        "exchange_rate_720",
+        "ili_48",
+        "weather_96"
+      ],
+      "MSE": {
+        "mean_relative_improvement_percent": 0.6412285194634171,
+        "median_relative_improvement_percent": 0.002530706152037432,
+        "improved": 4,
+        "degraded": 1,
+        "by_dataset": {
+          "etth2": 3.1764504871983346,
+          "ettm2": 0.05743397208122225,
+          "exchange_rate": -0.031399602777781865,
+          "ili": 0.0011270346632730188,
+          "weather": 0.002530706152037432
+        }
+      },
+      "MAE": {
+        "mean_relative_improvement_percent": 0.3108304713036114,
+        "median_relative_improvement_percent": 0.05697124313855939,
+        "improved": 4,
+        "degraded": 1,
+        "by_dataset": {
+          "etth2": 1.2783675299334551,
+          "ettm2": 0.05514619788352659,
+          "exchange_rate": -0.010300370015192684,
+          "ili": 0.1739677555777086,
+          "weather": 0.05697124313855939
+        }
+      },
+      "diff_mse": {
+        "mean_relative_improvement_percent": -0.08401124287997774,
+        "median_relative_improvement_percent": -0.017671025828369658,
+        "improved": 1,
+        "degraded": 4,
+        "by_dataset": {
+          "etth2": -0.013176059378361415,
+          "ettm2": -0.017671025828369658,
+          "exchange_rate": -0.2511442065104674,
+          "ili": -0.142990658854103,
+          "weather": 0.004925736171412787
+        }
+      },
+      "high_complex_l1": {
+        "mean_relative_improvement_percent": -0.030098559367874866,
+        "median_relative_improvement_percent": 0.03679873075722595,
+        "improved": 3,
+        "degraded": 2,
+        "by_dataset": {
+          "etth2": 0.06202296396041751,
+          "ettm2": 0.03679873075722595,
+          "exchange_rate": -0.2456847272135576,
+          "ili": -0.10761243949364285,
+          "weather": 0.10398267515018267
+        }
+      }
+    },
+    "r3_diffonly_vs_mse": {
+      "matched_settings": 5,
+      "cases": [
+        "etth2_96",
+        "ettm2_192",
+        "exchange_rate_720",
+        "ili_48",
+        "weather_96"
+      ],
+      "MSE": {
+        "mean_relative_improvement_percent": 0.35028456621478243,
+        "median_relative_improvement_percent": 0.039929298605645425,
+        "improved": 4,
+        "degraded": 1,
+        "by_dataset": {
+          "etth2": 1.327725135429636,
+          "ettm2": 0.031220507085538696,
+          "exchange_rate": 0.35539509639921363,
+          "ili": 0.039929298605645425,
+          "weather": -0.002847206446121575
+        }
+      },
+      "MAE": {
+        "mean_relative_improvement_percent": 0.27826326084729125,
+        "median_relative_improvement_percent": 0.4295212338337073,
+        "improved": 5,
+        "degraded": 0,
+        "by_dataset": {
+          "etth2": 0.4295212338337073,
+          "ettm2": 0.03726911580804737,
+          "exchange_rate": 0.47551887832917306,
+          "ili": 0.4300984678900499,
+          "weather": 0.018908608375478586
+        }
+      },
+      "diff_mse": {
+        "mean_relative_improvement_percent": 0.1845745420347633,
+        "median_relative_improvement_percent": 0.07630351200074159,
+        "improved": 3,
+        "degraded": 2,
+        "by_dataset": {
+          "etth2": -0.24043611446153967,
+          "ettm2": 0.08862052543557875,
+          "exchange_rate": 1.2580126406639525,
+          "ili": -0.25962785346491657,
+          "weather": 0.07630351200074159
+        }
+      },
+      "high_complex_l1": {
+        "mean_relative_improvement_percent": -0.2795654425209282,
+        "median_relative_improvement_percent": -0.03354450971253531,
+        "improved": 2,
+        "degraded": 3,
+        "by_dataset": {
+          "etth2": -0.07962556485605621,
+          "ettm2": 0.07640714990135855,
+          "exchange_rate": -1.5055261759373773,
+          "ili": -0.03354450971253531,
+          "weather": 0.14446188799996929
+        }
+      }
+    }
+  },
+  "matched_seed_comparisons": {
+    "2021": {
+      "architecture_under_mse": {
+        "matched_settings": 36,
+        "cases": [
+          "electricity_192",
+          "electricity_336",
+          "electricity_720",
+          "electricity_96",
+          "etth1_192",
+          "etth1_336",
+          "etth1_720",
+          "etth1_96",
+          "etth2_192",
+          "etth2_336",
+          "etth2_720",
+          "etth2_96",
+          "ettm1_192",
+          "ettm1_336",
+          "ettm1_720",
+          "ettm1_96",
+          "ettm2_192",
+          "ettm2_336",
+          "ettm2_720",
+          "ettm2_96",
+          "exchange_rate_192",
+          "exchange_rate_336",
+          "exchange_rate_720",
+          "exchange_rate_96",
+          "ili_24",
+          "ili_36",
+          "ili_48",
+          "ili_60",
+          "traffic_192",
+          "traffic_336",
+          "traffic_720",
+          "traffic_96",
+          "weather_192",
+          "weather_336",
+          "weather_720",
+          "weather_96"
+        ],
+        "MSE": {
+          "mean_relative_improvement_percent": 0.5801363597975842,
+          "median_relative_improvement_percent": 0.674410758229993,
+          "improved": 19,
+          "degraded": 17,
+          "by_dataset": {
+            "electricity": 1.7296473001517128,
+            "etth1": -1.9618894104398987,
+            "etth2": -3.587980863256387,
+            "ettm1": 0.6541973768032727,
+            "ettm2": -1.0891208053141643,
+            "exchange_rate": 2.4878342552936132,
+            "ili": 8.572029065200448,
+            "traffic": -3.046774111695089,
+            "weather": 1.46328443143475
+          }
+        },
+        "MAE": {
+          "mean_relative_improvement_percent": 1.4923299435763926,
+          "median_relative_improvement_percent": 0.7702073526987874,
+          "improved": 23,
+          "degraded": 13,
+          "by_dataset": {
+            "electricity": 1.4590757094179063,
+            "etth1": -0.2797665162052543,
+            "etth2": -1.7825851771214651,
+            "ettm1": 0.7320605948206965,
+            "ettm2": -0.23254611416325954,
+            "exchange_rate": 0.9222340604099153,
+            "ili": 11.36655113367203,
+            "traffic": 0.3257455486425226,
+            "weather": 0.9202002527144426
+          }
+        },
+        "diff_mse": {
+          "mean_relative_improvement_percent": 7.477198467290504,
+          "median_relative_improvement_percent": 2.9167657435939187,
+          "improved": 25,
+          "degraded": 11,
+          "by_dataset": {
+            "electricity": 1.4525895527546155,
+            "etth1": 1.675721793529719,
+            "etth2": -12.231112054623829,
+            "ettm1": 4.609579868777017,
+            "ettm2": 1.1108971399497234,
+            "exchange_rate": 41.36098266190359,
+            "ili": 24.541224502214465,
+            "traffic": -0.7802024557791387,
+            "weather": 5.555105196888366
+          }
+        },
+        "high_complex_l1": {
+          "mean_relative_improvement_percent": 4.658951068011661,
+          "median_relative_improvement_percent": 2.021678097637203,
+          "improved": 30,
+          "degraded": 6,
+          "by_dataset": {
+            "electricity": 0.6128510961605466,
+            "etth1": 1.0782996116618175,
+            "etth2": -2.9472059587698385,
+            "ettm1": 2.535455544204085,
+            "ettm2": 1.0043101334578113,
+            "exchange_rate": 18.452984436634253,
+            "ili": 16.546629425341834,
+            "traffic": 0.19950022479836294,
+            "weather": 4.447735098616079
+          }
+        }
+      },
+      "A_bal_joint_vs_mse": {
+        "matched_settings": 36,
+        "cases": [
+          "electricity_192",
+          "electricity_336",
+          "electricity_720",
+          "electricity_96",
+          "etth1_192",
+          "etth1_336",
+          "etth1_720",
+          "etth1_96",
+          "etth2_192",
+          "etth2_336",
+          "etth2_720",
+          "etth2_96",
+          "ettm1_192",
+          "ettm1_336",
+          "ettm1_720",
+          "ettm1_96",
+          "ettm2_192",
+          "ettm2_336",
+          "ettm2_720",
+          "ettm2_96",
+          "exchange_rate_192",
+          "exchange_rate_336",
+          "exchange_rate_720",
+          "exchange_rate_96",
+          "ili_24",
+          "ili_36",
+          "ili_48",
+          "ili_60",
+          "traffic_192",
+          "traffic_336",
+          "traffic_720",
+          "traffic_96",
+          "weather_192",
+          "weather_336",
+          "weather_720",
+          "weather_96"
+        ],
+        "MSE": {
+          "mean_relative_improvement_percent": 0.1420983181640646,
+          "median_relative_improvement_percent": 0.0135579589690904,
+          "improved": 27,
+          "degraded": 9,
+          "by_dataset": {
+            "electricity": 0.009350085131587527,
+            "etth1": -0.07559805857388358,
+            "etth2": 1.2365496743256292,
+            "ettm1": 0.015422287296701365,
+            "ettm2": -0.053877964412507584,
+            "exchange_rate": 0.3052837310677542,
+            "ili": 0.1419378185640613,
+            "traffic": -0.30775946733997417,
+            "weather": 0.007576757417213087
+          }
+        },
+        "MAE": {
+          "mean_relative_improvement_percent": 0.2234133138813787,
+          "median_relative_improvement_percent": 0.07709448545538122,
+          "improved": 31,
+          "degraded": 5,
+          "by_dataset": {
+            "electricity": 0.050277611332072425,
+            "etth1": 0.024025007693476153,
+            "etth2": 0.8646440472888067,
+            "ettm1": 0.012081370384214862,
+            "ettm2": 0.07240843425352639,
+            "exchange_rate": 0.38479725637518836,
+            "ili": 0.4251776402977525,
+            "traffic": 0.1266444191528604,
+            "weather": 0.05066403815451037
+          }
+        },
+        "diff_mse": {
+          "mean_relative_improvement_percent": -0.3174007642530325,
+          "median_relative_improvement_percent": 0.012021832658082321,
+          "improved": 22,
+          "degraded": 14,
+          "by_dataset": {
+            "electricity": 0.005153064694063403,
+            "etth1": 0.13028252261147732,
+            "etth2": 3.492686984187421,
+            "ettm1": 0.01795995020738017,
+            "ettm2": -0.04788376549817175,
+            "exchange_rate": -6.284758717913893,
+            "ili": -0.17620106975882177,
+            "traffic": -0.06265472484095758,
+            "weather": 0.06880887803420999
+          }
+        },
+        "high_complex_l1": {
+          "mean_relative_improvement_percent": -0.3523441248290571,
+          "median_relative_improvement_percent": 0.014281635115820368,
+          "improved": 23,
+          "degraded": 13,
+          "by_dataset": {
+            "electricity": 0.02825255517002745,
+            "etth1": 0.0738363175506157,
+            "etth2": 0.530894330679671,
+            "ettm1": 0.015022333789668774,
+            "ettm2": -0.00028198002753332396,
+            "exchange_rate": -4.14407607123905,
+            "ili": 0.17291746299281097,
+            "traffic": 0.013194256230805723,
+            "weather": 0.1391436713914701
+          }
+        }
+      },
+      "A_bal_joint_vs_DLinear_joint": {
+        "matched_settings": 36,
+        "cases": [
+          "electricity_192",
+          "electricity_336",
+          "electricity_720",
+          "electricity_96",
+          "etth1_192",
+          "etth1_336",
+          "etth1_720",
+          "etth1_96",
+          "etth2_192",
+          "etth2_336",
+          "etth2_720",
+          "etth2_96",
+          "ettm1_192",
+          "ettm1_336",
+          "ettm1_720",
+          "ettm1_96",
+          "ettm2_192",
+          "ettm2_336",
+          "ettm2_720",
+          "ettm2_96",
+          "exchange_rate_192",
+          "exchange_rate_336",
+          "exchange_rate_720",
+          "exchange_rate_96",
+          "ili_24",
+          "ili_36",
+          "ili_48",
+          "ili_60",
+          "traffic_192",
+          "traffic_336",
+          "traffic_720",
+          "traffic_96",
+          "weather_192",
+          "weather_336",
+          "weather_720",
+          "weather_96"
+        ],
+        "MSE": {
+          "mean_relative_improvement_percent": 0.31278699606949606,
+          "median_relative_improvement_percent": 1.0690983796670384,
+          "improved": 19,
+          "degraded": 17,
+          "by_dataset": {
+            "electricity": 1.6771275534853858,
+            "etth1": -2.0814108885904155,
+            "etth2": -2.407621277592814,
+            "ettm1": 0.5625320458028021,
+            "ettm2": -1.2730200106699425,
+            "exchange_rate": 0.18211453487167706,
+            "ili": 8.19127557475901,
+            "traffic": -3.3820446007453597,
+            "weather": 1.3461300333051207
+          }
+        },
+        "MAE": {
+          "mean_relative_improvement_percent": 1.472356256303432,
+          "median_relative_improvement_percent": 0.7884160552947606,
+          "improved": 23,
+          "degraded": 13,
+          "by_dataset": {
+            "electricity": 1.4284545406183125,
+            "etth1": -0.2947969910931769,
+            "etth2": -0.9624732764488636,
+            "ettm1": 0.6499081621809788,
+            "ettm2": -0.252301291901752,
+            "exchange_rate": 0.20066755028586558,
+            "ili": 11.321091715052436,
+            "traffic": 0.29908043788235417,
+            "weather": 0.8615754601547343
+          }
+        },
+        "diff_mse": {
+          "mean_relative_improvement_percent": 5.274944525269046,
+          "median_relative_improvement_percent": 1.441612585231855,
+          "improved": 24,
+          "degraded": 12,
+          "by_dataset": {
+            "electricity": 1.1540330614474708,
+            "etth1": 2.8448062495533524,
+            "etth2": -8.797428626129427,
+            "ettm1": 1.7648709692175109,
+            "ettm2": 1.1185274533955485,
+            "exchange_rate": 25.374087044331638,
+            "ili": 21.463789584830952,
+            "traffic": -0.8501428092611729,
+            "weather": 3.4019578000355377
+          }
+        },
+        "high_complex_l1": {
+          "mean_relative_improvement_percent": 2.688205007361891,
+          "median_relative_improvement_percent": 1.1275526090418764,
+          "improved": 29,
+          "degraded": 7,
+          "by_dataset": {
+            "electricity": 0.42042727646686706,
+            "etth1": 1.7557792225940283,
+            "etth2": -2.7356225351391483,
+            "ettm1": 1.0951074808170647,
+            "ettm2": 1.0608494851131218,
+            "exchange_rate": 4.927815795642998,
+            "ili": 14.623433127334412,
+            "traffic": 0.19737647796998492,
+            "weather": 2.848678735457691
+          }
+        }
+      },
+      "A_bal_joint_vs_DLinear_mse": {
+        "matched_settings": 36,
+        "cases": [
+          "electricity_192",
+          "electricity_336",
+          "electricity_720",
+          "electricity_96",
+          "etth1_192",
+          "etth1_336",
+          "etth1_720",
+          "etth1_96",
+          "etth2_192",
+          "etth2_336",
+          "etth2_720",
+          "etth2_96",
+          "ettm1_192",
+          "ettm1_336",
+          "ettm1_720",
+          "ettm1_96",
+          "ettm2_192",
+          "ettm2_336",
+          "ettm2_720",
+          "ettm2_96",
+          "exchange_rate_192",
+          "exchange_rate_336",
+          "exchange_rate_720",
+          "exchange_rate_96",
+          "ili_24",
+          "ili_36",
+          "ili_48",
+          "ili_60",
+          "traffic_192",
+          "traffic_336",
+          "traffic_720",
+          "traffic_96",
+          "weather_192",
+          "weather_336",
+          "weather_720",
+          "weather_96"
+        ],
+        "MSE": {
+          "mean_relative_improvement_percent": 0.7279928725525178,
+          "median_relative_improvement_percent": 1.181773546026188,
+          "improved": 19,
+          "degraded": 17,
+          "by_dataset": {
+            "electricity": 1.738849956206237,
+            "etth1": -2.0384751530040877,
+            "etth2": -2.2993921341983468,
+            "ettm1": 0.6695165534946701,
+            "ettm2": -1.1279457829124095,
+            "exchange_rate": 2.800451849344876,
+            "ili": 8.705024501847417,
+            "traffic": -3.366884799327879,
+            "weather": 1.4707908615221839
+          }
+        },
+        "MAE": {
+          "mean_relative_improvement_percent": 1.7116279801330045,
+          "median_relative_improvement_percent": 0.8863267153007115,
+          "improved": 25,
+          "degraded": 11,
+          "by_dataset": {
+            "electricity": 1.5086394985997842,
+            "etth1": -0.2546235852429163,
+            "etth2": -0.9011327684797593,
+            "ettm1": 0.7440135622020977,
+            "ettm2": -0.15878734808229822,
+            "exchange_rate": 1.3034669804404708,
+            "ili": 11.740750235486152,
+            "traffic": 0.4520026176998926,
+            "weather": 0.9703226285736166
+          }
+        },
+        "diff_mse": {
+          "mean_relative_improvement_percent": 7.3377254422168114,
+          "median_relative_improvement_percent": 2.3770073589535254,
+          "improved": 24,
+          "degraded": 12,
+          "by_dataset": {
+            "electricity": 1.4577278202063948,
+            "etth1": 1.8126150959066472,
+            "etth2": -8.228846016045821,
+            "ettm1": 4.626729715008048,
+            "ettm2": 1.0603862867301361,
+            "exchange_rate": 36.1227590917561,
+            "ili": 24.410982344176766,
+            "traffic": -0.8434207813769079,
+            "weather": 5.620595423589936
+          }
+        },
+        "high_complex_l1": {
+          "mean_relative_improvement_percent": 4.376017076481226,
+          "median_relative_improvement_percent": 1.5228638905918246,
+          "improved": 28,
+          "degraded": 8,
+          "by_dataset": {
+            "electricity": 0.640947499132985,
+            "etth1": 1.1536442761275578,
+            "etth2": -2.3980214964742674,
+            "ettm1": 2.550092196582565,
+            "ettm2": 1.0022596636194592,
+            "exchange_rate": 14.9409894836557,
+            "ili": 16.70019748192166,
+            "traffic": 0.21266885416614256,
+            "weather": 4.581375729599236
+          }
+        }
+      }
+    },
+    "2022": {
+      "architecture_under_mse": {
+        "matched_settings": 8,
+        "cases": [
+          "etth2_720",
+          "etth2_96",
+          "ettm2_720",
+          "ettm2_96",
+          "exchange_rate_720",
+          "exchange_rate_96",
+          "weather_720",
+          "weather_96"
+        ],
+        "MSE": {
+          "mean_relative_improvement_percent": 2.2444641692982312,
+          "median_relative_improvement_percent": 1.0025267831160256,
+          "improved": 4,
+          "degraded": 4,
+          "by_dataset": {
+            "etth2": 3.9207549406023334,
+            "ettm2": -2.5102705189156804,
+            "exchange_rate": 6.564845472390246,
+            "weather": 1.0025267831160256
+          }
+        },
+        "MAE": {
+          "mean_relative_improvement_percent": 0.6297331811079082,
+          "median_relative_improvement_percent": 0.1976529505160307,
+          "improved": 5,
+          "degraded": 3,
+          "by_dataset": {
+            "etth2": 1.4169271399674277,
+            "ettm2": -1.3731216832436388,
+            "exchange_rate": 1.9424821434642636,
+            "weather": 0.5326451242435803
+          }
+        },
+        "diff_mse": {
+          "mean_relative_improvement_percent": 13.29203010415374,
+          "median_relative_improvement_percent": 1.171496992942439,
+          "improved": 4,
+          "degraded": 4,
+          "by_dataset": {
+            "etth2": -7.18016511538847,
+            "ettm2": -0.7166680141020176,
+            "exchange_rate": 56.99348731652857,
+            "weather": 4.071466229576881
+          }
+        },
+        "high_complex_l1": {
+          "mean_relative_improvement_percent": 7.485213070877583,
+          "median_relative_improvement_percent": 3.3296609156737156,
+          "improved": 5,
+          "degraded": 3,
+          "by_dataset": {
+            "etth2": 0.7533372409529393,
+            "ettm2": -0.1811646928579269,
+            "exchange_rate": 25.81317902259719,
+            "weather": 3.555500712818133
+          }
+        }
+      },
+      "A_bal_joint_vs_mse": {
+        "matched_settings": 8,
+        "cases": [
+          "etth2_720",
+          "etth2_96",
+          "ettm2_720",
+          "ettm2_96",
+          "exchange_rate_720",
+          "exchange_rate_96",
+          "weather_720",
+          "weather_96"
+        ],
+        "MSE": {
+          "mean_relative_improvement_percent": 0.5950326036146203,
+          "median_relative_improvement_percent": 0.011067441464757133,
+          "improved": 4,
+          "degraded": 4,
+          "by_dataset": {
+            "etth2": 2.8575652912347094,
+            "ettm2": -0.03695808265207767,
+            "exchange_rate": -0.45154423558890766,
+            "weather": 0.011067441464757133
+          }
+        },
+        "MAE": {
+          "mean_relative_improvement_percent": 0.4686815776351369,
+          "median_relative_improvement_percent": 0.0027399281132600706,
+          "improved": 4,
+          "degraded": 4,
+          "by_dataset": {
+            "etth2": 2.3597679679250194,
+            "ettm2": -0.2430751201954573,
+            "exchange_rate": -0.29282312939203914,
+            "weather": 0.05085659220302463
+          }
+        },
+        "diff_mse": {
+          "mean_relative_improvement_percent": 0.8487772419602343,
+          "median_relative_improvement_percent": -0.1468382015170966,
+          "improved": 4,
+          "degraded": 4,
+          "by_dataset": {
+            "etth2": 5.7048256667461,
+            "ettm2": -0.12020033631149896,
+            "exchange_rate": -2.2570208793249003,
+            "weather": 0.06750451673123714
+          }
+        },
+        "high_complex_l1": {
+          "mean_relative_improvement_percent": 0.3671485054653936,
+          "median_relative_improvement_percent": 0.15881254100923448,
+          "improved": 5,
+          "degraded": 3,
+          "by_dataset": {
+            "etth2": 2.030818967837056,
+            "ettm2": -0.014201525726909026,
+            "exchange_rate": -0.7815343914408079,
+            "weather": 0.23351097119223563
+          }
+        }
+      },
+      "A_bal_joint_vs_DLinear_joint": {
+        "matched_settings": 8,
+        "cases": [
+          "etth2_720",
+          "etth2_96",
+          "ettm2_720",
+          "ettm2_96",
+          "exchange_rate_720",
+          "exchange_rate_96",
+          "weather_720",
+          "weather_96"
+        ],
+        "MSE": {
+          "mean_relative_improvement_percent": 2.9406405309999313,
+          "median_relative_improvement_percent": 0.9010864731684554,
+          "improved": 4,
+          "degraded": 4,
+          "by_dataset": {
+            "etth2": 6.171382207584086,
+            "ettm2": -2.557973188247331,
+            "exchange_rate": 7.248066631494515,
+            "weather": 0.9010864731684554
+          }
+        },
+        "MAE": {
+          "mean_relative_improvement_percent": 1.6897388798284658,
+          "median_relative_improvement_percent": 0.1521625693716666,
+          "improved": 5,
+          "degraded": 3,
+          "by_dataset": {
+            "etth2": 3.3837080181545574,
+            "ettm2": -1.6148788114594859,
+            "exchange_rate": 4.514821789087581,
+            "weather": 0.47530452353121144
+          }
+        },
+        "diff_mse": {
+          "mean_relative_improvement_percent": 5.675222027968446,
+          "median_relative_improvement_percent": 2.1119994433221825,
+          "improved": 6,
+          "degraded": 2,
+          "by_dataset": {
+            "etth2": -2.183754886521694,
+            "ettm2": -0.11068593401842297,
+            "exchange_rate": 22.883329489091718,
+            "weather": 2.1119994433221825
+          }
+        },
+        "high_complex_l1": {
+          "mean_relative_improvement_percent": 4.055381228039789,
+          "median_relative_improvement_percent": 2.0308825055041,
+          "improved": 6,
+          "degraded": 2,
+          "by_dataset": {
+            "etth2": 2.111331239307729,
+            "ettm2": 0.25508209950154126,
+            "exchange_rate": 11.824229067845788,
+            "weather": 2.0308825055041
+          }
+        }
+      },
+      "A_bal_joint_vs_DLinear_mse": {
+        "matched_settings": 24,
+        "cases": [
+          "electricity_192",
+          "electricity_336",
+          "electricity_720",
+          "electricity_96",
+          "etth1_192",
+          "etth1_336",
+          "etth1_720",
+          "etth1_96",
+          "etth2_192",
+          "etth2_336",
+          "etth2_720",
+          "etth2_96",
+          "ettm2_192",
+          "ettm2_336",
+          "ettm2_720",
+          "ettm2_96",
+          "exchange_rate_192",
+          "exchange_rate_336",
+          "exchange_rate_720",
+          "exchange_rate_96",
+          "weather_192",
+          "weather_336",
+          "weather_720",
+          "weather_96"
+        ],
+        "MSE": {
+          "mean_relative_improvement_percent": -0.09085830510277089,
+          "median_relative_improvement_percent": 0.9666167984292373,
+          "improved": 13,
+          "degraded": 11,
+          "by_dataset": {
+            "electricity": 1.7008655039545906,
+            "etth1": -4.890097317178127,
+            "etth2": 2.5048651024773303,
+            "ettm2": -1.571750680053749,
+            "exchange_rate": 0.3374637443430504,
+            "weather": 1.3735038158402797
+          }
+        },
+        "MAE": {
+          "mean_relative_improvement_percent": 0.13172598792937176,
+          "median_relative_improvement_percent": 0.5491182462194655,
+          "improved": 15,
+          "degraded": 9,
+          "by_dataset": {
+            "electricity": 1.6131477160170187,
+            "etth1": -1.92773153528491,
+            "etth2": 1.6015476628256002,
+            "ettm2": -1.1775797752781092,
+            "exchange_rate": -0.22032755119018033,
+            "weather": 0.9012994104868111
+          }
+        },
+        "diff_mse": {
+          "mean_relative_improvement_percent": 8.308803878740814,
+          "median_relative_improvement_percent": 1.5057243482929084,
+          "improved": 15,
+          "degraded": 9,
+          "by_dataset": {
+            "electricity": 1.3343712535602377,
+            "etth1": -2.529365771770814,
+            "etth2": -6.429826370164498,
+            "ettm2": 0.42827759850626035,
+            "exchange_rate": 53.236344051617166,
+            "weather": 3.81302251069654
+          }
+        },
+        "high_complex_l1": {
+          "mean_relative_improvement_percent": 4.271213112839621,
+          "median_relative_improvement_percent": 0.6314017599073241,
+          "improved": 15,
+          "degraded": 9,
+          "by_dataset": {
+            "electricity": 0.572470144078327,
+            "etth1": -0.8733221388443707,
+            "etth2": -0.21637826848835684,
+            "ettm2": 0.5689234489437534,
+            "exchange_rate": 22.223365507145786,
+            "weather": 3.352219984202584
+          }
+        }
+      }
+    },
+    "2023": {
+      "architecture_under_mse": {
+        "matched_settings": 8,
+        "cases": [
+          "etth2_720",
+          "etth2_96",
+          "ettm2_720",
+          "ettm2_96",
+          "exchange_rate_720",
+          "exchange_rate_96",
+          "weather_720",
+          "weather_96"
+        ],
+        "MSE": {
+          "mean_relative_improvement_percent": 0.3220464167454543,
+          "median_relative_improvement_percent": -0.622275440868203,
+          "improved": 4,
+          "degraded": 4,
+          "by_dataset": {
+            "etth2": -7.065134533995055,
+            "ettm2": 2.126249974676908,
+            "exchange_rate": 5.018823540290446,
+            "weather": 1.2082466860095176
+          }
+        },
+        "MAE": {
+          "mean_relative_improvement_percent": 0.36349189614698624,
+          "median_relative_improvement_percent": -0.06400941866256393,
+          "improved": 4,
+          "degraded": 4,
+          "by_dataset": {
+            "etth2": -3.0668790399760226,
+            "ettm2": 1.5774372753105728,
+            "exchange_rate": 1.886039788580562,
+            "weather": 1.0573695606728328
+          }
+        },
+        "diff_mse": {
+          "mean_relative_improvement_percent": 9.554232283484419,
+          "median_relative_improvement_percent": 0.866620851318245,
+          "improved": 4,
+          "degraded": 4,
+          "by_dataset": {
+            "etth2": -6.489623143052059,
+            "ettm2": -1.504268807488962,
+            "exchange_rate": 42.10262860200198,
+            "weather": 4.108192482476719
+          }
+        },
+        "high_complex_l1": {
+          "mean_relative_improvement_percent": 4.739669321503361,
+          "median_relative_improvement_percent": 2.5361820964813155,
+          "improved": 5,
+          "degraded": 3,
+          "by_dataset": {
+            "etth2": -0.13482910410973492,
+            "ettm2": -0.8481454271041411,
+            "exchange_rate": 16.070351040742153,
+            "weather": 3.871300776485165
+          }
+        }
+      },
+      "A_bal_joint_vs_mse": {
+        "matched_settings": 8,
+        "cases": [
+          "etth2_720",
+          "etth2_96",
+          "ettm2_720",
+          "ettm2_96",
+          "exchange_rate_720",
+          "exchange_rate_96",
+          "weather_720",
+          "weather_96"
+        ],
+        "MSE": {
+          "mean_relative_improvement_percent": -0.07105073995611055,
+          "median_relative_improvement_percent": -0.00566361711122898,
+          "improved": 3,
+          "degraded": 5,
+          "by_dataset": {
+            "etth2": -0.5674881042032509,
+            "ettm2": -0.516444841527891,
+            "exchange_rate": 0.7930501975317195,
+            "weather": 0.006679788374980289
+          }
+        },
+        "MAE": {
+          "mean_relative_improvement_percent": 0.05540268210588728,
+          "median_relative_improvement_percent": -0.0015408356254131839,
+          "improved": 3,
+          "degraded": 5,
+          "by_dataset": {
+            "etth2": -0.16381655355931501,
+            "ettm2": -0.5457320529210885,
+            "exchange_rate": 0.878602920132665,
+            "weather": 0.052556414771287585
+          }
+        },
+        "diff_mse": {
+          "mean_relative_improvement_percent": -2.7071723606184874,
+          "median_relative_improvement_percent": -0.7439475694518083,
+          "improved": 2,
+          "degraded": 6,
+          "by_dataset": {
+            "etth2": -0.616345643821592,
+            "ettm2": -3.569024379415675,
+            "exchange_rate": -6.709641445700887,
+            "weather": 0.06632202646420504
+          }
+        },
+        "high_complex_l1": {
+          "mean_relative_improvement_percent": -1.1826903281316568,
+          "median_relative_improvement_percent": -0.3590464636093693,
+          "improved": 2,
+          "degraded": 6,
+          "by_dataset": {
+            "etth2": -0.3285965071404662,
+            "ettm2": -2.138336734376245,
+            "exchange_rate": -2.4197676354245967,
+            "weather": 0.15593956441468104
+          }
+        }
+      },
+      "A_bal_joint_vs_DLinear_joint": {
+        "matched_settings": 8,
+        "cases": [
+          "etth2_720",
+          "etth2_96",
+          "ettm2_720",
+          "ettm2_96",
+          "exchange_rate_720",
+          "exchange_rate_96",
+          "weather_720",
+          "weather_96"
+        ],
+        "MSE": {
+          "mean_relative_improvement_percent": 0.17063936609593428,
+          "median_relative_improvement_percent": -0.7465190701618052,
+          "improved": 4,
+          "degraded": 4,
+          "by_dataset": {
+            "etth2": -7.646045126152301,
+            "ettm2": 1.484559902442406,
+            "exchange_rate": 5.753560515383987,
+            "weather": 1.0904821727096448
+          }
+        },
+        "MAE": {
+          "mean_relative_improvement_percent": 0.43498416992985844,
+          "median_relative_improvement_percent": -0.15901095133704635,
+          "improved": 4,
+          "degraded": 4,
+          "by_dataset": {
+            "etth2": -3.2417318826515773,
+            "ettm2": 0.9627746685023308,
+            "exchange_rate": 3.0222040627492563,
+            "weather": 0.9966898311194239
+          }
+        },
+        "diff_mse": {
+          "mean_relative_improvement_percent": -0.046057065709377676,
+          "median_relative_improvement_percent": -1.6009259279603505,
+          "improved": 3,
+          "degraded": 5,
+          "by_dataset": {
+            "etth2": -7.639715233238109,
+            "ettm2": -5.55432167180866,
+            "exchange_rate": 10.861233575140172,
+            "weather": 2.1485750670690864
+          }
+        },
+        "high_complex_l1": {
+          "mean_relative_improvement_percent": 0.8255409876879339,
+          "median_relative_improvement_percent": -0.43565875477756255,
+          "improved": 4,
+          "degraded": 4,
+          "by_dataset": {
+            "etth2": -0.7591965862665695,
+            "ettm2": -3.334138561363975,
+            "exchange_rate": 5.179640389934826,
+            "weather": 2.2158587084474544
+          }
+        }
+      },
+      "A_bal_joint_vs_DLinear_mse": {
+        "matched_settings": 24,
+        "cases": [
+          "electricity_192",
+          "electricity_336",
+          "electricity_720",
+          "electricity_96",
+          "etth1_192",
+          "etth1_336",
+          "etth1_720",
+          "etth1_96",
+          "etth2_192",
+          "etth2_336",
+          "etth2_720",
+          "etth2_96",
+          "ettm2_192",
+          "ettm2_336",
+          "ettm2_720",
+          "ettm2_96",
+          "exchange_rate_192",
+          "exchange_rate_336",
+          "exchange_rate_720",
+          "exchange_rate_96",
+          "weather_192",
+          "weather_336",
+          "weather_720",
+          "weather_96"
+        ],
+        "MSE": {
+          "mean_relative_improvement_percent": -0.5943160547354026,
+          "median_relative_improvement_percent": 0.25582589549794643,
+          "improved": 13,
+          "degraded": 11,
+          "by_dataset": {
+            "electricity": 1.7223883367974562,
+            "etth1": -1.8552720233878022,
+            "etth2": -5.774175482362382,
+            "ettm2": -0.7986430014183088,
+            "exchange_rate": 1.7247881130889984,
+            "weather": 1.415017728869622
+          }
+        },
+        "MAE": {
+          "mean_relative_improvement_percent": 0.08792464879175253,
+          "median_relative_improvement_percent": 0.6225389214298382,
+          "improved": 15,
+          "degraded": 9,
+          "by_dataset": {
+            "electricity": 1.6995995932927388,
+            "etth1": -0.3368933411477065,
+            "etth2": -2.0254731001793536,
+            "ettm2": 0.003374834403097049,
+            "exchange_rate": 0.3210203715524158,
+            "weather": 0.8659195348293236
+          }
+        },
+        "diff_mse": {
+          "mean_relative_improvement_percent": 5.643627276843775,
+          "median_relative_improvement_percent": 1.4159966790073086,
+          "improved": 16,
+          "degraded": 8,
+          "by_dataset": {
+            "electricity": 1.3969447948119744,
+            "etth1": 2.539256204035256,
+            "etth2": -9.118705616849882,
+            "ettm2": -1.3500499140522648,
+            "exchange_rate": 37.07173250162015,
+            "weather": 3.3225856914974177
+          }
+        },
+        "high_complex_l1": {
+          "mean_relative_improvement_percent": 2.803097514970132,
+          "median_relative_improvement_percent": 0.5951706061614159,
+          "improved": 18,
+          "degraded": 6,
+          "by_dataset": {
+            "electricity": 0.5478501664481661,
+            "etth1": 1.6867544042494687,
+            "etth2": -2.142047478987008,
+            "ettm2": -0.8355347052226347,
+            "exchange_rate": 14.51519651850131,
+            "weather": 3.0463661848314896
+          }
+        }
+      }
+    }
+  },
+  "routing_comparisons": {
+    "full_vs_uniform": {
+      "matched_settings": 5,
+      "cases": [
+        "etth2_96",
+        "ettm2_192",
+        "exchange_rate_720",
+        "ili_48",
+        "weather_96"
+      ],
+      "MSE": {
+        "mean_relative_improvement_percent": -2.3868582826257394,
+        "median_relative_improvement_percent": -3.7869223809399166,
+        "improved": 2,
+        "degraded": 3,
+        "by_dataset": {
+          "etth2": -8.42125038704873,
+          "ettm2": -3.7869223809399166,
+          "exchange_rate": -12.140966064257942,
+          "ili": 6.76958676375321,
+          "weather": 5.645260655364681
+        }
+      },
+      "MAE": {
+        "mean_relative_improvement_percent": 1.3245163703664065,
+        "median_relative_improvement_percent": -1.5950243095804062,
+        "improved": 2,
+        "degraded": 3,
+        "by_dataset": {
+          "etth2": -3.4581878950147527,
+          "ettm2": -1.5950243095804062,
+          "exchange_rate": -4.969382915346654,
+          "ili": 11.373268006526072,
+          "weather": 5.271908965247773
+        }
+      },
+      "diff_mse": {
+        "mean_relative_improvement_percent": -1.0268835877510996,
+        "median_relative_improvement_percent": 0.26730471615425966,
+        "improved": 3,
+        "degraded": 2,
+        "by_dataset": {
+          "etth2": -3.413004947643361,
+          "ettm2": 0.5835220863621204,
+          "exchange_rate": 0.4376033459653539,
+          "ili": -3.0098431395938707,
+          "weather": 0.26730471615425966
+        }
+      },
+      "high_complex_l1": {
+        "mean_relative_improvement_percent": -0.438359178826373,
+        "median_relative_improvement_percent": -0.23773402372415653,
+        "improved": 2,
+        "degraded": 3,
+        "by_dataset": {
+          "etth2": -1.7534790609157191,
+          "ettm2": 0.14100725933248182,
+          "exchange_rate": -1.5472531965520009,
+          "ili": -0.23773402372415653,
+          "weather": 1.2056631277275298
+        }
+      }
+    },
+    "full_vs_constant": {
+      "matched_settings": 5,
+      "cases": [
+        "etth2_96",
+        "ettm2_192",
+        "exchange_rate_720",
+        "ili_48",
+        "weather_96"
+      ],
+      "MSE": {
+        "mean_relative_improvement_percent": -0.2409761874523042,
+        "median_relative_improvement_percent": 0.06291502842137309,
+        "improved": 3,
+        "degraded": 2,
+        "by_dataset": {
+          "etth2": 0.06291502842137309,
+          "ettm2": -3.9793459626324523,
+          "exchange_rate": -4.322382948406078,
+          "ili": 3.7898517983973035,
+          "weather": 3.244081146958333
+        }
+      },
+      "MAE": {
+        "mean_relative_improvement_percent": 2.0996014664605656,
+        "median_relative_improvement_percent": 0.705827126664671,
+        "improved": 3,
+        "degraded": 2,
+        "by_dataset": {
+          "etth2": 0.705827126664671,
+          "ettm2": -1.828030690853999,
+          "exchange_rate": -1.145541417252005,
+          "ili": 9.78317050295442,
+          "weather": 2.9825818107897417
+        }
+      },
+      "diff_mse": {
+        "mean_relative_improvement_percent": 0.7166626486201143,
+        "median_relative_improvement_percent": -0.21406283704312745,
+        "improved": 2,
+        "degraded": 3,
+        "by_dataset": {
+          "etth2": 6.667498131849669,
+          "ettm2": -0.3467762591033985,
+          "exchange_rate": -0.21406283704312745,
+          "ili": -2.60333899459142,
+          "weather": 0.0799932019888483
+        }
+      },
+      "high_complex_l1": {
+        "mean_relative_improvement_percent": 0.7906817344818928,
+        "median_relative_improvement_percent": 0.42792313116621905,
+        "improved": 3,
+        "degraded": 2,
+        "by_dataset": {
+          "etth2": 3.3138139902494923,
+          "ettm2": -0.30951386681596915,
+          "exchange_rate": 0.5766483412160683,
+          "ili": -0.0554629234063464,
+          "weather": 0.42792313116621905
+        }
+      }
+    },
+    "full_vs_shuffled_stats": {
+      "matched_settings": 5,
+      "cases": [
+        "etth2_96",
+        "ettm2_192",
+        "exchange_rate_720",
+        "ili_48",
+        "weather_96"
+      ],
+      "MSE": {
+        "mean_relative_improvement_percent": -1.9567161887915965,
+        "median_relative_improvement_percent": -1.6446038322296408,
+        "improved": 2,
+        "degraded": 3,
+        "by_dataset": {
+          "etth2": -1.6446038322296408,
+          "ettm2": -2.5526904070380274,
+          "exchange_rate": -9.413903124373736,
+          "ili": 0.8259701444955025,
+          "weather": 3.001646275187919
+        }
+      },
+      "MAE": {
+        "mean_relative_improvement_percent": -0.0256541206704064,
+        "median_relative_improvement_percent": -0.3996477006949162,
+        "improved": 2,
+        "degraded": 3,
+        "by_dataset": {
+          "etth2": -0.3996477006949162,
+          "ettm2": -0.7515358777996362,
+          "exchange_rate": -2.580823012581912,
+          "ili": 0.726839712782501,
+          "weather": 2.8768962749419313
+        }
+      },
+      "diff_mse": {
+        "mean_relative_improvement_percent": 0.9431415058238279,
+        "median_relative_improvement_percent": -0.10415020496017391,
+        "improved": 1,
+        "degraded": 4,
+        "by_dataset": {
+          "etth2": 6.25644150913538,
+          "ettm2": -0.2711545471839161,
+          "exchange_rate": -0.10415020496017391,
+          "ili": -1.1582783261101737,
+          "weather": -0.007150901761976414
+        }
+      },
+      "high_complex_l1": {
+        "mean_relative_improvement_percent": 0.22206018126584626,
+        "median_relative_improvement_percent": -0.12876891032131965,
+        "improved": 2,
+        "degraded": 3,
+        "by_dataset": {
+          "etth2": 1.5073024614912556,
+          "ettm2": -0.1893445170434882,
+          "exchange_rate": -0.12876891032131965,
+          "ili": -0.6074268700880792,
+          "weather": 0.5285387422908627
+        }
+      }
+    }
+  },
+  "resources_main_seed": {
+    "v0_mse": {
+      "completed_settings": 36,
+      "total_train_seconds": 432.1449625277892,
+      "max_train_allocated_mib": 363.1025390625,
+      "max_sampled_physical_mib": 934,
+      "median_native_inference_ms_per_window": 0.018237333123882614,
+      "inference_scope": "Native per-method microbatch timing divided by batch size; descriptive, not a matched-throughput benchmark."
+    },
+    "r3_mse": {
+      "completed_settings": 36,
+      "total_train_seconds": 1652.364549082704,
+      "max_train_allocated_mib": 299.39453125,
+      "max_sampled_physical_mib": 1090,
+      "median_native_inference_ms_per_window": 0.07790533204873402,
+      "inference_scope": "Native per-method microbatch timing divided by batch size; descriptive, not a matched-throughput benchmark."
+    },
+    "dlinear_s11": {
+      "completed_settings": 36,
+      "total_train_seconds": 713.2753051756881,
+      "max_train_allocated_mib": 322.02392578125,
+      "max_sampled_physical_mib": 1036,
+      "median_native_inference_ms_per_window": 0.013981208205223083,
+      "inference_scope": "Native per-method microbatch timing divided by batch size; descriptive, not a matched-throughput benchmark."
+    },
+    "r3_s11": {
+      "completed_settings": 36,
+      "total_train_seconds": 1888.4980232249945,
+      "max_train_allocated_mib": 299.39501953125,
+      "max_sampled_physical_mib": 1142,
+      "median_native_inference_ms_per_window": 0.0947439968585968,
+      "inference_scope": "Native per-method microbatch timing divided by batch size; descriptive, not a matched-throughput benchmark."
+    }
+  },
+  "historical_v2_validation_comparison": {
+    "scope": "Historical version comparison, not an isolated architecture/auxiliary-loss ablation; Stage2 has no matching diff-MSE/high-complex-L1 diagnostic.",
+    "A_bal_mse_vs_v2": {
+      "matched_settings": 36,
+      "cases": [
+        "electricity_192",
+        "electricity_336",
+        "electricity_720",
+        "electricity_96",
+        "etth1_192",
+        "etth1_336",
+        "etth1_720",
+        "etth1_96",
+        "etth2_192",
+        "etth2_336",
+        "etth2_720",
+        "etth2_96",
+        "ettm1_192",
+        "ettm1_336",
+        "ettm1_720",
+        "ettm1_96",
+        "ettm2_192",
+        "ettm2_336",
+        "ettm2_720",
+        "ettm2_96",
+        "exchange_rate_192",
+        "exchange_rate_336",
+        "exchange_rate_720",
+        "exchange_rate_96",
+        "ili_24",
+        "ili_36",
+        "ili_48",
+        "ili_60",
+        "traffic_192",
+        "traffic_336",
+        "traffic_720",
+        "traffic_96",
+        "weather_192",
+        "weather_336",
+        "weather_720",
+        "weather_96"
+      ],
+      "MSE": {
+        "mean_relative_improvement_percent": -8.292280750544801,
+        "median_relative_improvement_percent": 1.1293130636795934,
+        "improved": 20,
+        "degraded": 16,
+        "by_dataset": {
+          "electricity": 2.7946607297585246,
+          "etth1": 5.825251079971583,
+          "etth2": -0.5540993580841785,
+          "ettm1": 4.7917586365705755,
+          "ettm2": -3.9678299668773453,
+          "exchange_rate": -98.18675080528233,
+          "ili": 12.763242403108821,
+          "traffic": -2.842358819769497,
+          "weather": 4.745599345700641
+        }
+      },
+      "MAE": {
+        "mean_relative_improvement_percent": -2.7966187442390797,
+        "median_relative_improvement_percent": 0.0959330194822694,
+        "improved": 18,
+        "degraded": 18,
+        "by_dataset": {
+          "electricity": 0.1518590329789571,
+          "etth1": 3.147817145848719,
+          "etth2": -1.0022754097352427,
+          "ettm1": 2.389284198018593,
+          "ettm2": -3.8043512267355197,
+          "exchange_rate": -45.08716211018643,
+          "ili": 17.742404344743747,
+          "traffic": 1.7658353285898016,
+          "weather": -0.4729800016743336
+        }
+      }
+    },
+    "A_bal_joint_vs_v2": {
+      "matched_settings": 36,
+      "cases": [
+        "electricity_192",
+        "electricity_336",
+        "electricity_720",
+        "electricity_96",
+        "etth1_192",
+        "etth1_336",
+        "etth1_720",
+        "etth1_96",
+        "etth2_192",
+        "etth2_336",
+        "etth2_720",
+        "etth2_96",
+        "ettm1_192",
+        "ettm1_336",
+        "ettm1_720",
+        "ettm1_96",
+        "ettm2_192",
+        "ettm2_336",
+        "ettm2_720",
+        "ettm2_96",
+        "exchange_rate_192",
+        "exchange_rate_336",
+        "exchange_rate_720",
+        "exchange_rate_96",
+        "ili_24",
+        "ili_36",
+        "ili_48",
+        "ili_60",
+        "traffic_192",
+        "traffic_336",
+        "traffic_720",
+        "traffic_96",
+        "weather_192",
+        "weather_336",
+        "weather_720",
+        "weather_96"
+      ],
+      "MSE": {
+        "mean_relative_improvement_percent": -8.14657273197594,
+        "median_relative_improvement_percent": 1.5639560720578372,
+        "improved": 21,
+        "degraded": 15,
+        "by_dataset": {
+          "electricity": 2.8038088796160516,
+          "etth1": 5.75739696046684,
+          "etth2": 0.7150615943851162,
+          "ettm1": 4.806533054052464,
+          "ettm2": -4.016426263820739,
+          "exchange_rate": -97.8710582144053,
+          "ili": 12.8948788299039,
+          "traffic": -3.1620195124708594,
+          "weather": 4.752670084489055
+        }
+      },
+      "MAE": {
+        "mean_relative_improvement_percent": -2.5681254398488247,
+        "median_relative_improvement_percent": 0.3761877294523486,
+        "improved": 21,
+        "degraded": 15,
+        "by_dataset": {
+          "electricity": 0.20207904708273716,
+          "etth1": 3.171988417531285,
+          "etth2": -0.13277138536037236,
+          "ettm1": 2.401124071480937,
+          "ettm2": -3.7288343966149884,
+          "exchange_rate": -44.585237187835624,
+          "ili": 18.089213429126097,
+          "traffic": 1.8907268740552763,
+          "weather": -0.421417828104767
+        }
+      }
+    }
+  },
+  "same_settings_across_three_seeds": {
+    "factorial_common_cases": [
+      "etth2_720",
+      "etth2_96",
+      "ettm2_720",
+      "ettm2_96",
+      "exchange_rate_720",
+      "exchange_rate_96",
+      "weather_720",
+      "weather_96"
+    ],
+    "factorial_expected": 8,
+    "main_common_cases": [
+      "electricity_192",
+      "electricity_336",
+      "electricity_720",
+      "electricity_96",
+      "etth1_192",
+      "etth1_336",
+      "etth1_720",
+      "etth1_96",
+      "etth2_192",
+      "etth2_336",
+      "etth2_720",
+      "etth2_96",
+      "ettm2_192",
+      "ettm2_336",
+      "ettm2_720",
+      "ettm2_96",
+      "exchange_rate_192",
+      "exchange_rate_336",
+      "exchange_rate_720",
+      "exchange_rate_96",
+      "weather_192",
+      "weather_336",
+      "weather_720",
+      "weather_96"
+    ],
+    "main_expected": 24,
+    "factorial_complete": true,
+    "main_complete": true,
+    "factorial_per_seed": {
+      "2021": {
+        "architecture_under_mse": {
+          "matched_settings": 8,
+          "cases": [
+            "etth2_720",
+            "etth2_96",
+            "ettm2_720",
+            "ettm2_96",
+            "exchange_rate_720",
+            "exchange_rate_96",
+            "weather_720",
+            "weather_96"
+          ],
+          "MSE": {
+            "mean_relative_improvement_percent": 1.1601961953225464,
+            "median_relative_improvement_percent": 1.1993804157581667,
+            "improved": 4,
+            "degraded": 4,
+            "by_dataset": {
+              "etth2": -6.045326405957751,
+              "ettm2": 2.486206257134982,
+              "exchange_rate": 6.810262889892554,
+              "weather": 1.3896420402204013
+            }
+          },
+          "MAE": {
+            "mean_relative_improvement_percent": 0.6293976342186882,
+            "median_relative_improvement_percent": 1.0025509978050462,
+            "improved": 5,
+            "degraded": 3,
+            "by_dataset": {
+              "etth2": -3.4647696760485958,
+              "ettm2": 1.6922664146348743,
+              "exchange_rate": 3.2851986796395223,
+              "weather": 1.0048951186489519
+            }
+          },
+          "diff_mse": {
+            "mean_relative_improvement_percent": 11.987158947924417,
+            "median_relative_improvement_percent": 3.4701413442403517,
+            "improved": 5,
+            "degraded": 3,
+            "by_dataset": {
+              "etth2": -8.87087358603188,
+              "ettm2": 1.6545818123413767,
+              "exchange_rate": 47.49594180010517,
+              "weather": 7.668985765282999
+            }
+          },
+          "high_complex_l1": {
+            "mean_relative_improvement_percent": 6.750333659664424,
+            "median_relative_improvement_percent": 3.236990541357909,
+            "improved": 6,
+            "degraded": 2,
+            "by_dataset": {
+              "etth2": -2.187976670003189,
+              "ettm2": 1.6144135752551914,
+              "exchange_rate": 21.511622823240522,
+              "weather": 6.063274910165172
+            }
+          }
+        },
+        "DLinear_joint_vs_mse": {
+          "matched_settings": 8,
+          "cases": [
+            "etth2_720",
+            "etth2_96",
+            "ettm2_720",
+            "ettm2_96",
+            "exchange_rate_720",
+            "exchange_rate_96",
+            "weather_720",
+            "weather_96"
+          ],
+          "MSE": {
+            "mean_relative_improvement_percent": 1.4660277892333207,
+            "median_relative_improvement_percent": 0.2323352829626757,
+            "improved": 7,
+            "degraded": 1,
+            "by_dataset": {
+              "etth2": 0.149474938119476,
+              "ettm2": 0.026243914884682695,
+              "exchange_rate": 5.542301713856523,
+              "weather": 0.1460905900726006
+            }
+          },
+          "MAE": {
+            "mean_relative_improvement_percent": 1.001938707661673,
+            "median_relative_improvement_percent": 0.16167607009339724,
+            "improved": 7,
+            "degraded": 1,
+            "by_dataset": {
+              "etth2": 0.09266589830398408,
+              "ettm2": 0.00820178096908597,
+              "exchange_rate": 3.7860483660221154,
+              "weather": 0.12083878535150694
+            }
+          },
+          "diff_mse": {
+            "mean_relative_improvement_percent": 5.612098940889092,
+            "median_relative_improvement_percent": 0.5852682788067165,
+            "improved": 5,
+            "degraded": 3,
+            "by_dataset": {
+              "etth2": 0.5852682788067165,
+              "ettm2": -0.5112674283107133,
+              "exchange_rate": 19.632534529471123,
+              "weather": 2.7418603835892394
+            }
+          },
+          "high_complex_l1": {
+            "mean_relative_improvement_percent": 2.8122490085428997,
+            "median_relative_improvement_percent": 0.35050114581335334,
+            "improved": 6,
+            "degraded": 2,
+            "by_dataset": {
+              "etth2": 0.35050114581335334,
+              "ettm2": -0.3059775555048161,
+              "exchange_rate": 9.095046105560806,
+              "weather": 2.109426338302256
+            }
+          }
+        },
+        "A_bal_joint_vs_mse": {
+          "matched_settings": 8,
+          "cases": [
+            "etth2_720",
+            "etth2_96",
+            "ettm2_720",
+            "ettm2_96",
+            "exchange_rate_720",
+            "exchange_rate_96",
+            "weather_720",
+            "weather_96"
+          ],
+          "MSE": {
+            "mean_relative_improvement_percent": 0.573187956172791,
+            "median_relative_improvement_percent": 0.25730325053455183,
+            "improved": 6,
+            "degraded": 2,
+            "by_dataset": {
+              "etth2": 1.9669371392356305,
+              "ettm2": -0.42932320451194994,
+              "exchange_rate": 0.7501777814733268,
+              "weather": 0.004960108494156401
+            }
+          },
+          "MAE": {
+            "mean_relative_improvement_percent": 0.46661905582377067,
+            "median_relative_improvement_percent": 0.07273590736937563,
+            "improved": 6,
+            "degraded": 2,
+            "by_dataset": {
+              "etth2": 1.1873807770564293,
+              "ettm2": 0.01597425626145843,
+              "exchange_rate": 0.613047864962668,
+              "weather": 0.05007332501452688
+            }
+          },
+          "diff_mse": {
+            "mean_relative_improvement_percent": 0.6388805098304584,
+            "median_relative_improvement_percent": 0.06292916837967177,
+            "improved": 5,
+            "degraded": 3,
+            "by_dataset": {
+              "etth2": 3.757960401579813,
+              "ettm2": -0.13736449400635897,
+              "exchange_rate": -1.128003036631292,
+              "weather": 0.06292916837967177
+            }
+          },
+          "high_complex_l1": {
+            "mean_relative_improvement_percent": -0.42992365111211434,
+            "median_relative_improvement_percent": 0.01750486257198758,
+            "improved": 4,
+            "degraded": 4,
+            "by_dataset": {
+              "etth2": 0.44995296313867783,
+              "ettm2": -0.045586830487659435,
+              "exchange_rate": -2.271762587916315,
+              "weather": 0.1477018508168393
+            }
+          }
+        },
+        "A_bal_joint_vs_DLinear_joint": {
+          "matched_settings": 8,
+          "cases": [
+            "etth2_720",
+            "etth2_96",
+            "ettm2_720",
+            "ettm2_96",
+            "exchange_rate_720",
+            "exchange_rate_96",
+            "weather_720",
+            "weather_96"
+          ],
+          "MSE": {
+            "mean_relative_improvement_percent": 0.30185792699631014,
+            "median_relative_improvement_percent": 0.9585384705692201,
+            "improved": 4,
+            "degraded": 4,
+            "by_dataset": {
+              "etth2": -4.135955719314444,
+              "ettm2": 2.0417795455944967,
+              "exchange_rate": 2.0515735453326798,
+              "weather": 1.2500343363725075
+            }
+          },
+          "MAE": {
+            "mean_relative_improvement_percent": 0.07001635768339587,
+            "median_relative_improvement_percent": 0.813786588935872,
+            "improved": 5,
+            "degraded": 3,
+            "by_dataset": {
+              "etth2": -2.3402223948521206,
+              "ettm2": 1.6984549148482908,
+              "exchange_rate": -0.012901954277294791,
+              "weather": 0.934734865014708
+            }
+          },
+          "diff_mse": {
+            "mean_relative_improvement_percent": 10.008827002636627,
+            "median_relative_improvement_percent": 2.6925512764614687,
+            "improved": 5,
+            "degraded": 3,
+            "by_dataset": {
+              "etth2": -5.183338628214795,
+              "ettm2": 2.0251432194127506,
+              "exchange_rate": 38.02655988825161,
+              "weather": 5.16694353109694
+            }
+          },
+          "high_complex_l1": {
+            "mean_relative_improvement_percent": 4.175600422658456,
+            "median_relative_improvement_percent": 2.4575645106545085,
+            "improved": 6,
+            "degraded": 2,
+            "by_dataset": {
+              "etth2": -2.082223808960848,
+              "ettm2": 1.872104615746556,
+              "exchange_rate": 12.723450029703764,
+              "weather": 4.18907085414435
+            }
+          }
+        }
+      },
+      "2022": {
+        "architecture_under_mse": {
+          "matched_settings": 8,
+          "cases": [
+            "etth2_720",
+            "etth2_96",
+            "ettm2_720",
+            "ettm2_96",
+            "exchange_rate_720",
+            "exchange_rate_96",
+            "weather_720",
+            "weather_96"
+          ],
+          "MSE": {
+            "mean_relative_improvement_percent": 2.2444641692982312,
+            "median_relative_improvement_percent": 1.0025267831160256,
+            "improved": 4,
+            "degraded": 4,
+            "by_dataset": {
+              "etth2": 3.9207549406023334,
+              "ettm2": -2.5102705189156804,
+              "exchange_rate": 6.564845472390246,
+              "weather": 1.0025267831160256
+            }
+          },
+          "MAE": {
+            "mean_relative_improvement_percent": 0.6297331811079082,
+            "median_relative_improvement_percent": 0.1976529505160307,
+            "improved": 5,
+            "degraded": 3,
+            "by_dataset": {
+              "etth2": 1.4169271399674277,
+              "ettm2": -1.3731216832436388,
+              "exchange_rate": 1.9424821434642636,
+              "weather": 0.5326451242435803
+            }
+          },
+          "diff_mse": {
+            "mean_relative_improvement_percent": 13.29203010415374,
+            "median_relative_improvement_percent": 1.171496992942439,
+            "improved": 4,
+            "degraded": 4,
+            "by_dataset": {
+              "etth2": -7.18016511538847,
+              "ettm2": -0.7166680141020176,
+              "exchange_rate": 56.99348731652857,
+              "weather": 4.071466229576881
+            }
+          },
+          "high_complex_l1": {
+            "mean_relative_improvement_percent": 7.485213070877583,
+            "median_relative_improvement_percent": 3.3296609156737156,
+            "improved": 5,
+            "degraded": 3,
+            "by_dataset": {
+              "etth2": 0.7533372409529393,
+              "ettm2": -0.1811646928579269,
+              "exchange_rate": 25.81317902259719,
+              "weather": 3.555500712818133
+            }
+          }
+        },
+        "DLinear_joint_vs_mse": {
+          "matched_settings": 8,
+          "cases": [
+            "etth2_720",
+            "etth2_96",
+            "ettm2_720",
+            "ettm2_96",
+            "exchange_rate_720",
+            "exchange_rate_96",
+            "weather_720",
+            "weather_96"
+          ],
+          "MSE": {
+            "mean_relative_improvement_percent": -0.10079638423353549,
+            "median_relative_improvement_percent": 0.06880733362466529,
+            "improved": 5,
+            "degraded": 3,
+            "by_dataset": {
+              "etth2": 0.5375458601531713,
+              "ettm2": 0.009908866676727746,
+              "exchange_rate": -1.0643522920672832,
+              "weather": 0.11371202830324223
+            }
+          },
+          "MAE": {
+            "mean_relative_improvement_percent": -0.5798870852851481,
+            "median_relative_improvement_percent": 0.04830181530995903,
+            "improved": 5,
+            "degraded": 3,
+            "by_dataset": {
+              "etth2": 0.35412840273806867,
+              "ettm2": -0.0020267921167549385,
+              "exchange_rate": -2.780150429779238,
+              "weather": 0.10850047801733154
+            }
+          },
+          "diff_mse": {
+            "mean_relative_improvement_percent": 11.046812066283094,
+            "median_relative_improvement_percent": 1.4869305967295632,
+            "improved": 7,
+            "degraded": 1,
+            "by_dataset": {
+              "etth2": 0.7925629751311447,
+              "ettm2": -0.7350222547556018,
+              "exchange_rate": 42.05961486463926,
+              "weather": 2.0700926801175745
+            }
+          },
+          "high_complex_l1": {
+            "mean_relative_improvement_percent": 4.276668405276999,
+            "median_relative_improvement_percent": 1.346445125618484,
+            "improved": 7,
+            "degraded": 1,
+            "by_dataset": {
+              "etth2": 0.6300102906445337,
+              "ettm2": -0.45866430657739987,
+              "exchange_rate": 15.14958446334753,
+              "weather": 1.7857431736933327
+            }
+          }
+        },
+        "A_bal_joint_vs_mse": {
+          "matched_settings": 8,
+          "cases": [
+            "etth2_720",
+            "etth2_96",
+            "ettm2_720",
+            "ettm2_96",
+            "exchange_rate_720",
+            "exchange_rate_96",
+            "weather_720",
+            "weather_96"
+          ],
+          "MSE": {
+            "mean_relative_improvement_percent": 0.5950326036146203,
+            "median_relative_improvement_percent": 0.011067441464757133,
+            "improved": 4,
+            "degraded": 4,
+            "by_dataset": {
+              "etth2": 2.8575652912347094,
+              "ettm2": -0.03695808265207767,
+              "exchange_rate": -0.45154423558890766,
+              "weather": 0.011067441464757133
+            }
+          },
+          "MAE": {
+            "mean_relative_improvement_percent": 0.4686815776351369,
+            "median_relative_improvement_percent": 0.0027399281132600706,
+            "improved": 4,
+            "degraded": 4,
+            "by_dataset": {
+              "etth2": 2.3597679679250194,
+              "ettm2": -0.2430751201954573,
+              "exchange_rate": -0.29282312939203914,
+              "weather": 0.05085659220302463
+            }
+          },
+          "diff_mse": {
+            "mean_relative_improvement_percent": 0.8487772419602343,
+            "median_relative_improvement_percent": -0.1468382015170966,
+            "improved": 4,
+            "degraded": 4,
+            "by_dataset": {
+              "etth2": 5.7048256667461,
+              "ettm2": -0.12020033631149896,
+              "exchange_rate": -2.2570208793249003,
+              "weather": 0.06750451673123714
+            }
+          },
+          "high_complex_l1": {
+            "mean_relative_improvement_percent": 0.3671485054653936,
+            "median_relative_improvement_percent": 0.15881254100923448,
+            "improved": 5,
+            "degraded": 3,
+            "by_dataset": {
+              "etth2": 2.030818967837056,
+              "ettm2": -0.014201525726909026,
+              "exchange_rate": -0.7815343914408079,
+              "weather": 0.23351097119223563
+            }
+          }
+        },
+        "A_bal_joint_vs_DLinear_joint": {
+          "matched_settings": 8,
+          "cases": [
+            "etth2_720",
+            "etth2_96",
+            "ettm2_720",
+            "ettm2_96",
+            "exchange_rate_720",
+            "exchange_rate_96",
+            "weather_720",
+            "weather_96"
+          ],
+          "MSE": {
+            "mean_relative_improvement_percent": 2.9406405309999313,
+            "median_relative_improvement_percent": 0.9010864731684554,
+            "improved": 4,
+            "degraded": 4,
+            "by_dataset": {
+              "etth2": 6.171382207584086,
+              "ettm2": -2.557973188247331,
+              "exchange_rate": 7.248066631494515,
+              "weather": 0.9010864731684554
+            }
+          },
+          "MAE": {
+            "mean_relative_improvement_percent": 1.6897388798284658,
+            "median_relative_improvement_percent": 0.1521625693716666,
+            "improved": 5,
+            "degraded": 3,
+            "by_dataset": {
+              "etth2": 3.3837080181545574,
+              "ettm2": -1.6148788114594859,
+              "exchange_rate": 4.514821789087581,
+              "weather": 0.47530452353121144
+            }
+          },
+          "diff_mse": {
+            "mean_relative_improvement_percent": 5.675222027968446,
+            "median_relative_improvement_percent": 2.1119994433221825,
+            "improved": 6,
+            "degraded": 2,
+            "by_dataset": {
+              "etth2": -2.183754886521694,
+              "ettm2": -0.11068593401842297,
+              "exchange_rate": 22.883329489091718,
+              "weather": 2.1119994433221825
+            }
+          },
+          "high_complex_l1": {
+            "mean_relative_improvement_percent": 4.055381228039789,
+            "median_relative_improvement_percent": 2.0308825055041,
+            "improved": 6,
+            "degraded": 2,
+            "by_dataset": {
+              "etth2": 2.111331239307729,
+              "ettm2": 0.25508209950154126,
+              "exchange_rate": 11.824229067845788,
+              "weather": 2.0308825055041
+            }
+          }
+        }
+      },
+      "2023": {
+        "architecture_under_mse": {
+          "matched_settings": 8,
+          "cases": [
+            "etth2_720",
+            "etth2_96",
+            "ettm2_720",
+            "ettm2_96",
+            "exchange_rate_720",
+            "exchange_rate_96",
+            "weather_720",
+            "weather_96"
+          ],
+          "MSE": {
+            "mean_relative_improvement_percent": 0.3220464167454543,
+            "median_relative_improvement_percent": -0.622275440868203,
+            "improved": 4,
+            "degraded": 4,
+            "by_dataset": {
+              "etth2": -7.065134533995055,
+              "ettm2": 2.126249974676908,
+              "exchange_rate": 5.018823540290446,
+              "weather": 1.2082466860095176
+            }
+          },
+          "MAE": {
+            "mean_relative_improvement_percent": 0.36349189614698624,
+            "median_relative_improvement_percent": -0.06400941866256393,
+            "improved": 4,
+            "degraded": 4,
+            "by_dataset": {
+              "etth2": -3.0668790399760226,
+              "ettm2": 1.5774372753105728,
+              "exchange_rate": 1.886039788580562,
+              "weather": 1.0573695606728328
+            }
+          },
+          "diff_mse": {
+            "mean_relative_improvement_percent": 9.554232283484419,
+            "median_relative_improvement_percent": 0.866620851318245,
+            "improved": 4,
+            "degraded": 4,
+            "by_dataset": {
+              "etth2": -6.489623143052059,
+              "ettm2": -1.504268807488962,
+              "exchange_rate": 42.10262860200198,
+              "weather": 4.108192482476719
+            }
+          },
+          "high_complex_l1": {
+            "mean_relative_improvement_percent": 4.739669321503361,
+            "median_relative_improvement_percent": 2.5361820964813155,
+            "improved": 5,
+            "degraded": 3,
+            "by_dataset": {
+              "etth2": -0.13482910410973492,
+              "ettm2": -0.8481454271041411,
+              "exchange_rate": 16.070351040742153,
+              "weather": 3.871300776485165
+            }
+          }
+        },
+        "DLinear_joint_vs_mse": {
+          "matched_settings": 8,
+          "cases": [
+            "etth2_720",
+            "etth2_96",
+            "ettm2_720",
+            "ettm2_96",
+            "exchange_rate_720",
+            "exchange_rate_96",
+            "weather_720",
+            "weather_96"
+          ],
+          "MSE": {
+            "mean_relative_improvement_percent": 0.1535351278454694,
+            "median_relative_improvement_percent": 0.12585709940821643,
+            "improved": 6,
+            "degraded": 2,
+            "by_dataset": {
+              "etth2": -0.013983123187183422,
+              "ettm2": 0.15764975465664133,
+              "exchange_rate": 0.3446167805042033,
+              "weather": 0.12585709940821643
+            }
+          },
+          "MAE": {
+            "mean_relative_improvement_percent": 0.022298306714622906,
+            "median_relative_improvement_percent": 0.07616621078467833,
+            "improved": 6,
+            "degraded": 2,
+            "by_dataset": {
+              "etth2": 0.00903655767421907,
+              "ettm2": 0.09119832124602767,
+              "exchange_rate": -0.12485800534405844,
+              "weather": 0.11381635328230333
+            }
+          },
+          "diff_mse": {
+            "mean_relative_improvement_percent": 8.649093991488211,
+            "median_relative_improvement_percent": 1.1817080622582743,
+            "improved": 8,
+            "degraded": 0,
+            "by_dataset": {
+              "etth2": 0.4602796415933086,
+              "ettm2": 0.40906614225891813,
+              "exchange_rate": 31.65760037334196,
+              "weather": 2.0694298087586604
+            }
+          },
+          "high_complex_l1": {
+            "mean_relative_improvement_percent": 2.9752602790828626,
+            "median_relative_improvement_percent": 1.0746709564202372,
+            "improved": 8,
+            "degraded": 0,
+            "by_dataset": {
+              "etth2": 0.2918129900483124,
+              "ettm2": 0.32173952122557803,
+              "exchange_rate": 9.441403943317288,
+              "weather": 1.8460846617402715
+            }
+          }
+        },
+        "A_bal_joint_vs_mse": {
+          "matched_settings": 8,
+          "cases": [
+            "etth2_720",
+            "etth2_96",
+            "ettm2_720",
+            "ettm2_96",
+            "exchange_rate_720",
+            "exchange_rate_96",
+            "weather_720",
+            "weather_96"
+          ],
+          "MSE": {
+            "mean_relative_improvement_percent": -0.07105073995611055,
+            "median_relative_improvement_percent": -0.00566361711122898,
+            "improved": 3,
+            "degraded": 5,
+            "by_dataset": {
+              "etth2": -0.5674881042032509,
+              "ettm2": -0.516444841527891,
+              "exchange_rate": 0.7930501975317195,
+              "weather": 0.006679788374980289
+            }
+          },
+          "MAE": {
+            "mean_relative_improvement_percent": 0.05540268210588728,
+            "median_relative_improvement_percent": -0.0015408356254131839,
+            "improved": 3,
+            "degraded": 5,
+            "by_dataset": {
+              "etth2": -0.16381655355931501,
+              "ettm2": -0.5457320529210885,
+              "exchange_rate": 0.878602920132665,
+              "weather": 0.052556414771287585
+            }
+          },
+          "diff_mse": {
+            "mean_relative_improvement_percent": -2.7071723606184874,
+            "median_relative_improvement_percent": -0.7439475694518083,
+            "improved": 2,
+            "degraded": 6,
+            "by_dataset": {
+              "etth2": -0.616345643821592,
+              "ettm2": -3.569024379415675,
+              "exchange_rate": -6.709641445700887,
+              "weather": 0.06632202646420504
+            }
+          },
+          "high_complex_l1": {
+            "mean_relative_improvement_percent": -1.1826903281316568,
+            "median_relative_improvement_percent": -0.3590464636093693,
+            "improved": 2,
+            "degraded": 6,
+            "by_dataset": {
+              "etth2": -0.3285965071404662,
+              "ettm2": -2.138336734376245,
+              "exchange_rate": -2.4197676354245967,
+              "weather": 0.15593956441468104
+            }
+          }
+        },
+        "A_bal_joint_vs_DLinear_joint": {
+          "matched_settings": 8,
+          "cases": [
+            "etth2_720",
+            "etth2_96",
+            "ettm2_720",
+            "ettm2_96",
+            "exchange_rate_720",
+            "exchange_rate_96",
+            "weather_720",
+            "weather_96"
+          ],
+          "MSE": {
+            "mean_relative_improvement_percent": 0.17063936609593428,
+            "median_relative_improvement_percent": -0.7465190701618052,
+            "improved": 4,
+            "degraded": 4,
+            "by_dataset": {
+              "etth2": -7.646045126152301,
+              "ettm2": 1.484559902442406,
+              "exchange_rate": 5.753560515383987,
+              "weather": 1.0904821727096448
+            }
+          },
+          "MAE": {
+            "mean_relative_improvement_percent": 0.43498416992985844,
+            "median_relative_improvement_percent": -0.15901095133704635,
+            "improved": 4,
+            "degraded": 4,
+            "by_dataset": {
+              "etth2": -3.2417318826515773,
+              "ettm2": 0.9627746685023308,
+              "exchange_rate": 3.0222040627492563,
+              "weather": 0.9966898311194239
+            }
+          },
+          "diff_mse": {
+            "mean_relative_improvement_percent": -0.046057065709377676,
+            "median_relative_improvement_percent": -1.6009259279603505,
+            "improved": 3,
+            "degraded": 5,
+            "by_dataset": {
+              "etth2": -7.639715233238109,
+              "ettm2": -5.55432167180866,
+              "exchange_rate": 10.861233575140172,
+              "weather": 2.1485750670690864
+            }
+          },
+          "high_complex_l1": {
+            "mean_relative_improvement_percent": 0.8255409876879339,
+            "median_relative_improvement_percent": -0.43565875477756255,
+            "improved": 4,
+            "degraded": 4,
+            "by_dataset": {
+              "etth2": -0.7591965862665695,
+              "ettm2": -3.334138561363975,
+              "exchange_rate": 5.179640389934826,
+              "weather": 2.2158587084474544
+            }
+          }
+        }
+      }
+    },
+    "main_per_seed": {
+      "2021": {
+        "matched_settings": 24,
+        "cases": [
+          "electricity_192",
+          "electricity_336",
+          "electricity_720",
+          "electricity_96",
+          "etth1_192",
+          "etth1_336",
+          "etth1_720",
+          "etth1_96",
+          "etth2_192",
+          "etth2_336",
+          "etth2_720",
+          "etth2_96",
+          "ettm2_192",
+          "ettm2_336",
+          "ettm2_720",
+          "ettm2_96",
+          "exchange_rate_192",
+          "exchange_rate_336",
+          "exchange_rate_720",
+          "exchange_rate_96",
+          "weather_192",
+          "weather_336",
+          "weather_720",
+          "weather_96"
+        ],
+        "MSE": {
+          "mean_relative_improvement_percent": 0.09071326615974203,
+          "median_relative_improvement_percent": 1.181773546026188,
+          "improved": 13,
+          "degraded": 11,
+          "by_dataset": {
+            "electricity": 1.738849956206237,
+            "etth1": -2.0384751530040877,
+            "etth2": -2.2993921341983468,
+            "ettm2": -1.1279457829124095,
+            "exchange_rate": 2.800451849344876,
+            "weather": 1.4707908615221839
+          }
+        },
+        "MAE": {
+          "mean_relative_improvement_percent": 0.41131423430148295,
+          "median_relative_improvement_percent": 0.8863267153007115,
+          "improved": 14,
+          "degraded": 10,
+          "by_dataset": {
+            "electricity": 1.5086394985997842,
+            "etth1": -0.2546235852429163,
+            "etth2": -0.9011327684797593,
+            "ettm2": -0.15878734808229822,
+            "exchange_rate": 1.3034669804404708,
+            "weather": 0.9703226285736166
+          }
+        },
+        "diff_mse": {
+          "mean_relative_improvement_percent": 6.3075396170239,
+          "median_relative_improvement_percent": 1.5184786001501194,
+          "improved": 16,
+          "degraded": 8,
+          "by_dataset": {
+            "electricity": 1.4577278202063948,
+            "etth1": 1.8126150959066472,
+            "etth2": -8.228846016045821,
+            "ettm2": 1.0603862867301361,
+            "exchange_rate": 36.1227590917561,
+            "weather": 5.620595423589936
+          }
+        },
+        "high_complex_l1": {
+          "mean_relative_improvement_percent": 3.3201991926101115,
+          "median_relative_improvement_percent": 0.8944577939528187,
+          "improved": 16,
+          "degraded": 8,
+          "by_dataset": {
+            "electricity": 0.640947499132985,
+            "etth1": 1.1536442761275578,
+            "etth2": -2.3980214964742674,
+            "ettm2": 1.0022596636194592,
+            "exchange_rate": 14.9409894836557,
+            "weather": 4.581375729599236
+          }
+        }
+      },
+      "2022": {
+        "matched_settings": 24,
+        "cases": [
+          "electricity_192",
+          "electricity_336",
+          "electricity_720",
+          "electricity_96",
+          "etth1_192",
+          "etth1_336",
+          "etth1_720",
+          "etth1_96",
+          "etth2_192",
+          "etth2_336",
+          "etth2_720",
+          "etth2_96",
+          "ettm2_192",
+          "ettm2_336",
+          "ettm2_720",
+          "ettm2_96",
+          "exchange_rate_192",
+          "exchange_rate_336",
+          "exchange_rate_720",
+          "exchange_rate_96",
+          "weather_192",
+          "weather_336",
+          "weather_720",
+          "weather_96"
+        ],
+        "MSE": {
+          "mean_relative_improvement_percent": -0.09085830510277089,
+          "median_relative_improvement_percent": 0.9666167984292373,
+          "improved": 13,
+          "degraded": 11,
+          "by_dataset": {
+            "electricity": 1.7008655039545906,
+            "etth1": -4.890097317178127,
+            "etth2": 2.5048651024773303,
+            "ettm2": -1.571750680053749,
+            "exchange_rate": 0.3374637443430504,
+            "weather": 1.3735038158402797
+          }
+        },
+        "MAE": {
+          "mean_relative_improvement_percent": 0.13172598792937176,
+          "median_relative_improvement_percent": 0.5491182462194655,
+          "improved": 15,
+          "degraded": 9,
+          "by_dataset": {
+            "electricity": 1.6131477160170187,
+            "etth1": -1.92773153528491,
+            "etth2": 1.6015476628256002,
+            "ettm2": -1.1775797752781092,
+            "exchange_rate": -0.22032755119018033,
+            "weather": 0.9012994104868111
+          }
+        },
+        "diff_mse": {
+          "mean_relative_improvement_percent": 8.308803878740814,
+          "median_relative_improvement_percent": 1.5057243482929084,
+          "improved": 15,
+          "degraded": 9,
+          "by_dataset": {
+            "electricity": 1.3343712535602377,
+            "etth1": -2.529365771770814,
+            "etth2": -6.429826370164498,
+            "ettm2": 0.42827759850626035,
+            "exchange_rate": 53.236344051617166,
+            "weather": 3.81302251069654
+          }
+        },
+        "high_complex_l1": {
+          "mean_relative_improvement_percent": 4.271213112839621,
+          "median_relative_improvement_percent": 0.6314017599073241,
+          "improved": 15,
+          "degraded": 9,
+          "by_dataset": {
+            "electricity": 0.572470144078327,
+            "etth1": -0.8733221388443707,
+            "etth2": -0.21637826848835684,
+            "ettm2": 0.5689234489437534,
+            "exchange_rate": 22.223365507145786,
+            "weather": 3.352219984202584
+          }
+        }
+      },
+      "2023": {
+        "matched_settings": 24,
+        "cases": [
+          "electricity_192",
+          "electricity_336",
+          "electricity_720",
+          "electricity_96",
+          "etth1_192",
+          "etth1_336",
+          "etth1_720",
+          "etth1_96",
+          "etth2_192",
+          "etth2_336",
+          "etth2_720",
+          "etth2_96",
+          "ettm2_192",
+          "ettm2_336",
+          "ettm2_720",
+          "ettm2_96",
+          "exchange_rate_192",
+          "exchange_rate_336",
+          "exchange_rate_720",
+          "exchange_rate_96",
+          "weather_192",
+          "weather_336",
+          "weather_720",
+          "weather_96"
+        ],
+        "MSE": {
+          "mean_relative_improvement_percent": -0.5943160547354026,
+          "median_relative_improvement_percent": 0.25582589549794643,
+          "improved": 13,
+          "degraded": 11,
+          "by_dataset": {
+            "electricity": 1.7223883367974562,
+            "etth1": -1.8552720233878022,
+            "etth2": -5.774175482362382,
+            "ettm2": -0.7986430014183088,
+            "exchange_rate": 1.7247881130889984,
+            "weather": 1.415017728869622
+          }
+        },
+        "MAE": {
+          "mean_relative_improvement_percent": 0.08792464879175253,
+          "median_relative_improvement_percent": 0.6225389214298382,
+          "improved": 15,
+          "degraded": 9,
+          "by_dataset": {
+            "electricity": 1.6995995932927388,
+            "etth1": -0.3368933411477065,
+            "etth2": -2.0254731001793536,
+            "ettm2": 0.003374834403097049,
+            "exchange_rate": 0.3210203715524158,
+            "weather": 0.8659195348293236
+          }
+        },
+        "diff_mse": {
+          "mean_relative_improvement_percent": 5.643627276843775,
+          "median_relative_improvement_percent": 1.4159966790073086,
+          "improved": 16,
+          "degraded": 8,
+          "by_dataset": {
+            "electricity": 1.3969447948119744,
+            "etth1": 2.539256204035256,
+            "etth2": -9.118705616849882,
+            "ettm2": -1.3500499140522648,
+            "exchange_rate": 37.07173250162015,
+            "weather": 3.3225856914974177
+          }
+        },
+        "high_complex_l1": {
+          "mean_relative_improvement_percent": 2.803097514970132,
+          "median_relative_improvement_percent": 0.5951706061614159,
+          "improved": 18,
+          "degraded": 6,
+          "by_dataset": {
+            "electricity": 0.5478501664481661,
+            "etth1": 1.6867544042494687,
+            "etth2": -2.142047478987008,
+            "ettm2": -0.8355347052226347,
+            "exchange_rate": 14.51519651850131,
+            "weather": 3.0463661848314896
+          }
+        }
+      }
+    },
+    "main_consistency": {
+      "matched_settings": 24,
+      "MSE": {
+        "all_three_improve": 9,
+        "all_three_degrade": 4,
+        "all_three_equal": 0,
+        "improvement_percent_by_case_seed2021_2022_2023": {
+          "electricity_192": [
+            1.343913964185739,
+            1.4074951896361432,
+            1.4016092678138525
+          ],
+          "electricity_336": [
+            1.6419110614570465,
+            1.801917679525178,
+            1.9458776246196408
+          ],
+          "electricity_720": [
+            2.510030467298019,
+            2.416289428774554,
+            2.1578614575647914
+          ],
+          "electricity_96": [
+            1.459544331884144,
+            1.1777597178824872,
+            1.3842049971915404
+          ],
+          "etth1_192": [
+            -2.2418705423143503,
+            -2.406366596660958,
+            -2.4453031301313377
+          ],
+          "etth1_336": [
+            -4.9532607424896735,
+            -3.543318743422863,
+            0.2968825964270949
+          ],
+          "etth1_720": [
+            -4.033246986672134,
+            -16.384807968388504,
+            -8.15920455191268
+          ],
+          "etth1_96": [
+            3.0744776594598067,
+            2.774104039759817,
+            2.8865369920657136
+          ],
+          "etth2_192": [
+            -2.2684910297958716,
+            0.7554738789759874,
+            -7.692673140746931
+          ],
+          "etth2_336": [
+            1.019633127866637,
+            -4.064156937535213,
+            -0.07909583652188079
+          ],
+          "etth2_720": [
+            -0.0928458958024736,
+            3.8824121695993585,
+            -8.916764179482106
+          ],
+          "etth2_96": [
+            -7.85586473906168,
+            9.445731298869187,
+            -6.408168772698608
+          ],
+          "ettm2_192": [
+            -2.5749710812583704,
+            5.235390150352092,
+            -0.5051210822376806
+          ],
+          "ettm2_336": [
+            -6.071490133934909,
+            -6.428833301544357,
+            -5.968955748604365
+          ],
+          "ettm2_720": [
+            1.5439080715762166,
+            -1.913195278513502,
+            4.70982540925533
+          ],
+          "ettm2_96": [
+            2.590770011967425,
+            -3.18036429050923,
+            -1.4303205840865196
+          ],
+          "exchange_rate_192": [
+            -8.66147635833694,
+            -5.4518892749784165,
+            7.889393814509282
+          ],
+          "exchange_rate_336": [
+            4.780804979772357,
+            -5.542354470222843,
+            -12.783282227982173
+          ],
+          "exchange_rate_720": [
+            17.90832240594835,
+            26.25801375454634,
+            17.810441814500887
+          ],
+          "exchange_rate_96": [
+            -2.8258436300042655,
+            -13.913915031972879,
+            -6.017400948672003
+          ],
+          "weather_192": [
+            1.5590219807715577,
+            2.2474064674314675,
+            1.8581782614376596
+          ],
+          "weather_336": [
+            1.5349050726438218,
+            1.2192850650037168,
+            1.3720495900625296
+          ],
+          "weather_720": [
+            -0.03218426363524873,
+            -0.05719947832329986,
+            0.21476919456879795
+          ],
+          "weather_96": [
+            2.821420656308604,
+            2.084523209249234,
+            2.2150738694095007
+          ]
+        }
+      },
+      "MAE": {
+        "all_three_improve": 10,
+        "all_three_degrade": 3,
+        "all_three_equal": 0,
+        "improvement_percent_by_case_seed2021_2022_2023": {
+          "electricity_192": [
+            1.2075369473850017,
+            1.0819336254676126,
+            1.285544015515938
+          ],
+          "electricity_336": [
+            1.6266704446663893,
+            1.88796947615687,
+            1.841124943408623
+          ],
+          "electricity_720": [
+            1.9683828999296549,
+            2.5536281399606398,
+            2.6742403807906823
+          ],
+          "electricity_96": [
+            1.2319677024180908,
+            0.9290596224829528,
+            0.9974890334557118
+          ],
+          "etth1_192": [
+            -0.6205037265646585,
+            0.4041539920033199,
+            -0.507008722554092
+          ],
+          "etth1_336": [
+            -1.3636309086651366,
+            -1.9185778039263912,
+            1.6886853097097476
+          ],
+          "etth1_720": [
+            -0.5587307734830738,
+            -7.837977403488905,
+            -3.0492046026323605
+          ],
+          "etth1_96": [
+            1.5243710677412037,
+            1.641475074272336,
+            0.5199546508858788
+          ],
+          "etth2_192": [
+            -0.2085925149396095,
+            0.8300940581613458,
+            -2.9698336967157957
+          ],
+          "etth2_336": [
+            1.0912820706644788,
+            -1.8541600278393355,
+            1.3342368764420298
+          ],
+          "etth2_720": [
+            -0.3355404969892506,
+            0.20884829291936136,
+            -4.649221082108146
+          ],
+          "etth2_96": [
+            -4.151680132654656,
+            7.221408328061029,
+            -1.8170744983355025
+          ],
+          "ettm2_192": [
+            -1.6908923743892412,
+            2.8034591175844836,
+            0.12994673046524685
+          ],
+          "ettm2_336": [
+            -2.3603052307391126,
+            -4.281601366386356,
+            -2.224045300960298
+          ],
+          "ettm2_720": [
+            1.7524753609818977,
+            -1.0348238743091098,
+            3.011868023939268
+          ],
+          "ettm2_96": [
+            1.6635728518172632,
+            -2.1973529780014545,
+            -0.9042701158318289
+          ],
+          "exchange_rate_192": [
+            -4.032979183014174,
+            -0.5569378142310066,
+            4.125295282561014
+          ],
+          "exchange_rate_336": [
+            1.4837248107349321,
+            -3.577057946069595,
+            -8.522392894666787
+          ],
+          "exchange_rate_720": [
+            10.461475377800777,
+            14.78239219957469,
+            10.127217929273257
+          ],
+          "exchange_rate_96": [
+            -2.6983530837596525,
+            -11.52970664403481,
+            -4.446038830957821
+          ],
+          "weather_192": [
+            0.9674792317371339,
+            1.7447544463605968,
+            0.6696469557481155
+          ],
+          "weather_336": [
+            0.8051741988642891,
+            0.694082500435611,
+            0.575430887111561
+          ],
+          "weather_720": [
+            0.4363536314937355,
+            0.1919566323413502,
+            0.8018814445690414
+          ],
+          "weather_96": [
+            1.672283452199308,
+            0.9744040628096862,
+            1.4167188518885765
+          ]
+        }
+      },
+      "diff_mse": {
+        "all_three_improve": 12,
+        "all_three_degrade": 4,
+        "all_three_equal": 0,
+        "improvement_percent_by_case_seed2021_2022_2023": {
+          "electricity_192": [
+            1.2848449430686082,
+            1.3181139428748323,
+            1.2836630985956887
+          ],
+          "electricity_336": [
+            1.2830666463415574,
+            1.487357389654187,
+            1.5483302594189285
+          ],
+          "electricity_720": [
+            1.9332758722685361,
+            1.6231198386204682,
+            1.549472093797566
+          ],
+          "electricity_96": [
+            1.3297238191468774,
+            0.9088938430914628,
+            1.206313727435715
+          ],
+          "etth1_192": [
+            0.8665496530625205,
+            1.5240913069316298,
+            -0.2327810155986043
+          ],
+          "etth1_336": [
+            -0.8456171529505951,
+            -5.774503797242092,
+            14.624557188170417
+          ],
+          "etth1_720": [
+            5.522294502361302,
+            -4.966829434488229,
+            0.06129018355709448
+          ],
+          "etth1_96": [
+            1.7072333811533613,
+            -0.9002211622845646,
+            -4.296041539987883
+          ],
+          "etth2_192": [
+            -7.886957381429549,
+            -6.649086676548732,
+            -11.94630598940558
+          ],
+          "etth2_336": [
+            -15.891930449715597,
+            -16.24451893748555,
+            -10.23934465834262
+          ],
+          "etth2_720": [
+            -5.105582150351284,
+            -13.308367521127629,
+            -9.07646051546671
+          ],
+          "etth2_96": [
+            -4.030914082686854,
+            10.482667654503919,
+            -5.212711304184614
+          ],
+          "ettm2_192": [
+            3.1621168859889304,
+            7.708959526566184,
+            4.24152622662085
+          ],
+          "ettm2_336": [
+            -1.9466822208357382,
+            -4.319859474441645,
+            0.603260070424938
+          ],
+          "ettm2_720": [
+            -1.2805517411034417,
+            -1.197518350227078,
+            -7.762888780730703
+          ],
+          "ettm2_96": [
+            4.306662222870794,
+            -0.478471307872419,
+            -2.4820971725241447
+          ],
+          "exchange_rate_192": [
+            -5.27414388849381,
+            52.361207909049746,
+            27.219593403725884
+          ],
+          "exchange_rate_336": [
+            57.24211432771159,
+            48.597624880471976,
+            46.609985631193354
+          ],
+          "exchange_rate_720": [
+            77.81502017282921,
+            49.38600347366204,
+            59.64520077521856
+          ],
+          "exchange_rate_96": [
+            14.708045754977428,
+            62.600539943284886,
+            14.812150196342788
+          ],
+          "weather_192": [
+            3.228437114335636,
+            3.14911580568471,
+            2.412783548027697
+          ],
+          "weather_336": [
+            3.798257163223817,
+            3.8302739845306077,
+            2.533592474719404
+          ],
+          "weather_720": [
+            12.634948571161775,
+            5.241303514512818,
+            5.1862242697992444
+          ],
+          "weather_96": [
+            2.820738845638515,
+            3.031396738058023,
+            3.1577424734433257
+          ]
+        }
+      },
+      "high_complex_l1": {
+        "all_three_improve": 13,
+        "all_three_degrade": 3,
+        "all_three_equal": 0,
+        "improvement_percent_by_case_seed2021_2022_2023": {
+          "electricity_192": [
+            0.5250172972859679,
+            0.5353356273001819,
+            0.507864385665191
+          ],
+          "electricity_336": [
+            0.5627359485263828,
+            0.5924650086798655,
+            0.5727005345566694
+          ],
+          "electricity_720": [
+            0.9457632226191781,
+            0.6703385111347826,
+            0.6176406777661625
+          ],
+          "electricity_96": [
+            0.5302735281004112,
+            0.49174142919847785,
+            0.4931950678046415
+          ],
+          "etth1_192": [
+            0.8431523652864592,
+            1.0205358851128499,
+            0.008607176954655849
+          ],
+          "etth1_336": [
+            -0.24879298744895362,
+            -2.3617677336059684,
+            8.078574903233582
+          ],
+          "etth1_720": [
+            2.986114018605135,
+            -1.973958760018668,
+            0.2855509384880772
+          ],
+          "etth1_96": [
+            1.0341037080675908,
+            -0.17809794686569624,
+            -1.6257154016784403
+          ],
+          "etth2_192": [
+            -3.1508895810402837,
+            -2.638544007860566,
+            -4.029478588831958
+          ],
+          "etth2_336": [
+            -2.9921361179324313,
+            -3.6492185883555184,
+            -3.6075936552596444
+          ],
+          "etth2_720": [
+            -1.9327538088501406,
+            -2.0340307606674823,
+            1.3290961561414516
+          ],
+          "etth2_96": [
+            -1.5163064780742141,
+            7.456280282930139,
+            -2.260213827997881
+          ],
+          "ettm2_192": [
+            2.0116240731160584,
+            4.749166814679984,
+            2.1605547553862237
+          ],
+          "ettm2_336": [
+            -1.1353879687066915,
+            -2.0830340652630674,
+            0.4976192120496159
+          ],
+          "ettm2_720": [
+            -0.2001705512941543,
+            -0.13278643555016956,
+            -4.331407743300719
+          ],
+          "ettm2_96": [
+            3.332973101362624,
+            -0.2576525180917333,
+            -1.6689050450256593
+          ],
+          "exchange_rate_192": [
+            -4.720388193308578,
+            18.97536291104278,
+            14.721893749936655
+          ],
+          "exchange_rate_336": [
+            24.810541695903144,
+            19.502236953985353,
+            15.61967359721772
+          ],
+          "exchange_rate_720": [
+            36.17986631517168,
+            22.39608594749909,
+            24.29365172307468
+          ],
+          "exchange_rate_96": [
+            3.493938116856554,
+            28.019776216055924,
+            3.4255670037761865
+          ],
+          "weather_192": [
+            2.908236379136564,
+            2.8783235427584986,
+            2.2833267266142765
+          ],
+          "weather_336": [
+            3.0099160887253396,
+            2.9691594828361145,
+            1.8590932503033564
+          ],
+          "weather_720": [
+            8.914637189466301,
+            3.984707946717192,
+            4.287123288818928
+          ],
+          "weather_96": [
+            3.492713261068736,
+            3.576688964498531,
+            3.7559214735893964
+          ]
+        }
+      }
+    },
+    "factorial_consistency": {
+      "architecture_under_mse": {
+        "matched_settings": 8,
+        "MSE": {
+          "all_three_improve": 2,
+          "all_three_degrade": 1,
+          "all_three_equal": 0,
+          "improvement_percent_by_case_seed2021_2022_2023": {
+            "etth2_720": [
+              -2.5456842122011825,
+              3.8422564202082232,
+              -8.905342257888327
+            ],
+            "etth2_96": [
+              -9.54496859971432,
+              3.9992534609964436,
+              -5.224926810101782
+            ],
+            "ettm2_720": [
+              2.441840939147788,
+              -1.7023284706207065,
+              5.697649632540669
+            ],
+            "ettm2_96": [
+              2.530571575122176,
+              -3.3182125672106544,
+              -1.4451496831868527
+            ],
+            "exchange_rate_720": [
+              17.534883124557364,
+              26.695005353907163,
+              17.949422245856972
+            ],
+            "exchange_rate_96": [
+              -3.914357344772257,
+              -13.565314409126671,
+              -7.91177516527608
+            ],
+            "weather_720": [
+              -0.043080107631454645,
+              -0.0847166114647413,
+              0.20059880145044673
+            ],
+            "weather_96": [
+              2.822364188072257,
+              2.0897701776967925,
+              2.2158945705685884
+            ]
+          }
+        },
+        "MAE": {
+          "all_three_improve": 3,
+          "all_three_degrade": 1,
+          "all_three_equal": 0,
+          "improvement_percent_by_case_seed2021_2022_2023": {
+            "etth2_720": [
+              -2.9010018223830203,
+              0.2407972517080137,
+              -4.6480101733161305
+            ],
+            "etth2_96": [
+              -4.028537529714171,
+              2.5930570282268417,
+              -1.4857479066359147
+            ],
+            "ettm2_720": [
+              1.7905235353838256,
+              -0.4255071217121653,
+              4.057202754964784
+            ],
+            "ettm2_96": [
+              1.594009293885923,
+              -2.3207362447751123,
+              -0.9023282043436387
+            ],
+            "exchange_rate_720": [
+              9.956091290318735,
+              14.84025395388544,
+              10.322722210674694
+            ],
+            "exchange_rate_96": [
+              -3.3856939310396905,
+              -10.955289666956913,
+              -6.55064263351357
+            ],
+            "weather_720": [
+              0.41109270172416945,
+              0.15450864932404773,
+              0.7743093670185108
+            ],
+            "weather_96": [
+              1.5986975355737343,
+              0.910781599163113,
+              1.3404297543271548
+            ]
+          }
+        },
+        "diff_mse": {
+          "all_three_improve": 4,
+          "all_three_degrade": 3,
+          "all_three_equal": 0,
+          "improvement_percent_by_case_seed2021_2022_2023": {
+            "etth2_720": [
+              -14.04704334974356,
+              -12.913468447691056,
+              -8.483007387855812
+            ],
+            "etth2_96": [
+              -3.6947038223202,
+              -1.4468617830858843,
+              -4.496238898248306
+            ],
+            "ettm2_720": [
+              -0.8864894852803396,
+              -0.8215499084313516,
+              -1.342060703442094
+            ],
+            "ettm2_96": [
+              4.195653109963093,
+              -0.6117861197726837,
+              -1.6664769115358302
+            ],
+            "exchange_rate_720": [
+              77.58959993042745,
+              50.730486534749055,
+              60.13278312088923
+            ],
+            "exchange_rate_96": [
+              17.402283669782893,
+              63.25648809830808,
+              24.072474083114727
+            ],
+            "weather_720": [
+              12.593341952048387,
+              5.1881523534962,
+              5.141082558874855
+            ],
+            "weather_96": [
+              2.74462957851761,
+              2.9547801056575618,
+              3.075302406078584
+            ]
+          }
+        },
+        "high_complex_l1": {
+          "all_three_improve": 4,
+          "all_three_degrade": 0,
+          "all_three_equal": 0,
+          "improvement_percent_by_case_seed2021_2022_2023": {
+            "etth2_720": [
+              -2.9134260042732008,
+              -1.796421529619141,
+              1.5540651212176515
+            ],
+            "etth2_96": [
+              -1.462527335733177,
+              3.3030960115250196,
+              -1.8237233294371213
+            ],
+            "ettm2_720": [
+              0.04699689014981967,
+              -0.014860125717852668,
+              -0.5696415519778952
+            ],
+            "ettm2_96": [
+              3.181830260360563,
+              -0.34746925999800116,
+              -1.126649302230387
+            ],
+            "exchange_rate_720": [
+              37.99599206657326,
+              24.687397537388545,
+              24.512128895208484
+            ],
+            "exchange_rate_96": [
+              5.027253579907787,
+              26.93896050780583,
+              7.628573186275823
+            ],
+            "weather_720": [
+              8.83439899797509,
+              3.7547756058138537,
+              4.224302481225351
+            ],
+            "weather_96": [
+              3.2921508223552554,
+              3.3562258198224115,
+              3.518299071744979
+            ]
+          }
+        }
+      },
+      "DLinear_joint_vs_mse": {
+        "matched_settings": 8,
+        "MSE": {
+          "all_three_improve": 4,
+          "all_three_degrade": 0,
+          "all_three_equal": 0,
+          "improvement_percent_by_case_seed2021_2022_2023": {
+            "etth2_720": [
+              0.0023909645129549517,
+              0.034451884485653395,
+              -0.13590643412295655
+            ],
+            "etth2_96": [
+              0.296558911725997,
+              1.0406398358206892,
+              0.10794018774858971
+            ],
+            "ettm2_720": [
+              -0.4780274298424203,
+              -0.12385025983701059,
+              0.16145415473518554
+            ],
+            "ettm2_96": [
+              0.5305152596117857,
+              0.14366799319046608,
+              0.15384535457809712
+            ],
+            "exchange_rate_720": [
+              5.012415597014231,
+              -0.607874938251407,
+              2.112898358486248
+            ],
+            "exchange_rate_96": [
+              6.072187830698816,
+              -1.5208296458831594,
+              -1.4236647974778416
+            ],
+            "weather_720": [
+              0.16811165419935437,
+              0.10316278276367719,
+              0.12131398722302622
+            ],
+            "weather_96": [
+              0.12406952594584686,
+              0.12426127384280727,
+              0.13040021159340665
+            ]
+          }
+        },
+        "MAE": {
+          "all_three_improve": 4,
+          "all_three_degrade": 0,
+          "all_three_equal": 0,
+          "improvement_percent_by_case_seed2021_2022_2023": {
+            "etth2_720": [
+              0.003823760162946499,
+              0.018229348981535498,
+              -0.04578912344503916
+            ],
+            "etth2_96": [
+              0.18150803644502167,
+              0.6900274564946018,
+              0.0638622387934773
+            ],
+            "ettm2_720": [
+              -0.3613280166560928,
+              -0.12276321053594774,
+              0.055907330495419405
+            ],
+            "ettm2_96": [
+              0.37773157859426476,
+              0.11870962630243787,
+              0.12648931199663593
+            ],
+            "exchange_rate_720": [
+              2.470833746847556,
+              -0.6120866514466972,
+              0.827619644040889
+            ],
+            "exchange_rate_96": [
+              5.101262985196675,
+              -4.948214208111779,
+              -1.0773356547290058
+            ],
+            "weather_720": [
+              0.09983346696124107,
+              0.07837428163838256,
+              0.08847018277587937
+            ],
+            "weather_96": [
+              0.1418441037417728,
+              0.1386266743962805,
+              0.1391625237887273
+            ]
+          }
+        },
+        "diff_mse": {
+          "all_three_improve": 5,
+          "all_three_degrade": 0,
+          "all_three_equal": 0,
+          "improvement_percent_by_case_seed2021_2022_2023": {
+            "etth2_720": [
+              0.45884794291525255,
+              0.4579768381389071,
+              0.44393275027510004
+            ],
+            "etth2_96": [
+              0.7116886146981805,
+              1.1271491121233823,
+              0.47662653291151713
+            ],
+            "ettm2_720": [
+              -0.9955731992100647,
+              -1.8581175929875737,
+              0.4106381358031319
+            ],
+            "ettm2_96": [
+              -0.026961657411361806,
+              0.38807308347637015,
+              0.40749414871470435
+            ],
+            "exchange_rate_720": [
+              56.84440684234462,
+              46.0861945466165,
+              48.24788097952325
+            ],
+            "exchange_rate_96": [
+              -17.579337783402373,
+              38.03303518266201,
+              15.067319767160669
+            ],
+            "weather_720": [
+              3.6968189315283007,
+              2.293473278899405,
+              2.2520700259122894
+            ],
+            "weather_96": [
+              1.7869018356501787,
+              1.846712081335744,
+              1.8867895916050315
+            ]
+          }
+        },
+        "high_complex_l1": {
+          "all_three_improve": 6,
+          "all_three_degrade": 0,
+          "all_three_equal": 0,
+          "improvement_percent_by_case_seed2021_2022_2023": {
+            "etth2_720": [
+              0.23936835496581876,
+              0.24524318988716765,
+              0.3137893705960959
+            ],
+            "etth2_96": [
+              0.4616339366608879,
+              1.0147773914018998,
+              0.2698366095005289
+            ],
+            "ettm2_720": [
+              -0.7033814879545242,
+              -1.279073518789664,
+              0.4266613045554424
+            ],
+            "ettm2_96": [
+              0.09142637694489197,
+              0.3617449056348643,
+              0.21681773789571368
+            ],
+            "exchange_rate_720": [
+              19.797457612456782,
+              11.321241132755988,
+              12.88040635119142
+            ],
+            "exchange_rate_96": [
+              -1.6073654013351701,
+              18.977927793939074,
+              6.002401535443158
+            ],
+            "weather_720": [
+              2.3657979436369936,
+              1.678112859835068,
+              1.7226806082850321
+            ],
+            "weather_96": [
+              1.8530547329675184,
+              1.8933734875515973,
+              1.969488715195511
+            ]
+          }
+        }
+      },
+      "A_bal_joint_vs_mse": {
+        "matched_settings": 8,
+        "MSE": {
+          "all_three_improve": 2,
+          "all_three_degrade": 2,
+          "all_three_equal": 0,
+          "improvement_percent_by_case_seed2021_2022_2023": {
+            "etth2_720": [
+              2.3919469017564587,
+              0.041760286687475556,
+              -0.010487935079206423
+            ],
+            "etth2_96": [
+              1.5419273767148023,
+              5.673370295781943,
+              -1.1244882733272954
+            ],
+            "ettm2_720": [
+              -0.9204077610889261,
+              -0.20733724690846778,
+              -1.0475075323532979
+            ],
+            "ettm2_96": [
+              0.0617613520650262,
+              0.13342108160431243,
+              0.01461784929751575
+            ],
+            "exchange_rate_720": [
+              0.45284514900407746,
+              -0.5961280011963277,
+              -0.16938385464211336
+            ],
+            "exchange_rate_96": [
+              1.0475104139425762,
+              -0.3069604699814876,
+              1.7554842497055523
+            ],
+            "weather_720": [
+              0.010891152076175636,
+              0.02749384129073773,
+              0.014198875893212115
+            ],
+            "weather_96": [
+              -0.0009709350878628342,
+              -0.005358958361223465,
+              -0.0008392991432515373
+            ]
+          }
+        },
+        "MAE": {
+          "all_three_improve": 2,
+          "all_three_degrade": 1,
+          "all_three_equal": 0,
+          "improvement_percent_by_case_seed2021_2022_2023": {
+            "etth2_720": [
+              2.4931354213849066,
+              -0.03202607670116375,
+              -0.0011571254818987242
+            ],
+            "etth2_96": [
+              -0.11837386727204802,
+              4.751562012551203,
+              -0.3264759816367313
+            ],
+            "ettm2_720": [
+              -0.03874185645988959,
+              -0.6067350517418468,
+              -1.0895395600732494
+            ],
+            "ettm2_96": [
+              0.07069036898280645,
+              0.12058481135093224,
+              -0.0019245457689276435
+            ],
+            "exchange_rate_720": [
+              0.561264048533805,
+              -0.06794495873603257,
+              -0.2180087154972865
+            ],
+            "exchange_rate_96": [
+              0.6648316813915311,
+              -0.5177013000480457,
+              1.9752145557626166
+            ],
+            "weather_720": [
+              0.025365204273108954,
+              0.037505932927683894,
+              0.027787236727350173
+            ],
+            "weather_96": [
+              0.07478144575594481,
+              0.06420725147836537,
+              0.077325592815225
+            ]
+          }
+        },
+        "diff_mse": {
+          "all_three_improve": 2,
+          "all_three_degrade": 2,
+          "all_three_equal": 0,
+          "improvement_percent_by_case_seed2021_2022_2023": {
+            "etth2_720": [
+              7.840151692465936,
+              -0.34973602251844316,
+              -0.5470470831336227
+            ],
+            "etth2_96": [
+              -0.3242308893063095,
+              11.759387356010642,
+              -0.6856442045095612
+            ],
+            "ettm2_720": [
+              -0.390599631163302,
+              -0.3729048424044201,
+              -6.335797824437295
+            ],
+            "ettm2_96": [
+              0.11587064315058404,
+              0.1325041697814222,
+              -0.8022509343940554
+            ],
+            "exchange_rate_720": [
+              1.0058733521130292,
+              -2.7288336468661356,
+              -1.223015760415791
+            ],
+            "exchange_rate_96": [
+              -3.2618794253756134,
+              -1.785208111783665,
+              -12.196267130985984
+            ],
+            "weather_720": [
+              0.0476012011471294,
+              0.05605961948424998,
+              0.04758826280344408
+            ],
+            "weather_96": [
+              0.07825713561221415,
+              0.0789494139782243,
+              0.085055790124966
+            ]
+          }
+        },
+        "high_complex_l1": {
+          "all_three_improve": 2,
+          "all_three_degrade": 2,
+          "all_three_equal": 0,
+          "improvement_percent_by_case_seed2021_2022_2023": {
+            "etth2_720": [
+              0.9529098714314843,
+              -0.23341609408067399,
+              -0.22852031965892028
+            ],
+            "etth2_96": [
+              -0.05300394515412865,
+              4.295054029754786,
+              -0.4286726946220121
+            ],
+            "ettm2_720": [
+              -0.24728365707265,
+              -0.1179087884381147,
+              -3.74045898272255
+            ],
+            "ettm2_96": [
+              0.15610999609733112,
+              0.08950573698429665,
+              -0.53621448602994
+            ],
+            "exchange_rate_720": [
+              -2.9290457374167467,
+              -3.0424012913734533,
+              -0.28942023259672656
+            ],
+            "exchange_rate_96": [
+              -1.6144794384158834,
+              1.4793325084918374,
+              -4.550115038252467
+            ],
+            "weather_720": [
+              0.08801367029810381,
+              0.23890259735029895,
+              0.06559159496725142
+            ],
+            "weather_96": [
+              0.20739003133557476,
+              0.2281193450341723,
+              0.24628753386211066
+            ]
+          }
+        }
+      },
+      "A_bal_joint_vs_DLinear_joint": {
+        "matched_settings": 8,
+        "MSE": {
+          "all_three_improve": 2,
+          "all_three_degrade": 1,
+          "all_three_equal": 0,
+          "improvement_percent_by_case_seed2021_2022_2023": {
+            "etth2_720": [
+              -0.09523913744942103,
+              3.8492864368304347,
+              -8.768940191434593
+            ],
+            "etth2_96": [
+              -8.176672301179465,
+              8.493477978337738,
+              -6.523150060870009
+            ],
+            "ettm2_720": [
+              2.0123160785878613,
+              -1.7871316514824986,
+              4.55572666449835
+            ],
+            "ettm2_96": [
+              2.0712430126011316,
+              -3.3288147250121636,
+              -1.5866068596135374
+            ],
+            "exchange_rate_720": [
+              13.576413054387315,
+              26.703564417086444,
+              16.03637577655822
+            ],
+            "exchange_rate_96": [
+              -9.473265963721955,
+              -12.207431154097414,
+              -4.5292547457902455
+            ],
+            "weather_720": [
+              -0.20063320563545872,
+              -0.16052786610076808,
+              0.09356871928992705
+            ],
+            "weather_96": [
+              2.7007018783804737,
+              1.9627008124376788,
+              2.0873956261293625
+            ]
+          }
+        },
+        "MAE": {
+          "all_three_improve": 3,
+          "all_three_degrade": 1,
+          "all_three_equal": 0,
+          "improvement_percent_by_case_seed2021_2022_2023": {
+            "etth2_720": [
+              -0.33937723412367227,
+              0.19065369886593908,
+              -4.601325052254834
+            ],
+            "etth2_96": [
+              -4.341067555580569,
+              6.576762337443176,
+              -1.8821387130483203
+            ],
+            "ettm2_720": [
+              2.106193111840038,
+              -0.9109423616838086,
+              2.957614216598703
+            ],
+            "ettm2_96": [
+              1.2907167178565437,
+              -2.318815261235163,
+              -1.0320648795940413
+            ],
+            "exchange_rate_720": [
+              8.193078991583135,
+              15.300824546411517,
+              9.377205883183759
+            ],
+            "exchange_rate_96": [
+              -8.218882900137725,
+              -6.271180968236356,
+              -3.3327977576852463
+            ],
+            "weather_720": [
+              0.3368564600152002,
+              0.11367143987739414,
+              0.7140429769199486
+            ],
+            "weather_96": [
+              1.5326132700142159,
+              0.8369376071850287,
+              1.2793366853188992
+            ]
+          }
+        },
+        "diff_mse": {
+          "all_three_improve": 3,
+          "all_three_degrade": 1,
+          "all_three_equal": 0,
+          "improvement_percent_by_case_seed2021_2022_2023": {
+            "etth2_720": [
+              -5.590080060632063,
+              -13.829681095472267,
+              -9.562845870418935
+            ],
+            "etth2_96": [
+              -4.776597195797527,
+              9.46217132242888,
+              -5.716584596057284
+            ],
+            "ettm2_720": [
+              -0.28216933957219137,
+              0.6485484499136107,
+              -8.20722892840653
+            ],
+            "ettm2_96": [
+              4.3324557783976925,
+              -0.8699203179504567,
+              -2.90141441521079
+            ],
+            "exchange_rate_720": [
+              48.593036953228875,
+              6.120526828510964,
+              22.022904590990255
+            ],
+            "exchange_rate_96": [
+              27.460082823274345,
+              39.646132149672475,
+              -0.30043744070991085
+            ],
+            "weather_720": [
+              9.281240287668634,
+              3.0170248954073275,
+              3.0017558885029882
+            ],
+            "weather_96": [
+              1.0526467745252455,
+              1.206973991237037,
+              1.2953942456351841
+            ]
+          }
+        },
+        "high_complex_l1": {
+          "all_three_improve": 3,
+          "all_three_degrade": 0,
+          "all_three_equal": 0,
+          "improvement_percent_by_case_seed2021_2022_2023": {
+            "etth2_720": [
+              -2.177334012423615,
+              -2.284877456914991,
+              1.01850273887919
+            ],
+            "etth2_96": [
+              -1.987113605498081,
+              6.507539935530449,
+              -2.536895911412329
+            ],
+            "ettm2_720": [
+              0.4996961663303878,
+              1.131810396179056,
+              -4.778456874293635
+            ],
+            "ettm2_96": [
+              3.244513065162724,
+              -0.6216461971759735,
+              -1.8898202484343152
+            ],
+            "exchange_rate_720": [
+              20.426295993902755,
+              12.488723293164972,
+              13.10066414897626
+            ],
+            "exchange_rate_96": [
+              5.020604065504775,
+              11.159734842526603,
+              -2.741383369106609
+            ],
+            "weather_720": [
+              6.707525752142407,
+              2.345962993564099,
+              2.6093942085584465
+            ],
+            "weather_96": [
+              1.670615956146293,
+              1.7158020174441013,
+              1.8223232083364627
+            ]
+          }
+        }
+      }
+    }
+  },
+  "DLinear_per_case_structural_acceptance": {
+    "passed": 30,
+    "evaluated": 36,
+    "accepted_cases": [
+      "electricity_192",
+      "electricity_336",
+      "electricity_720",
+      "electricity_96",
+      "etth1_336",
+      "etth2_192",
+      "etth2_336",
+      "etth2_720",
+      "etth2_96",
+      "ettm1_192",
+      "ettm1_336",
+      "ettm1_720",
+      "ettm1_96",
+      "ettm2_192",
+      "ettm2_336",
+      "ettm2_96",
+      "exchange_rate_192",
+      "exchange_rate_720",
+      "ili_24",
+      "ili_36",
+      "ili_48",
+      "ili_60",
+      "traffic_192",
+      "traffic_336",
+      "traffic_720",
+      "traffic_96",
+      "weather_192",
+      "weather_336",
+      "weather_720",
+      "weather_96"
+    ]
+  },
+  "A_bal_per_case_structural_acceptance": {
+    "passed": 24,
+    "evaluated": 36,
+    "accepted_cases": [
+      "electricity_192",
+      "electricity_336",
+      "electricity_720",
+      "electricity_96",
+      "etth1_336",
+      "etth1_720",
+      "etth2_192",
+      "etth2_336",
+      "etth2_720",
+      "ettm1_336",
+      "ettm1_720",
+      "ettm1_96",
+      "ettm2_192",
+      "ettm2_336",
+      "ettm2_96",
+      "exchange_rate_720",
+      "ili_24",
+      "ili_60",
+      "traffic_192",
+      "traffic_720",
+      "weather_192",
+      "weather_336",
+      "weather_720",
+      "weather_96"
+    ]
+  }
+}

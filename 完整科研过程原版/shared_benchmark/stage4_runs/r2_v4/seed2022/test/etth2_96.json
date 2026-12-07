@@ -1,0 +1,70 @@
+{
+  "label": "r2_v4",
+  "dataset": "etth2",
+  "horizon": 96,
+  "lookback": 336,
+  "channels": 7,
+  "seed": 2022,
+  "params": 72259,
+  "trainable_params": 0,
+  "train_seconds": 0.0,
+  "calibration_seconds": 1.1977529707364738,
+  "batch": 32,
+  "microbatch": 32,
+  "train_peak_mib": 0.0,
+  "best_epoch": null,
+  "monitoring_mse": [],
+  "gate": {
+    "reason": "accepted",
+    "ridge": 0.0002459859549370307,
+    "candidate": 0.5538455898902099,
+    "beta": 0.5538455898902099,
+    "minimum_relative_gain": 0.0001,
+    "blocks": {
+      "early": {
+        "windows": 1345,
+        "elements": 903840,
+        "raw_v3_relative_gain": 0.002650357180778806,
+        "candidate_relative_gain": 0.004465710186915856,
+        "applied_relative_gain": 0.004465710186915856
+      },
+      "late": {
+        "windows": 1345,
+        "elements": 903840,
+        "raw_v3_relative_gain": 0.02578209907897022,
+        "candidate_relative_gain": 0.01907875691108094,
+        "applied_relative_gain": 0.01907875691108094
+      },
+      "full": {
+        "windows": 2785,
+        "elements": 1871520,
+        "raw_v3_relative_gain": 0.015495141782753484,
+        "candidate_relative_gain": 0.012786782269416522,
+        "applied_relative_gain": 0.012786782269416522
+      }
+    }
+  },
+  "weights": 0.5538455898902099,
+  "source_checkpoint_sha256": {
+    "anchor": "730c7d2ff0e228ad96e661662ed6c218f321437efd467a4107dfbfd4d68027b7",
+    "lag": "dd821828dba04fb9f7c0f6e3d05598750204d652f47dadc5ae7b2c65e6157663"
+  },
+  "checkpoint_sha256": null,
+  "code_sha256": "e362bc466a05af19df37ef094cf11934ded11517f8b2555db7a3b5307d87ece3",
+  "freq": 0.0,
+  "diff": 0.0,
+  "loss_scales": [
+    1.0,
+    1.0
+  ],
+  "MSE": 0.3293875475127796,
+  "MAE": 0.3877072330465252,
+  "windows": 2785,
+  "arm": "r2_v4",
+  "gpu": 3,
+  "gpu_free_at_start_mib": 20987,
+  "physical_peak_mib": 330,
+  "eval_peak_mib": 10.912109375,
+  "inference_ms_per_microbatch": 1.218559980392456,
+  "sealed_validation_sha256": "d7679c8c5da57c35e753114d26dc9d82f762fe8086985ad4c42336c7f659888f"
+}

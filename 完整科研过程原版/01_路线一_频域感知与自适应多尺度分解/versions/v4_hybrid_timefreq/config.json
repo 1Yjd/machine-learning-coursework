@@ -1,0 +1,28 @@
+{
+  "version": "v4_hybrid_timefreq",
+  "variants": ["full", "temporal_only", "spectral_only", "single_scale", "no_cross_lag"],
+  "temporal": {
+    "training_loss": "MSE",
+    "instance_anchor": "Last observed value with a learned shift toward the adaptive final smooth level",
+    "instance_scale": "Channel-window population standard deviation with 1e-5 added to the variance",
+    "causal_widths": [5, 25, 97],
+    "scale_gate": "Channel-window softmax using the recent-to-full difference activity ratio and absolute recent level displacement",
+    "trend": "Trailing least-squares slopes with learned nonnegative amplitude and width-specific lead damping",
+    "own_channel_lags": "Dense residual history-to-lead linear map and a linear map of up to 32 smooth-trend knots",
+    "cross_channel_lags": [1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233],
+    "cross_channel_rank_cap": 8,
+    "cross_channel_damping": "1 / sqrt(1 + lead / 97), with the first lead equal to 1"
+  },
+  "spectral": {
+    "source": "../v3_coherence_decomp/model.py",
+    "variant": "full",
+    "frozen": true,
+    "expected_checkpoint": "Verified third-stage full checkpoint, including the training-calibrated physical period",
+    "output": "Complete v3 forecast, including its level, local correction, and full-band phase-coherent periodic terms"
+  },
+  "aggregation": {
+    "default_forward": "Equal-weight temporal and spectral components for standalone use",
+    "benchmark": "Shared Stage 4 validation-only convex mixture of DLinear, temporal, and spectral forecasts",
+    "fallback": "Use the original DLinear forecast exactly when the shared validation guard selects it"
+  }
+}

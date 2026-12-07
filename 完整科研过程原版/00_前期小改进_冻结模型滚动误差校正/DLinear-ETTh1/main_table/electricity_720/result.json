@@ -1,0 +1,31 @@
+{
+  "dataset": "electricity",
+  "horizon": 720,
+  "mse": 0.20426463549645468,
+  "mae": 0.3004803836576604,
+  "test_windows": 4541,
+  "best_epoch": 4,
+  "validation": [
+    0.18111395710656622,
+    0.1767024034712495,
+    0.17682490241126853,
+    0.17236034021157176,
+    0.17322830517752832,
+    0.1725520460295076,
+    0.1726573342535676
+  ],
+  "seconds": 36.84,
+  "peak_mib": 175.23,
+  "config": {
+    "seq_len": 336,
+    "pred_len": 720,
+    "enc_in": 321,
+    "individual": false,
+    "data": "custom",
+    "file": "electricity.csv",
+    "batch": 16,
+    "learning_rate": 0.001,
+    "lradj": "type1"
+  },
+  "seed": 2021
+}

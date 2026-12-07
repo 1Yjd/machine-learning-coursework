@@ -1,0 +1,70 @@
+{
+  "label": "r2_v4",
+  "dataset": "etth2",
+  "horizon": 192,
+  "lookback": 336,
+  "channels": 7,
+  "seed": 2022,
+  "params": 138499,
+  "trainable_params": 0,
+  "train_seconds": 0.0,
+  "calibration_seconds": 0.74523746361956,
+  "batch": 32,
+  "microbatch": 32,
+  "train_peak_mib": 0.0,
+  "best_epoch": null,
+  "monitoring_mse": [],
+  "gate": {
+    "reason": "accepted",
+    "ridge": 9.658804632563669e-05,
+    "candidate": 0.22624116858562793,
+    "beta": 0.22624116858562793,
+    "minimum_relative_gain": 0.0001,
+    "blocks": {
+      "early": {
+        "windows": 1249,
+        "elements": 1678656,
+        "raw_v3_relative_gain": -0.0023849027533064215,
+        "candidate_relative_gain": 0.00029164762644586173,
+        "applied_relative_gain": 0.00029164762644586173
+      },
+      "late": {
+        "windows": 1249,
+        "elements": 1678656,
+        "raw_v3_relative_gain": -0.0021038380714865326,
+        "candidate_relative_gain": 0.00017956431252303052,
+        "applied_relative_gain": 0.00017956431252303052
+      },
+      "full": {
+        "windows": 2689,
+        "elements": 3614016,
+        "raw_v3_relative_gain": -0.004723058534706406,
+        "candidate_relative_gain": -0.00017935622308179447,
+        "applied_relative_gain": -0.00017935622308179447
+      }
+    }
+  },
+  "weights": 0.22624116858562793,
+  "source_checkpoint_sha256": {
+    "anchor": "7fe576134713d9f755c3d80d9ff6d1901d9048e9bb5e77ed23fd0553142350aa",
+    "lag": "318e2e7788b9e8e0b1183bdffc56c2de2ca7b1eddc197467a4e8b0becaf6951e"
+  },
+  "checkpoint_sha256": null,
+  "code_sha256": "e362bc466a05af19df37ef094cf11934ded11517f8b2555db7a3b5307d87ece3",
+  "freq": 0.0,
+  "diff": 0.0,
+  "loss_scales": [
+    1.0,
+    1.0
+  ],
+  "MSE": 0.39177320657746023,
+  "MAE": 0.4218672037762929,
+  "windows": 2689,
+  "arm": "r2_v4",
+  "gpu": 3,
+  "gpu_free_at_start_mib": 20915,
+  "physical_peak_mib": 332,
+  "eval_peak_mib": 11.57568359375,
+  "inference_ms_per_microbatch": 1.2206079959869385,
+  "sealed_validation_sha256": "1855b1a05aa7cf506cc166f319eee88702d2472ab26951e126a8a12c6e3ebd36"
+}

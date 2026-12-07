@@ -1,0 +1,41 @@
+{
+  "label": "r2_v3",
+  "method": "r2",
+  "variant": "full",
+  "dataset": "traffic",
+  "horizon": 720,
+  "lookback": 336,
+  "seed": 2021,
+  "channels": 862,
+  "batch": 16,
+  "microbatch": 4,
+  "params": 509659,
+  "trainable_params": 24379,
+  "anchor_sha256": "822e59024cde28ee8eea56682431ccfe3c49d3f067b88035dc1b05edea668860",
+  "code_sha256": "695e5d0f04c4a5066c00b615f8988b9480a2c26c5cd2e8b496d4ac6abd68cbce",
+  "checkpoint_sha256": "8df6d27778a70e3b61827b67eee966f67b54a8c7b060189c7f8c57a4767d82ad",
+  "freq": 0.0,
+  "diff": 0.0,
+  "loss_scales": [
+    1.0,
+    1.0
+  ],
+  "monitoring_mse": [
+    0.4175380136584863,
+    0.43478101992513984,
+    0.4385569841833785,
+    0.438871304388158
+  ],
+  "best_epoch": 1,
+  "train_seconds": 83.92216244339943,
+  "train_peak_mib": 240.24609375,
+  "physical_peak_mib": 878,
+  "inference_ms_per_microbatch": 2.3989760080973306,
+  "grad_objective": "cuda_graph",
+  "eval_peak_mib": 158.74365234375,
+  "gpu": 3,
+  "gpu_free_at_start_mib": 20474,
+  "MSE": 0.4769394298886135,
+  "MAE": 0.33146156438145946,
+  "windows": 2789
+}

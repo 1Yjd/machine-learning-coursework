@@ -1,0 +1,15 @@
+phase_response 104 [[0.9916728138923645, 0.031077401712536812], [0.031077401712536812, 1.0083272457122803]] singular_values [1.032173752784729, 0.9678263068199158]
+phase_response 336 [[1.0, -4.0758365571491595e-09], [-1.7423094078594659e-09, 1.0]] singular_values [1.0, 1.0]
+peer_perturbation full 0.15457572042942047
+peer_perturbation self_only 0.0
+peer_perturbation uniform 0.27302682399749756
+peer_perturbation base_only 0.0
+wide_shape [1, 720, 862] parameters 509200
+ili_like_split {'train_rows': 676, 'fit_label_end_exclusive': 473, 'holdout_label_edges': [473, 574, 676], 'origin_ranges_inclusive': [[104, 413], [473, 514], [574, 616]], 'sampled_origin_counts': [192, 42, 43], 'first_last_sampled_origins': [[104, 413], [473, 514], [574, 616]], 'original_batch_size': 32}
+gate closed 0.0
+gate open 1.0
+gate full 0.5846314430236816
+gate no_reliability 0.6613867282867432
+gate no_affinity 0.41989076137542725
+gate no_magnitude 0.5928060412406921
+wide_cal_seconds 0.8508891421370208 origin_counts [192, 64, 64]

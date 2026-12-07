@@ -1,0 +1,83 @@
+{
+  "dataset": "ili",
+  "lookback": 104,
+  "horizon": 48,
+  "seed": 2021,
+  "gpu": 3,
+  "channels": 7,
+  "batch": 32,
+  "microbatch": 32,
+  "learning_rate": 0.01,
+  "params": 12696,
+  "version": "v1_lowrank",
+  "variant": "full",
+  "code_sha256": "e50950147471d10b0814b3b40aafa70df3e27ab23eb2816c11daec49e378b107",
+  "checkpoint_sha256": "c1830eea91b2d084a8d14ed03183cd0985be29fb24be4c8453dc50147ff75169",
+  "best_epoch": 5,
+  "train_seconds": 2.008960459847003,
+  "train_peak_mib": 18.0244140625,
+  "physical_peak_mib": 356,
+  "eval_peak_mib": 18.0244140625,
+  "inference_ms_per_microbatch": 1.0210986932118733,
+  "gpu_free_at_start_mib": 20887,
+  "MSE": 0.24884510716046002,
+  "MAE": 0.35937773113745997,
+  "windows": 50,
+  "first_mse": 0.12093734990805388,
+  "late_mse": 0.2565661519765854,
+  "diff_power_ratio": 0.43684903810552117,
+  "last_value_mse": 1.141518212556839,
+  "spectral_high_error_fraction": null,
+  "channel_mse": [
+    0.3681966768295778,
+    0.3521200535608086,
+    0.14370786076299552,
+    0.4011754026509451,
+    0.3571830423840531,
+    0.04410791453446817,
+    0.07542479940037201
+  ],
+  "model_diagnostics": {
+    "correction_rms": 0.2621006689965725,
+    "correction_relative": 0.29782184690237046,
+    "affinity": 0.01637100599706173
+  },
+  "high_J_low": {
+    "n": 8,
+    "mse": 0.301344383507967,
+    "first_mse": 0.07341593224555254,
+    "bias": -0.023114400217309594,
+    "last_mse": 1.411577247083187
+  },
+  "high_J_high": {
+    "n": 0,
+    "mse": null,
+    "first_mse": null,
+    "bias": null,
+    "last_mse": null
+  },
+  "volatility_low": {
+    "n": 8,
+    "mse": 0.301344383507967,
+    "first_mse": 0.07341593224555254,
+    "bias": -0.023114400217309594,
+    "last_mse": 1.411577247083187
+  },
+  "volatility_high": {
+    "n": 1,
+    "mse": 0.12558339536190033,
+    "first_mse": 0.06041718274354935,
+    "bias": 0.1246933713555336,
+    "last_mse": 0.7084915041923523
+  },
+  "monitoring_mse": [
+    0.37553396821022034,
+    0.25237056612968445,
+    0.2566682696342468,
+    0.27765679359436035,
+    0.2431144267320633,
+    0.2696636915206909,
+    0.2698947489261627,
+    0.24592754244804382
+  ]
+}

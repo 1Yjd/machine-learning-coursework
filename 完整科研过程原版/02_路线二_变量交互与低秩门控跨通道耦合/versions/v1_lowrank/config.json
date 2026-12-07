@@ -1,0 +1,10 @@
+{
+  "version": "v1_lowrank",
+  "variants": ["full", "self_only", "uniform", "base_only"],
+  "default_variant": "full",
+  "shared_embedding": {"dimension": 16, "learnable": true, "quadrature_periods_in_samples": [24, 12, 48, 96, 7], "trailing_average_lengths": [1, 4, 8, 24, 96, "lookback"]},
+  "backbone": "shared DLinear, kernel 25, replicate endpoints, independent biases",
+  "rank": 4,
+  "decoder_initialization": "zero",
+  "self_only": "target and source read the same channel using independent sigmoid source scores, with identical trainable parameter count"
+}

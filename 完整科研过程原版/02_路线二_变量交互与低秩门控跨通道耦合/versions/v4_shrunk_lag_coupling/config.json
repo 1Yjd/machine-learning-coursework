@@ -1,0 +1,16 @@
+{
+  "version": "v4_shrunk_lag_coupling",
+  "variant": "full",
+  "v3_sources_sha256_lf": {
+    "model.py": "7dab5180e36cb504a28cc7cacfacb38332b3b7c0725f5738b2f61f347857f641",
+    "config.json": "57b814571ddf303eae34c7892192e0dc527eab093b8ed816edcbba99ddaf0e6f"
+  },
+  "base": "Archived same-seed/dataset/horizon r2_v3/full and its exact DLinear anchor. Match both SHA-256 values to the validation record and verify the four anchor tensors.",
+  "prediction": "a+beta*d with raw d from frozen v3 full components, exact anchor forward when beta=0",
+  "parameterization": "One time-invariant global scalar per seed, dataset and horizon, shared by all leads and channels.",
+  "ridge_fraction": 0.1,
+  "minimum_relative_gain_each_block": 0.0001,
+  "fit": "Early chronological validation block; use only forecast windows whose full target interval is in this block.",
+  "certify": "Late chronological validation block. Exclude straddling windows from both blocks, retain them for full validation reporting.",
+  "fallback": "Exact zero for empty block, degenerate moments, zero candidate, or insufficient gain on either block."
+}

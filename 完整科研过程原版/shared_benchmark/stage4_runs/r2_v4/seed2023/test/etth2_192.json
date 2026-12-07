@@ -1,0 +1,70 @@
+{
+  "label": "r2_v4",
+  "dataset": "etth2",
+  "horizon": 192,
+  "lookback": 336,
+  "channels": 7,
+  "seed": 2023,
+  "params": 138499,
+  "trainable_params": 0,
+  "train_seconds": 0.0,
+  "calibration_seconds": 0.7048034528270364,
+  "batch": 32,
+  "microbatch": 32,
+  "train_peak_mib": 0.0,
+  "best_epoch": null,
+  "monitoring_mse": [],
+  "gate": {
+    "reason": "insufficient_late_gain",
+    "ridge": 0.00020266358001423004,
+    "candidate": 0.43795127155424957,
+    "beta": 0.0,
+    "minimum_relative_gain": 0.0001,
+    "blocks": {
+      "early": {
+        "windows": 1249,
+        "elements": 1678656,
+        "raw_v3_relative_gain": -0.00036397050159990286,
+        "candidate_relative_gain": 0.0022946711777542266,
+        "applied_relative_gain": -0.0
+      },
+      "late": {
+        "windows": 1249,
+        "elements": 1678656,
+        "raw_v3_relative_gain": -0.032754922986259406,
+        "candidate_relative_gain": -0.009651859832861555,
+        "applied_relative_gain": -0.0
+      },
+      "full": {
+        "windows": 2689,
+        "elements": 3614016,
+        "raw_v3_relative_gain": -0.01709863341076478,
+        "candidate_relative_gain": -0.0036143070687591934,
+        "applied_relative_gain": -0.0
+      }
+    }
+  },
+  "weights": 0.0,
+  "source_checkpoint_sha256": {
+    "anchor": "3641d7e1caba53111f37db148b78bd37ccfb0bf908e416aea6ab830dc648b184",
+    "lag": "9fdddff92019f5ae087e7ab3ba8c9c5119c6a8992f4a964f4c2a3352b17768c4"
+  },
+  "checkpoint_sha256": null,
+  "code_sha256": "e362bc466a05af19df37ef094cf11934ded11517f8b2555db7a3b5307d87ece3",
+  "freq": 0.0,
+  "diff": 0.0,
+  "loss_scales": [
+    1.0,
+    1.0
+  ],
+  "MSE": 0.37134735423162335,
+  "MAE": 0.4094196414624889,
+  "windows": 2689,
+  "arm": "r2_v4",
+  "gpu": 3,
+  "gpu_free_at_start_mib": 20915,
+  "physical_peak_mib": 332,
+  "eval_peak_mib": 11.0810546875,
+  "inference_ms_per_microbatch": 0.2882560094197591,
+  "sealed_validation_sha256": "60b36f1e657e3799c047290e8c6740cabad82a1fd42e450d53414772dd43ffe5"
+}

@@ -1,0 +1,207 @@
+{
+  "scope": "CPU synthetic engineering checks; no real dataset or benchmark labels",
+  "torch": "2.8.0+cpu",
+  "device": "cpu",
+  "shapes_variants": [
+    {
+      "shape": [
+        96,
+        48,
+        3
+      ],
+      "variant": "full",
+      "parameters": {
+        "total": 27926,
+        "active": 27923,
+        "inactive_ablation_only": 3,
+        "dlinear": 27648,
+        "centered_multiscale_linear": 27648,
+        "causal_scales": [
+          5,
+          25,
+          65
+        ],
+        "expert_bias_parameters": 0,
+        "router": 227,
+        "anchor_parameters": 0,
+        "phase_parameters": 48
+      }
+    },
+    {
+      "shape": [
+        96,
+        48,
+        3
+      ],
+      "variant": "uniform",
+      "parameters": {
+        "total": 27926,
+        "active": 27696,
+        "inactive_ablation_only": 230,
+        "dlinear": 27648,
+        "centered_multiscale_linear": 27648,
+        "causal_scales": [
+          5,
+          25,
+          65
+        ],
+        "expert_bias_parameters": 0,
+        "router": 227,
+        "anchor_parameters": 0,
+        "phase_parameters": 48
+      }
+    },
+    {
+      "shape": [
+        96,
+        48,
+        3
+      ],
+      "variant": "constant",
+      "parameters": {
+        "total": 27926,
+        "active": 27699,
+        "inactive_ablation_only": 227,
+        "dlinear": 27648,
+        "centered_multiscale_linear": 27648,
+        "causal_scales": [
+          5,
+          25,
+          65
+        ],
+        "expert_bias_parameters": 0,
+        "router": 227,
+        "anchor_parameters": 0,
+        "phase_parameters": 48
+      }
+    },
+    {
+      "shape": [
+        96,
+        48,
+        3
+      ],
+      "variant": "shuffled_stats",
+      "parameters": {
+        "total": 27926,
+        "active": 27923,
+        "inactive_ablation_only": 3,
+        "dlinear": 27648,
+        "centered_multiscale_linear": 27648,
+        "causal_scales": [
+          5,
+          25,
+          65
+        ],
+        "expert_bias_parameters": 0,
+        "router": 227,
+        "anchor_parameters": 0,
+        "phase_parameters": 48
+      }
+    },
+    {
+      "shape": [
+        1,
+        2,
+        1
+      ],
+      "variant": "full",
+      "parameters": {
+        "total": 236,
+        "active": 233,
+        "inactive_ablation_only": 3,
+        "dlinear": 4,
+        "centered_multiscale_linear": 4,
+        "causal_scales": [
+          1
+        ],
+        "expert_bias_parameters": 0,
+        "router": 227,
+        "anchor_parameters": 0,
+        "phase_parameters": 2
+      }
+    },
+    {
+      "shape": [
+        104,
+        60,
+        7
+      ],
+      "variant": "full",
+      "parameters": {
+        "total": 37730,
+        "active": 37727,
+        "inactive_ablation_only": 3,
+        "dlinear": 37440,
+        "centered_multiscale_linear": 37440,
+        "causal_scales": [
+          5,
+          25,
+          65
+        ],
+        "expert_bias_parameters": 0,
+        "router": 227,
+        "anchor_parameters": 0,
+        "phase_parameters": 60
+      }
+    },
+    {
+      "shape": [
+        336,
+        96,
+        862
+      ],
+      "variant": "full",
+      "parameters": {
+        "total": 193862,
+        "active": 193859,
+        "inactive_ablation_only": 3,
+        "dlinear": 193536,
+        "centered_multiscale_linear": 193536,
+        "causal_scales": [
+          5,
+          25,
+          65
+        ],
+        "expert_bias_parameters": 0,
+        "router": 227,
+        "anchor_parameters": 0,
+        "phase_parameters": 96
+      }
+    }
+  ],
+  "calibrated_periods": [
+    12,
+    24,
+    0
+  ],
+  "main_starved_gradients": {
+    "phase_gain_logits": 0.0,
+    "seasonal.weight": 0.0,
+    "trend.weight": 0.0
+  },
+  "auxiliary_gradients": {
+    "phase_gain_logits": 0.003752369899302721,
+    "seasonal.weight": 0.18963657319545746,
+    "trend.weight": 0.21274349093437195
+  },
+  "checks": [
+    "runner interfaces and diagnostics",
+    "finite gradients",
+    "state roundtrip",
+    "batch independence",
+    "per-channel signed affine equivariance",
+    "router affine invariance",
+    "constant preservation",
+    "explicit causal forward/gradient equivalence",
+    "phase alignment",
+    "unsupported fallback",
+    "exact pure anchor",
+    "auxiliary starvation protection"
+  ],
+  "not_verified": [
+    "CUDA Graph execution",
+    "GPU memory or speed",
+    "forecast accuracy"
+  ]
+}

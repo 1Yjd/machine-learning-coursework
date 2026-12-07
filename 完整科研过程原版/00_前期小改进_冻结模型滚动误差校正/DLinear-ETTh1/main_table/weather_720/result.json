@@ -1,0 +1,28 @@
+{
+  "dataset": "weather",
+  "horizon": 720,
+  "mse": 0.3320838597591449,
+  "mae": 0.3740021745321601,
+  "test_windows": 9820,
+  "best_epoch": 1,
+  "validation": [
+    0.6190124512978004,
+    0.6227215723672384,
+    0.6218893392614915,
+    0.6229585744965245
+  ],
+  "seconds": 15.38,
+  "peak_mib": 35.7,
+  "config": {
+    "seq_len": 336,
+    "pred_len": 720,
+    "enc_in": 21,
+    "individual": false,
+    "data": "custom",
+    "file": "weather.csv",
+    "batch": 16,
+    "learning_rate": 0.0001,
+    "lradj": "type1"
+  },
+  "seed": 2021
+}

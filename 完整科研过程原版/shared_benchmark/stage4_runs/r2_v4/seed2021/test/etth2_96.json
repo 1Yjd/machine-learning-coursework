@@ -1,0 +1,70 @@
+{
+  "label": "r2_v4",
+  "dataset": "etth2",
+  "horizon": 96,
+  "lookback": 336,
+  "channels": 7,
+  "seed": 2021,
+  "params": 72259,
+  "trainable_params": 0,
+  "train_seconds": 0.0,
+  "calibration_seconds": 1.2370609962381423,
+  "batch": 32,
+  "microbatch": 32,
+  "train_peak_mib": 0.0,
+  "best_epoch": null,
+  "monitoring_mse": [],
+  "gate": {
+    "reason": "insufficient_late_gain",
+    "ridge": 8.257430470545912e-05,
+    "candidate": 0.4883995061169798,
+    "beta": 0.0,
+    "minimum_relative_gain": 0.0001,
+    "blocks": {
+      "early": {
+        "windows": 1345,
+        "elements": 903840,
+        "raw_v3_relative_gain": 0.00036180706848751873,
+        "candidate_relative_gain": 0.001390514087850844,
+        "applied_relative_gain": -0.0
+      },
+      "late": {
+        "windows": 1345,
+        "elements": 903840,
+        "raw_v3_relative_gain": -0.005666439470198162,
+        "candidate_relative_gain": -0.0020900780750249897,
+        "applied_relative_gain": -0.0
+      },
+      "full": {
+        "windows": 2785,
+        "elements": 1871520,
+        "raw_v3_relative_gain": -0.0033625903589992573,
+        "candidate_relative_gain": -0.000734801445296387,
+        "applied_relative_gain": -0.0
+      }
+    }
+  },
+  "weights": 0.0,
+  "source_checkpoint_sha256": {
+    "anchor": "0bac8295ac7a3b9990bba207e5b500320c0d245c72a6aa744d4e9d95009e3a40",
+    "lag": "937bda51b3e3a5b0db04c65eb9a2c02adf2eb7d37311c1f8f730cb4b3d7b6a9e"
+  },
+  "checkpoint_sha256": null,
+  "code_sha256": "e362bc466a05af19df37ef094cf11934ded11517f8b2555db7a3b5307d87ece3",
+  "freq": 0.0,
+  "diff": 0.0,
+  "loss_scales": [
+    1.0,
+    1.0
+  ],
+  "MSE": 0.29009830740338405,
+  "MAE": 0.3533275032691698,
+  "windows": 2785,
+  "arm": "r2_v4",
+  "gpu": 3,
+  "gpu_free_at_start_mib": 20987,
+  "physical_peak_mib": 330,
+  "eval_peak_mib": 10.37646484375,
+  "inference_ms_per_microbatch": 0.2897599935531616,
+  "sealed_validation_sha256": "d86c85b5ca40ce323189e8a59af8df5303bb14aa5c873b47d3ff670a72ac13f2"
+}

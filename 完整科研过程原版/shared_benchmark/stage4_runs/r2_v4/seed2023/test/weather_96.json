@@ -1,0 +1,70 @@
+{
+  "label": "r2_v4",
+  "dataset": "weather",
+  "horizon": 96,
+  "lookback": 336,
+  "channels": 21,
+  "seed": 2023,
+  "params": 72371,
+  "trainable_params": 0,
+  "train_seconds": 0.0,
+  "calibration_seconds": 3.0882177418097854,
+  "batch": 16,
+  "microbatch": 16,
+  "train_peak_mib": 0.0,
+  "best_epoch": null,
+  "monitoring_mse": [],
+  "gate": {
+    "reason": "accepted",
+    "ridge": 0.00014222943014367457,
+    "candidate": 0.8880229683674099,
+    "beta": 0.8880229683674099,
+    "minimum_relative_gain": 0.0001,
+    "blocks": {
+      "early": {
+        "windows": 2540,
+        "elements": 5120640,
+        "raw_v3_relative_gain": 0.002494027714978669,
+        "candidate_relative_gain": 0.002474808871821904,
+        "applied_relative_gain": 0.002474808871821904
+      },
+      "late": {
+        "windows": 2540,
+        "elements": 5120640,
+        "raw_v3_relative_gain": 0.0003226476553133093,
+        "candidate_relative_gain": 0.0003103553925786422,
+        "applied_relative_gain": 0.0003103553925786422
+      },
+      "full": {
+        "windows": 5175,
+        "elements": 10432800,
+        "raw_v3_relative_gain": 0.0017060198708704808,
+        "candidate_relative_gain": 0.0016870512496984177,
+        "applied_relative_gain": 0.0016870512496984177
+      }
+    }
+  },
+  "weights": 0.8880229683674099,
+  "source_checkpoint_sha256": {
+    "anchor": "391d7bddf193db70652eb14a75b027dfcc08e96e44ee985af0b00fe4b979d1bd",
+    "lag": "4224c037d96dc1d376c00af0f202e817482561bc991c774bd87f0f2d9cda11d0"
+  },
+  "checkpoint_sha256": null,
+  "code_sha256": "e362bc466a05af19df37ef094cf11934ded11517f8b2555db7a3b5307d87ece3",
+  "freq": 0.0,
+  "diff": 0.0,
+  "loss_scales": [
+    1.0,
+    1.0
+  ],
+  "MSE": 0.1753019830826207,
+  "MAE": 0.23668516381733026,
+  "windows": 10444,
+  "arm": "r2_v4",
+  "gpu": 3,
+  "gpu_free_at_start_mib": 20915,
+  "physical_peak_mib": 332,
+  "eval_peak_mib": 15.24365234375,
+  "inference_ms_per_microbatch": 1.3747199376424153,
+  "sealed_validation_sha256": "6982625a69d37e23bed75a8bc68d16f566a647e385f972d445a1f802c0fb6cd3"
+}

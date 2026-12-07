@@ -1,0 +1,86 @@
+{
+  "label": "v0_mse",
+  "method": "dlinear",
+  "variant": "full",
+  "dataset": "exchange_rate",
+  "horizon": 720,
+  "lookback": 336,
+  "seed": 2021,
+  "channels": 8,
+  "batch": 32,
+  "microbatch": 32,
+  "params": 485280,
+  "trainable_params": 485280,
+  "anchor_sha256": null,
+  "code_sha256": "c2ce01ab2f0331722acad3aa837f7983ad954db5ca92e74488d9cb9ffd03fbff",
+  "checkpoint_sha256": "9719a9b79ad86b53b3e45bcd74a22b97cdd8b377a8004c68389b9b6a6822d751",
+  "freq": 0.0,
+  "diff": 0.0,
+  "loss_scales": [
+    1.0,
+    1.0
+  ],
+  "monitoring_mse": [
+    3.5766079425811768,
+    3.928680181503296,
+    4.199173927307129,
+    4.021294116973877
+  ],
+  "best_epoch": 1,
+  "train_seconds": 1.237303740810603,
+  "train_peak_mib": 363.1025390625,
+  "physical_peak_mib": 842,
+  "inference_ms_per_microbatch": 0.4429653485616048,
+  "grad_objective": "cuda_graph",
+  "eval_peak_mib": 363.1025390625,
+  "gpu": 2,
+  "gpu_free_at_start_mib": 19990,
+  "MSE": 3.5748794495016565,
+  "MAE": 1.5733889213283003,
+  "windows": 41,
+  "first_mse": 0.11460542378992569,
+  "late_mse": 5.900952967201791,
+  "diff_power_ratio": 3.659907949305652,
+  "last_value_mse": 1.1442745865845099,
+  "spectral_high_error_fraction": 0.0012613038998721179,
+  "diff_mse": 0.015025441610703924,
+  "high_complex_l1": 0.08907019595792719,
+  "channel_mse": [
+    5.5256838216401425,
+    0.23361439862284433,
+    1.702797538004929,
+    7.967352046143058,
+    0.3102670798092062,
+    5.670026607542583,
+    4.700517897598779,
+    2.488776206651705
+  ],
+  "high_J_low": {
+    "n": 0,
+    "mse": null,
+    "first_mse": null,
+    "bias": null,
+    "last_mse": null
+  },
+  "high_J_high": {
+    "n": 2,
+    "mse": 3.573232054710388,
+    "first_mse": 0.13914808630943298,
+    "bias": -1.5733874440193176,
+    "last_mse": 1.004033625125885
+  },
+  "volatility_low": {
+    "n": 0,
+    "mse": null,
+    "first_mse": null,
+    "bias": null,
+    "last_mse": null
+  },
+  "volatility_high": {
+    "n": 18,
+    "mse": 3.580563028653463,
+    "first_mse": 0.10429108494685756,
+    "bias": -1.5658039119508531,
+    "last_mse": 1.2235162456830342
+  }
+}

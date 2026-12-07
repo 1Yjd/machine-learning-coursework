@@ -1,0 +1,101 @@
+{
+  "label": "r2_v3",
+  "method": "r2",
+  "variant": "full",
+  "dataset": "ettm1",
+  "horizon": 336,
+  "lookback": 336,
+  "seed": 2021,
+  "channels": 7,
+  "batch": 8,
+  "microbatch": 8,
+  "params": 237859,
+  "trainable_params": 11395,
+  "anchor_sha256": "6275a23c15d2769e702e06e2baf643cbb2fa02558ad676867a08084188c37a72",
+  "code_sha256": "695e5d0f04c4a5066c00b615f8988b9480a2c26c5cd2e8b496d4ac6abd68cbce",
+  "checkpoint_sha256": "abe43ddbb57dfce1772b4745e311a5c6cd4171cd42d7da252120f15d8766722b",
+  "freq": 0.0,
+  "diff": 0.0,
+  "loss_scales": [
+    1.0,
+    1.0
+  ],
+  "monitoring_mse": [
+    0.6130073016805199,
+    0.6140900009201149,
+    0.6135228102192688,
+    0.614105439983383
+  ],
+  "best_epoch": 1,
+  "train_seconds": 20.835243267007172,
+  "train_peak_mib": 207.369140625,
+  "physical_peak_mib": 764,
+  "inference_ms_per_microbatch": 1.3702826499938965,
+  "grad_objective": "cuda_graph",
+  "eval_peak_mib": 211.46923828125,
+  "gpu": 3,
+  "gpu_free_at_start_mib": 20222,
+  "MSE": 0.6129842376822374,
+  "MAE": 0.5176380637590249,
+  "windows": 11185,
+  "first_mse": 0.22956233556237893,
+  "late_mse": 0.8582418329197752,
+  "diff_power_ratio": 0.1226657138620982,
+  "last_value_mse": 1.5101738643449067,
+  "spectral_high_error_fraction": null,
+  "diff_mse": 0.0609795301347788,
+  "high_complex_l1": null,
+  "channel_mse": [
+    0.6299324759321457,
+    0.7187075358878171,
+    0.6378506439726302,
+    0.6857864084468706,
+    0.7998413990297429,
+    0.7200415756098083,
+    0.09872962489664738
+  ],
+  "model_diagnostics": {
+    "gate_mean": 0.31290270769414913,
+    "anchor_scale": 0.384588633478354,
+    "correction_rms": 0.019621315535606927,
+    "relative_correction_mean": 0.020945281910559742,
+    "relative_correction_max": 0.1192509408380335,
+    "view_entropy": 1.91274757849941,
+    "attention_view_0": 0.1350868571614601,
+    "attention_view_1": 0.13995540605014492,
+    "attention_view_2": 0.1303045217572284,
+    "attention_view_3": 0.12182168729893054,
+    "attention_view_4": 0.11747124635206038,
+    "attention_view_5": 0.1182972003665416,
+    "attention_view_6": 0.12146457124153417,
+    "attention_view_7": 0.11559852862003717
+  },
+  "high_J_low": {
+    "n": 2365,
+    "mse": 0.5642115068706599,
+    "first_mse": 0.20787164231971,
+    "bias": -0.03838910742636051,
+    "last_mse": 1.2085312096563505
+  },
+  "high_J_high": {
+    "n": 2554,
+    "mse": 0.6279905130889795,
+    "first_mse": 0.26607098809670227,
+    "bias": -0.00345743182995038,
+    "last_mse": 1.8482433317948246
+  },
+  "volatility_low": {
+    "n": 1430,
+    "mse": 0.5330060102045536,
+    "first_mse": 0.1900872162393444,
+    "bias": 0.003193365565960709,
+    "last_mse": 1.064441754080199
+  },
+  "volatility_high": {
+    "n": 3752,
+    "mse": 0.6597833813154208,
+    "first_mse": 0.26865380639999686,
+    "bias": 0.0002920233112089259,
+    "last_mse": 1.8917952787432908
+  }
+}

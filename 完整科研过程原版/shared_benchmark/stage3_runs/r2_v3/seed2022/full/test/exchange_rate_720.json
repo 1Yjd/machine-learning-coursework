@@ -1,0 +1,42 @@
+{
+  "label": "r2_v3",
+  "method": "r2",
+  "variant": "full",
+  "dataset": "exchange_rate",
+  "horizon": 720,
+  "lookback": 336,
+  "seed": 2022,
+  "channels": 8,
+  "batch": 32,
+  "microbatch": 32,
+  "params": 502827,
+  "trainable_params": 17547,
+  "anchor_sha256": "d6ad0110e8ac3b19889e333d01f6495d7bb5cd14ef4b66bb480a0670494ade04",
+  "code_sha256": "5f3ecd9ed44f7fe5d6481bf73141318370ca0c1b1c15ac07502ea4644e0a5313",
+  "checkpoint_sha256": "3c53cfc83e0432aca5462109eb684ca414556b0a8f270fb6034acaf685d57c3c",
+  "freq": 0.0,
+  "diff": 0.0,
+  "loss_scales": [
+    1.0,
+    1.0
+  ],
+  "monitoring_mse": [
+    3.7423553466796875,
+    3.7317774295806885,
+    3.749333143234253,
+    3.740128993988037,
+    3.751070976257324
+  ],
+  "best_epoch": 2,
+  "train_seconds": 2.9033818282186985,
+  "train_peak_mib": 294.26806640625,
+  "physical_peak_mib": 896,
+  "inference_ms_per_microbatch": 1.5527253150939941,
+  "grad_objective": "cuda_graph",
+  "eval_peak_mib": 17.02294921875,
+  "gpu": 2,
+  "gpu_free_at_start_mib": 20542,
+  "MSE": 1.0140577551291639,
+  "MAE": 0.7558511913578522,
+  "windows": 798
+}

@@ -1,0 +1,9 @@
+{
+  "version": "v2_protected",
+  "variants": ["full", "open", "closed", "no_reliability", "no_affinity", "no_magnitude"],
+  "default_variant": "full",
+  "inherits": "../v1_lowrank/model.py",
+  "lead_buckets": 3,
+  "calibration": {"proxy": "own four chronological features versus own plus four leave-target-out group means per feature", "rank_groups": "channel index modulo four", "holdout_length": "max(2*H, round(0.30*N_train))", "fit": "one early-label ridge fit per target and option, penalty 0.05, squared-error optimal bucket-constant forecast", "early_max_origins": 192, "each_tail_block_max_origins": 64, "score": "two target-disjoint holdout block gains, mean minus sample standard deviation", "features": ["last value", "last 4 mean", "value 24 steps before first target", "last 24 mean"], "scaling": "official transform followed by per-channel early-only recentering and rescaling", "group_defining_quantile": 0.25},
+  "gate": {"shape": "one gate per sample, target channel and lead bucket", "nonnegative_slopes": "softplus", "reliability": "equal mean of tanh((mean-spread)/0.05) and signed per-bucket channel midrank scaled to [-1,1]", "affinity": "absolute cosine", "magnitude": "log1p(raw correction RMS / max(0.1, base prediction RMS))", "weights": "12 parameters, jointly fitted by common forecast MSE", "initial_bias": 0, "initial_raw_slopes": 1}
+}

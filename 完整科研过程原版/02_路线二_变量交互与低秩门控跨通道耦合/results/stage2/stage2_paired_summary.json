@@ -1,0 +1,234 @@
+{
+  "name": "02_路线二_变量交互与低秩门控跨通道耦合",
+  "versions": [
+    "v1_lowrank",
+    "v2_protected"
+  ],
+  "memory_peak_mib": {
+    "v1_lowrank": 608,
+    "v2_protected": 1574
+  },
+  "diagnostic_retrains": {},
+  "paired": {
+    "validation": {
+      "v1_vs_v0": {
+        "MSE": {
+          "mean_gain_pct": -6.169481282142764,
+          "median_gain_pct": -1.246925113816022,
+          "improved": 11,
+          "degraded": 25,
+          "ties": 0,
+          "best": [
+            "exchange_rate_720",
+            26.931338450794772
+          ],
+          "worst": [
+            "etth1_192",
+            -30.86765254328645
+          ],
+          "mean_absolute_value_before": 0.5195095491524807,
+          "mean_absolute_value_after": 0.5242808965074601
+        },
+        "MAE": {
+          "mean_gain_pct": -5.035353436196353,
+          "median_gain_pct": -2.1321386210699123,
+          "improved": 6,
+          "degraded": 30,
+          "ties": 0,
+          "best": [
+            "exchange_rate_720",
+            12.897919583435947
+          ],
+          "worst": [
+            "exchange_rate_192",
+            -20.436750276811576
+          ],
+          "mean_absolute_value_before": 0.42923107909206437,
+          "mean_absolute_value_after": 0.446677777365631
+        }
+      },
+      "v2_vs_v0": {
+        "MSE": {
+          "mean_gain_pct": -4.396963493839611,
+          "median_gain_pct": -0.49160270243108206,
+          "improved": 11,
+          "degraded": 25,
+          "ties": 0,
+          "best": [
+            "exchange_rate_720",
+            42.59019061255886
+          ],
+          "worst": [
+            "exchange_rate_336",
+            -52.774334126674404
+          ],
+          "mean_absolute_value_before": 0.5195095491524807,
+          "mean_absolute_value_after": 0.5107478185392865
+        },
+        "MAE": {
+          "mean_gain_pct": -3.207277727359033,
+          "median_gain_pct": -1.507152140935919,
+          "improved": 9,
+          "degraded": 27,
+          "ties": 0,
+          "best": [
+            "exchange_rate_720",
+            26.377325451423705
+          ],
+          "worst": [
+            "exchange_rate_336",
+            -31.117990994302858
+          ],
+          "mean_absolute_value_before": 0.42923107909206437,
+          "mean_absolute_value_after": 0.43792915791570247
+        }
+      },
+      "v2_vs_v1": {
+        "MSE": {
+          "mean_gain_pct": 1.4536255409743504,
+          "median_gain_pct": 0.11338877052276541,
+          "improved": 20,
+          "degraded": 16,
+          "ties": 0,
+          "best": [
+            "exchange_rate_720",
+            21.430325709769903
+          ],
+          "worst": [
+            "exchange_rate_336",
+            -44.73738070732238
+          ],
+          "mean_absolute_value_before": 0.5242808965074601,
+          "mean_absolute_value_after": 0.5107478185392865
+        },
+        "MAE": {
+          "mean_gain_pct": 1.6348674217981634,
+          "median_gain_pct": 0.34119244140363714,
+          "improved": 25,
+          "degraded": 11,
+          "ties": 0,
+          "best": [
+            "ili_60",
+            16.098363081268552
+          ],
+          "worst": [
+            "exchange_rate_336",
+            -24.330959159213794
+          ],
+          "mean_absolute_value_before": 0.446677777365631,
+          "mean_absolute_value_after": 0.43792915791570247
+        }
+      }
+    },
+    "test": {
+      "v1_vs_v0": {
+        "MSE": {
+          "mean_gain_pct": -8.389303681036928,
+          "median_gain_pct": -1.7039894273621181,
+          "improved": 12,
+          "degraded": 24,
+          "ties": 0,
+          "best": [
+            "ili_48",
+            13.989636621827984
+          ],
+          "worst": [
+            "exchange_rate_336",
+            -63.91656484991572
+          ],
+          "mean_absolute_value_before": 0.5688314318827142,
+          "mean_absolute_value_after": 0.5786542766312126
+        },
+        "MAE": {
+          "mean_gain_pct": -5.561441275852337,
+          "median_gain_pct": -2.5609958527054055,
+          "improved": 12,
+          "degraded": 24,
+          "ties": 0,
+          "best": [
+            "ili_24",
+            9.472803900646554
+          ],
+          "worst": [
+            "ettm2_192",
+            -36.92475454539728
+          ],
+          "mean_absolute_value_before": 0.44570636983805295,
+          "mean_absolute_value_after": 0.4614663056153485
+        }
+      },
+      "v2_vs_v0": {
+        "MSE": {
+          "mean_gain_pct": -7.5587193367950904,
+          "median_gain_pct": -0.8448232464064009,
+          "improved": 12,
+          "degraded": 24,
+          "ties": 0,
+          "best": [
+            "ili_48",
+            19.049359543138312
+          ],
+          "worst": [
+            "exchange_rate_192",
+            -81.67937033188342
+          ],
+          "mean_absolute_value_before": 0.5688314318827142,
+          "mean_absolute_value_after": 0.570763676861533
+        },
+        "MAE": {
+          "mean_gain_pct": -4.4988202212559,
+          "median_gain_pct": -1.5732038075408017,
+          "improved": 10,
+          "degraded": 26,
+          "ties": 0,
+          "best": [
+            "ili_48",
+            13.497359639050444
+          ],
+          "worst": [
+            "exchange_rate_192",
+            -41.02790495679272
+          ],
+          "mean_absolute_value_before": 0.44570636983805295,
+          "mean_absolute_value_after": 0.4578988677966189
+        }
+      },
+      "v2_vs_v1": {
+        "MSE": {
+          "mean_gain_pct": 0.5483932019687595,
+          "median_gain_pct": 0.5243509993434092,
+          "improved": 20,
+          "degraded": 16,
+          "ties": 0,
+          "best": [
+            "ettm2_720",
+            27.342091145306625
+          ],
+          "worst": [
+            "exchange_rate_96",
+            -26.184975713609294
+          ],
+          "mean_absolute_value_before": 0.5786542766312126,
+          "mean_absolute_value_after": 0.570763676861533
+        },
+        "MAE": {
+          "mean_gain_pct": 0.7624161645897419,
+          "median_gain_pct": 0.6489445831725338,
+          "improved": 24,
+          "degraded": 12,
+          "ties": 0,
+          "best": [
+            "ettm2_720",
+            22.441428556156083
+          ],
+          "worst": [
+            "exchange_rate_192",
+            -13.5218899796951
+          ],
+          "mean_absolute_value_before": 0.4614663056153485,
+          "mean_absolute_value_after": 0.4578988677966189
+        }
+      }
+    }
+  }
+}

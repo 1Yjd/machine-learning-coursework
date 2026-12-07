@@ -1,0 +1,70 @@
+{
+  "label": "r2_v4",
+  "dataset": "etth1",
+  "horizon": 720,
+  "lookback": 336,
+  "channels": 7,
+  "seed": 2021,
+  "params": 502819,
+  "trainable_params": 0,
+  "train_seconds": 0.0,
+  "calibration_seconds": 0.7108498718589544,
+  "batch": 32,
+  "microbatch": 32,
+  "train_peak_mib": 0.0,
+  "best_epoch": null,
+  "monitoring_mse": [],
+  "gate": {
+    "reason": "accepted",
+    "ridge": 0.0034004836148359262,
+    "candidate": 0.06950385226105822,
+    "beta": 0.06950385226105822,
+    "minimum_relative_gain": 0.0001,
+    "blocks": {
+      "early": {
+        "windows": 721,
+        "elements": 3633840,
+        "raw_v3_relative_gain": -0.017374796425505313,
+        "candidate_relative_gain": 0.00011890178824193794,
+        "applied_relative_gain": 0.00011890178824193794
+      },
+      "late": {
+        "windows": 721,
+        "elements": 3633840,
+        "raw_v3_relative_gain": -0.014692690919794362,
+        "candidate_relative_gain": 0.0006077390229171462,
+        "applied_relative_gain": 0.0006077390229171462
+      },
+      "full": {
+        "windows": 2161,
+        "elements": 10891440,
+        "raw_v3_relative_gain": -0.010431824873913004,
+        "candidate_relative_gain": 0.0008362233164202172,
+        "applied_relative_gain": 0.0008362233164202172
+      }
+    }
+  },
+  "weights": 0.06950385226105822,
+  "source_checkpoint_sha256": {
+    "anchor": "6e88a1d4843b274bc795570d2e531231584a4ee52ea2d862604dc5b423bc09a0",
+    "lag": "267962e2b14bfcbf0d3abb120c985bdc82846d8459bac963cf08409337537509"
+  },
+  "checkpoint_sha256": null,
+  "code_sha256": "e362bc466a05af19df37ef094cf11934ded11517f8b2555db7a3b5307d87ece3",
+  "freq": 0.0,
+  "diff": 0.0,
+  "loss_scales": [
+    1.0,
+    1.0
+  ],
+  "MSE": 0.5047181177336822,
+  "MAE": 0.5149079289336458,
+  "windows": 2161,
+  "arm": "r2_v4",
+  "gpu": 2,
+  "gpu_free_at_start_mib": 20494,
+  "physical_peak_mib": 336,
+  "eval_peak_mib": 16.33447265625,
+  "inference_ms_per_microbatch": 1.3567147254943848,
+  "sealed_validation_sha256": "a9dc4407a0b0834e4362920a9318e23e731ecf8b7b1eaa66cb56fea705731c08"
+}

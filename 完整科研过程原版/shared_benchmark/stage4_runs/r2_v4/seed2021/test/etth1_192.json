@@ -1,0 +1,70 @@
+{
+  "label": "r2_v4",
+  "dataset": "etth1",
+  "horizon": 192,
+  "lookback": 336,
+  "channels": 7,
+  "seed": 2021,
+  "params": 138499,
+  "trainable_params": 0,
+  "train_seconds": 0.0,
+  "calibration_seconds": 0.815211130771786,
+  "batch": 32,
+  "microbatch": 32,
+  "train_peak_mib": 0.0,
+  "best_epoch": null,
+  "monitoring_mse": [],
+  "gate": {
+    "reason": "insufficient_late_gain",
+    "ridge": 0.0015437238328455576,
+    "candidate": 0.498627220801417,
+    "beta": 0.0,
+    "minimum_relative_gain": 0.0001,
+    "blocks": {
+      "early": {
+        "windows": 1249,
+        "elements": 1678656,
+        "raw_v3_relative_gain": 0.0015780811681279556,
+        "candidate_relative_gain": 0.004854906633966196,
+        "applied_relative_gain": -0.0
+      },
+      "late": {
+        "windows": 1249,
+        "elements": 1678656,
+        "raw_v3_relative_gain": -0.007128902574864563,
+        "candidate_relative_gain": -9.758691941617486e-05,
+        "applied_relative_gain": -0.0
+      },
+      "full": {
+        "windows": 2689,
+        "elements": 3614016,
+        "raw_v3_relative_gain": -0.0021613698689826153,
+        "candidate_relative_gain": 0.0025339148775739913,
+        "applied_relative_gain": -0.0
+      }
+    }
+  },
+  "weights": 0.0,
+  "source_checkpoint_sha256": {
+    "anchor": "e32ce0a4ed3ccb3dc4641c8c9d8e704983b7fd82085e6212c089c095019f2fcc",
+    "lag": "dc27fda40d9e306d77e5639c46f0a04ab5d2d14979865904dc11844948f2bb78"
+  },
+  "checkpoint_sha256": null,
+  "code_sha256": "e362bc466a05af19df37ef094cf11934ded11517f8b2555db7a3b5307d87ece3",
+  "freq": 0.0,
+  "diff": 0.0,
+  "loss_scales": [
+    1.0,
+    1.0
+  ],
+  "MSE": 0.44348643404440014,
+  "MAE": 0.4499249283278301,
+  "windows": 2689,
+  "arm": "r2_v4",
+  "gpu": 2,
+  "gpu_free_at_start_mib": 20494,
+  "physical_peak_mib": 332,
+  "eval_peak_mib": 11.0810546875,
+  "inference_ms_per_microbatch": 0.1018986701965332,
+  "sealed_validation_sha256": "b2a03749f8c6d7f68fe50de9dc8367f11b481e8a1ee3062a554755b34d008049"
+}

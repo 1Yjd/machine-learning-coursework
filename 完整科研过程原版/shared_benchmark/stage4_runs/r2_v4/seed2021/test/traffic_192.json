@@ -1,0 +1,70 @@
+{
+  "label": "r2_v4",
+  "dataset": "traffic",
+  "horizon": 192,
+  "lookback": 336,
+  "channels": 862,
+  "seed": 2021,
+  "params": 145339,
+  "trainable_params": 0,
+  "train_seconds": 0.0,
+  "calibration_seconds": 1.8551695980131626,
+  "batch": 16,
+  "microbatch": 4,
+  "train_peak_mib": 0.0,
+  "best_epoch": null,
+  "monitoring_mse": [],
+  "gate": {
+    "reason": "insufficient_late_gain",
+    "ridge": 0.0003164418215099132,
+    "candidate": 0.22652757716617025,
+    "beta": 0.0,
+    "minimum_relative_gain": 0.0001,
+    "blocks": {
+      "early": {
+        "windows": 687,
+        "elements": 113701248,
+        "raw_v3_relative_gain": -0.005697780026174496,
+        "candidate_relative_gain": 0.0006994191276322301,
+        "applied_relative_gain": -0.0
+      },
+      "late": {
+        "windows": 687,
+        "elements": 113701248,
+        "raw_v3_relative_gain": -0.05524758812290837,
+        "candidate_relative_gain": -0.003102679062932052,
+        "applied_relative_gain": -0.0
+      },
+      "full": {
+        "windows": 1565,
+        "elements": 259013760,
+        "raw_v3_relative_gain": -0.03022967179645533,
+        "candidate_relative_gain": -0.0013604130546349903,
+        "applied_relative_gain": -0.0
+      }
+    }
+  },
+  "weights": 0.0,
+  "source_checkpoint_sha256": {
+    "anchor": "796e5969080e969029229202af1101b2bb3094a4a09b4a7b72ed0ae16fe46357",
+    "lag": "12fda4e0ea6655809c75cd9cb361cd83b562a46255eed66edff5e5dcb5394456"
+  },
+  "checkpoint_sha256": null,
+  "code_sha256": "e362bc466a05af19df37ef094cf11934ded11517f8b2555db7a3b5307d87ece3",
+  "freq": 0.0,
+  "diff": 0.0,
+  "loss_scales": [
+    1.0,
+    1.0
+  ],
+  "MSE": 0.42373891287661153,
+  "MAE": 0.28982636642915816,
+  "windows": 3317,
+  "arm": "r2_v4",
+  "gpu": 3,
+  "gpu_free_at_start_mib": 22452,
+  "physical_peak_mib": 428,
+  "eval_peak_mib": 99.00927734375,
+  "inference_ms_per_microbatch": 0.2752853234608968,
+  "sealed_validation_sha256": "fcb093591c1d871e10c886564a757479efc2306af464f281ec87b7835aa19d97"
+}

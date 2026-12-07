@@ -1,0 +1,95 @@
+{
+  "label": "r3_mse",
+  "dataset": "etth2",
+  "horizon": 192,
+  "lookback": 336,
+  "channels": 7,
+  "seed": 2021,
+  "gpu": 3,
+  "gpu_free_at_start_mib": 19714,
+  "params": 387494,
+  "trainable_params": 387494,
+  "train_seconds": 10.242237186990678,
+  "calibration_seconds": 0.9956518020480871,
+  "batch": 32,
+  "microbatch": 32,
+  "train_peak_mib": 67.7294921875,
+  "physical_peak_mib": 484,
+  "eval_peak_mib": 67.7294921875,
+  "inference_ms_per_microbatch": 3.5995305379231772,
+  "best_epoch": 8,
+  "monitoring_mse": [
+    0.32112528082160724,
+    0.32100570538923856,
+    0.32024952964413733,
+    0.32044407973686856,
+    0.3202069586231595,
+    0.3202355039261636,
+    0.32003661653115634,
+    0.31987039886769797,
+    0.320173788638342,
+    0.32008858645955723
+  ],
+  "summary": {
+    "early": {
+      "windows": 1249,
+      "elements": 1678656,
+      "first_origin": 8640,
+      "last_origin": 9888,
+      "stats": {
+        "ee": 0.2573822446949133,
+        "abs": 0.37596808446283475,
+        "diff_mse": 0.08549886209077785,
+        "complex_l1": 0.2476737903217087
+      }
+    },
+    "gap": {
+      "windows": 191,
+      "elements": 256704,
+      "first_origin": 9889,
+      "last_origin": 10079,
+      "stats": {
+        "ee": 0.47345470251434363,
+        "abs": 0.5158895236644268,
+        "diff_mse": 0.05832217991158608,
+        "complex_l1": 0.26491578898945034
+      }
+    },
+    "late": {
+      "windows": 1249,
+      "elements": 1678656,
+      "first_origin": 10080,
+      "last_origin": 11328,
+      "stats": {
+        "ee": 0.3592000388339971,
+        "abs": 0.3883350251641638,
+        "diff_mse": 0.07944059774936137,
+        "complex_l1": 0.23879455221345686
+      }
+    },
+    "full": {
+      "windows": 2689,
+      "elements": 3614016,
+      "stats": {
+        "ee": 0.32002272975375556,
+        "abs": 0.39165097915359864,
+        "diff_mse": 0.08075452647952654,
+        "complex_l1": 0.24477421923518286
+      }
+    }
+  },
+  "gate": null,
+  "weights": null,
+  "source_checkpoint_sha256": {},
+  "checkpoint_sha256": "6cb8188e1d63af7487b3de1597587efc07020d0c91523d38379b0d05470d630c",
+  "code_sha256": "aa6dfa4b65fa43223b4f209910c0a0ee2efed797193ff8cbb868cce6fbb66cb7",
+  "freq": 0.0,
+  "diff": 0.0,
+  "loss_scales": [
+    1.0,
+    1.0
+  ],
+  "MSE": 0.3200227297537491,
+  "MAE": 0.3916509791538326,
+  "windows": 2689
+}

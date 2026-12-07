@@ -1,0 +1,91 @@
+{
+  "label": "dlinear_s15",
+  "method": "dlinear",
+  "variant": "full",
+  "dataset": "ili",
+  "horizon": 48,
+  "lookback": 104,
+  "seed": 2021,
+  "channels": 7,
+  "batch": 32,
+  "microbatch": 32,
+  "params": 10080,
+  "trainable_params": 10080,
+  "anchor_sha256": null,
+  "code_sha256": "bf7c01eb00b55c95cf4eab473d51e9d0666e94fc2cb1b02d2921bd7cae2ca095",
+  "checkpoint_sha256": "ee3130f32286c760a0ad55a28d19181dfed3ee13cb36b62b90e337399b207996",
+  "freq": 0.01,
+  "diff": 0.05,
+  "loss_scales": [
+    0.4427814483642578,
+    0.14115992188453674
+  ],
+  "monitoring_mse": [
+    0.40644747018814087,
+    0.26044073700904846,
+    0.2682947516441345,
+    0.25045591592788696,
+    0.24733556807041168,
+    0.2435254156589508,
+    0.2500651776790619,
+    0.26286283135414124,
+    0.22602279484272003,
+    0.23791109025478363
+  ],
+  "best_epoch": 9,
+  "train_seconds": 1.67466787295416,
+  "train_peak_mib": 73.91796875,
+  "physical_peak_mib": 462,
+  "inference_ms_per_microbatch": 0.0363520011305809,
+  "grad_objective": "cuda_graph",
+  "eval_peak_mib": 73.91796875,
+  "gpu": 2,
+  "gpu_free_at_start_mib": 20278,
+  "MSE": 0.24681524035266192,
+  "MAE": 0.33542762739411996,
+  "windows": 50,
+  "first_mse": 0.11939217753708363,
+  "late_mse": 0.3577507846150547,
+  "diff_power_ratio": 0.2869429772322597,
+  "last_value_mse": 1.141518212556839,
+  "spectral_high_error_fraction": 0.06863068042514742,
+  "diff_mse": 0.0434407690822931,
+  "high_complex_l1": 0.12698582417661017,
+  "channel_mse": [
+    0.2930939330267599,
+    0.28128734147973733,
+    0.14403069171125402,
+    0.4363309319188541,
+    0.39653684582070975,
+    0.05064677122406967,
+    0.12578016728724878
+  ],
+  "high_J_low": {
+    "n": 8,
+    "mse": 0.2770576998591423,
+    "first_mse": 0.06107858894392848,
+    "bias": -0.07620808156207204,
+    "last_mse": 1.411577247083187
+  },
+  "high_J_high": {
+    "n": 0,
+    "mse": null,
+    "first_mse": null,
+    "bias": null,
+    "last_mse": null
+  },
+  "volatility_low": {
+    "n": 8,
+    "mse": 0.2770576998591423,
+    "first_mse": 0.06107858894392848,
+    "bias": -0.07620808156207204,
+    "last_mse": 1.411577247083187
+  },
+  "volatility_high": {
+    "n": 1,
+    "mse": 0.14929141104221344,
+    "first_mse": 0.04276575148105621,
+    "bias": -0.049300264567136765,
+    "last_mse": 0.7084915041923523
+  }
+}

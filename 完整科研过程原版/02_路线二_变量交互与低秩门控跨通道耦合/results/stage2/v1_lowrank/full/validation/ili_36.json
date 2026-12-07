@@ -1,0 +1,85 @@
+{
+  "dataset": "ili",
+  "lookback": 104,
+  "horizon": 36,
+  "seed": 2021,
+  "gpu": 3,
+  "channels": 7,
+  "batch": 32,
+  "microbatch": 32,
+  "learning_rate": 0.01,
+  "params": 9984,
+  "version": "v1_lowrank",
+  "variant": "full",
+  "code_sha256": "e50950147471d10b0814b3b40aafa70df3e27ab23eb2816c11daec49e378b107",
+  "checkpoint_sha256": "2178e2fd5f36fce398d39fa95d0de7a148d02c0ccaf45e44ccf2fd7330f85fbc",
+  "best_epoch": 7,
+  "train_seconds": 2.456706618424505,
+  "train_peak_mib": 17.91552734375,
+  "physical_peak_mib": 356,
+  "eval_peak_mib": 17.91552734375,
+  "inference_ms_per_microbatch": 0.8347307046254476,
+  "gpu_free_at_start_mib": 20887,
+  "MSE": 0.2750165378085677,
+  "MAE": 0.3723055903468826,
+  "windows": 62,
+  "first_mse": 0.12028700117802908,
+  "late_mse": 0.24063840891504962,
+  "diff_power_ratio": 0.38188773191573266,
+  "last_value_mse": 1.3063419235329474,
+  "spectral_high_error_fraction": null,
+  "channel_mse": [
+    0.3708779194883823,
+    0.35143078872334327,
+    0.14623793042550626,
+    0.49100733493821697,
+    0.41419003757641276,
+    0.05858884800937397,
+    0.09278290549873872
+  ],
+  "model_diagnostics": {
+    "correction_rms": 0.2098385794388671,
+    "correction_relative": 0.2617067549257509,
+    "affinity": 0.27469705934486083
+  },
+  "high_J_low": {
+    "n": 14,
+    "mse": 0.3656188685979162,
+    "first_mse": 0.07943974674812385,
+    "bias": -0.17257543493594443,
+    "last_mse": 1.9560939882482802
+  },
+  "high_J_high": {
+    "n": 0,
+    "mse": null,
+    "first_mse": null,
+    "bias": null,
+    "last_mse": null
+  },
+  "volatility_low": {
+    "n": 14,
+    "mse": 0.3656188685979162,
+    "first_mse": 0.07943974674812385,
+    "bias": -0.17257543493594443,
+    "last_mse": 1.9560939882482802
+  },
+  "volatility_high": {
+    "n": 1,
+    "mse": 0.11679501831531525,
+    "first_mse": 0.037719473242759705,
+    "bias": -0.014117073267698288,
+    "last_mse": 0.7465485334396362
+  },
+  "monitoring_mse": [
+    0.3630123436450958,
+    0.2851426303386688,
+    0.29515501856803894,
+    0.2706634998321533,
+    0.2692282795906067,
+    0.28709903359413147,
+    0.2641073167324066,
+    0.2787337601184845,
+    0.3090043365955353,
+    0.2794662415981293
+  ]
+}

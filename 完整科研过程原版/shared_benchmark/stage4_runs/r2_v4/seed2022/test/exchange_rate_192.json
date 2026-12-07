@@ -1,0 +1,70 @@
+{
+  "label": "r2_v4",
+  "dataset": "exchange_rate",
+  "horizon": 192,
+  "lookback": 336,
+  "channels": 8,
+  "seed": 2022,
+  "params": 138507,
+  "trainable_params": 0,
+  "train_seconds": 0.0,
+  "calibration_seconds": 0.6818126789294183,
+  "batch": 8,
+  "microbatch": 8,
+  "train_peak_mib": 0.0,
+  "best_epoch": null,
+  "monitoring_mse": [],
+  "gate": {
+    "reason": "insufficient_late_gain",
+    "ridge": 6.451201680992425e-06,
+    "candidate": 1.0,
+    "beta": 0.0,
+    "minimum_relative_gain": 0.0001,
+    "blocks": {
+      "early": {
+        "windows": 189,
+        "elements": 290304,
+        "raw_v3_relative_gain": 0.012488926228859809,
+        "candidate_relative_gain": 0.012488926228859809,
+        "applied_relative_gain": -0.0
+      },
+      "late": {
+        "windows": 189,
+        "elements": 290304,
+        "raw_v3_relative_gain": -0.010581705656165962,
+        "candidate_relative_gain": -0.010581705656165962,
+        "applied_relative_gain": -0.0
+      },
+      "full": {
+        "windows": 569,
+        "elements": 873984,
+        "raw_v3_relative_gain": 0.0015854612363510137,
+        "candidate_relative_gain": 0.0015854612363510137,
+        "applied_relative_gain": -0.0
+      }
+    }
+  },
+  "weights": 0.0,
+  "source_checkpoint_sha256": {
+    "anchor": "bfafd18514aab161d6f92e2ce508543e61564e0f127b1e1ee46121f485874438",
+    "lag": "ac21dd6a67e51b4f40c1441fa74649065f27a23e7b6fca3c23d13ee31c58f073"
+  },
+  "checkpoint_sha256": null,
+  "code_sha256": "e362bc466a05af19df37ef094cf11934ded11517f8b2555db7a3b5307d87ece3",
+  "freq": 0.0,
+  "diff": 0.0,
+  "loss_scales": [
+    1.0,
+    1.0
+  ],
+  "MSE": 0.17353014604725323,
+  "MAE": 0.30661367864691347,
+  "windows": 1326,
+  "arm": "r2_v4",
+  "gpu": 2,
+  "gpu_free_at_start_mib": 20544,
+  "physical_peak_mib": 330,
+  "eval_peak_mib": 9.47802734375,
+  "inference_ms_per_microbatch": 0.2036906679471334,
+  "sealed_validation_sha256": "64c58c0325472b06cdc9856248129b122464851b1fbdef18e44babfc34af2295"
+}

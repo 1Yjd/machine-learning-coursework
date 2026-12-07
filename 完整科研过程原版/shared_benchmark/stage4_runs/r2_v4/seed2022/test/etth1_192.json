@@ -1,0 +1,70 @@
+{
+  "label": "r2_v4",
+  "dataset": "etth1",
+  "horizon": 192,
+  "lookback": 336,
+  "channels": 7,
+  "seed": 2022,
+  "params": 138499,
+  "trainable_params": 0,
+  "train_seconds": 0.0,
+  "calibration_seconds": 0.8141529248096049,
+  "batch": 32,
+  "microbatch": 32,
+  "train_peak_mib": 0.0,
+  "best_epoch": null,
+  "monitoring_mse": [],
+  "gate": {
+    "reason": "accepted",
+    "ridge": 0.0012604811543689032,
+    "candidate": 0.2543895676507231,
+    "beta": 0.2543895676507231,
+    "minimum_relative_gain": 0.0001,
+    "blocks": {
+      "early": {
+        "windows": 1249,
+        "elements": 1678656,
+        "raw_v3_relative_gain": -0.006010157396772856,
+        "candidate_relative_gain": 0.0010599237836310157,
+        "applied_relative_gain": 0.0010599237836310157
+      },
+      "late": {
+        "windows": 1249,
+        "elements": 1678656,
+        "raw_v3_relative_gain": 0.002582927654560222,
+        "candidate_relative_gain": 0.002757415292331184,
+        "applied_relative_gain": 0.002757415292331184
+      },
+      "full": {
+        "windows": 2689,
+        "elements": 3614016,
+        "raw_v3_relative_gain": -0.0026072730569386203,
+        "candidate_relative_gain": 0.0016386892863322238,
+        "applied_relative_gain": 0.0016386892863322238
+      }
+    }
+  },
+  "weights": 0.2543895676507231,
+  "source_checkpoint_sha256": {
+    "anchor": "b22d8a6b7be0229cc1cbd7b8425b8dbde23b910cc1f92877c1f592de987a48dd",
+    "lag": "e89bbf5109560eee261072895065bad80f803c02a6cc9d53fb48718c398ddd5f"
+  },
+  "checkpoint_sha256": null,
+  "code_sha256": "e362bc466a05af19df37ef094cf11934ded11517f8b2555db7a3b5307d87ece3",
+  "freq": 0.0,
+  "diff": 0.0,
+  "loss_scales": [
+    1.0,
+    1.0
+  ],
+  "MSE": 0.42177055149436676,
+  "MAE": 0.43224036703205065,
+  "windows": 2689,
+  "arm": "r2_v4",
+  "gpu": 2,
+  "gpu_free_at_start_mib": 20480,
+  "physical_peak_mib": 332,
+  "eval_peak_mib": 11.57568359375,
+  "inference_ms_per_microbatch": 1.6113492647806804,
+  "sealed_validation_sha256": "fd30732cc41bfd8725c1d0a8a8d393622849d442b62e56ee854f958e2fd61a72"
+}

@@ -1,0 +1,60 @@
+{
+  "label": "r1_v4",
+  "dataset": "exchange_rate",
+  "horizon": 192,
+  "lookback": 336,
+  "channels": 8,
+  "seed": 2023,
+  "params": 203242,
+  "trainable_params": 73101,
+  "train_seconds": 4.785786421969533,
+  "calibration_seconds": 0.7324908608570695,
+  "batch": 8,
+  "microbatch": 8,
+  "train_peak_mib": 190.29638671875,
+  "best_epoch": 1,
+  "monitoring_mse": [
+    0.2462664137423878,
+    0.27228050899337713,
+    0.2733633337726056,
+    0.27678438349508905
+  ],
+  "gate": {
+    "status": "chronology_gate_fallback",
+    "ridge": 0.001722068582981172,
+    "proposed": [
+      1.0,
+      0.0
+    ],
+    "relative_mse_gains": [
+      0.34149070835554773,
+      -0.1679833189442682
+    ]
+  },
+  "weights": [
+    0.0,
+    0.0
+  ],
+  "source_checkpoint_sha256": {
+    "baseline": "c09a5ac1f8270c6220308dfb684c1ac00f871f13cd4d5ae208be147e249687cb",
+    "spectral": "226d7bca16858450d1230f3f1ac26dbbf7fd2df9a70ca530113fb378ad725655"
+  },
+  "checkpoint_sha256": "a03de8928e5fa69c92d77aab1600b34fadc5ed2865398cdccb6ee2f74b85be65",
+  "code_sha256": "e3f366322eeaed56c2bc5fce5f5117555a4cc3c81eb282df046bc5d937bac283",
+  "freq": 0.0,
+  "diff": 0.0,
+  "loss_scales": [
+    1.0,
+    1.0
+  ],
+  "MSE": 0.1598066120587761,
+  "MAE": 0.29579875441998665,
+  "windows": 1326,
+  "arm": "r1_v4",
+  "gpu": 2,
+  "gpu_free_at_start_mib": 22223,
+  "physical_peak_mib": 612,
+  "eval_peak_mib": 9.78271484375,
+  "inference_ms_per_microbatch": 0.23577332496643066,
+  "sealed_validation_sha256": "322880c2ba3dc1869bbb542885a579087ffd1a888e806d82c5167d66cd015ac7"
+}

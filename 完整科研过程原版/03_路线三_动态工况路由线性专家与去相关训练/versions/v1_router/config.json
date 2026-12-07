@@ -1,0 +1,21 @@
+{
+  "version": "v1_router",
+  "architecture": "channelwise_statistic_router_homogeneous_low_rank_linear_experts",
+  "constructor": {"variant": "full"},
+  "experts": 3,
+  "rank": 8,
+  "rank_rule": "min(8,lookback,horizon)",
+  "shared_dense_temporal_backbone": true,
+  "expert_equation": "E_k(x_c)=mean(x_c)+W_shared(x_c-mean(x_c))+B_k A_k(x_c-mean(x_c))+b_k",
+  "forecast_equation": "sum_k gate_k(x_c)*E_k(x_c)",
+  "router": {"input_features": 10, "hidden": 16, "activation": "tanh", "per_channel_routes": true, "parameters_shared_across_channels": true, "softmax_temperature": 1.0, "uniform_floor_mass": 0.03},
+  "feature_order": ["log_std", "log_short_to_long_std", "normalized_full_slope", "normalized_short_slope", "normalized_diff_rms", "lag1_autocorrelation", "lag_min24_Lover3_autocorrelation", "normalized_recent_mean_shift", "normalized_last_mean_shift", "normalized_second_diff_rms"],
+  "feature_scaling": "train-only 128 uniformly spaced historical windows; shared mean/std across windows and channels; std floor .05",
+  "short_window": 32,
+  "future_inputs": false,
+  "calendar_inputs": false,
+  "loss": "time_domain_MSE",
+  "training_penalty": 0.0,
+  "ablations": ["uniform", "constant", "shuffled_stats"],
+  "status": "implementation_ready_for_validation; no accuracy claim"
+}

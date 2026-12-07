@@ -1,0 +1,55 @@
+{
+  "version": "v3_lag_stabilized",
+  "default_variant": "full",
+  "variants": [
+    "full",
+    "zero_shift",
+    "self_only",
+    "unprotected"
+  ],
+  "anchor": "Same official seed/dataset/horizon DLinear weights. Freeze both shared linear layers except unprotected. The zero-initialized decoder exactly reproduces the anchor before training.",
+  "input": "B,L,C",
+  "output": "B,H,C",
+  "rank": 4,
+  "bins": 16,
+  "lead_buckets": 3,
+  "views": {
+    "ordinary": {
+      "widths": [
+        4,
+        16
+      ],
+      "offsets": [
+        0,
+        1,
+        6,
+        24
+      ]
+    },
+    "ili_L104": {
+      "widths": [
+        2,
+        4
+      ],
+      "offsets": [
+        0,
+        1,
+        2,
+        4
+      ]
+    },
+    "centering": "Subtract the 16-bin mean separately per window, target and view. Relative to the forecast origin, last input t-1-offset."
+  },
+  "attention": "16->24 target-conditioned logits, softmax independently over 8 views in each lead bucket. All view weights trainable.",
+  "protection": {
+    "scale": "0.5*clip(RMS_h(detached DLinear forecast - latest target input),0.1,4)",
+    "output": "anchor + sigmoid(gate(query)) * scale * tanh(raw); gate_multiplier=0 reproduces fixed anchor exactly for protected variants",
+    "loss": "MSE + 0.01 * mean((applied correction / scale)^2); no added penalty at validation"
+  },
+  "controls": {
+    "zero_shift": "Eight heads and the same trainable weights, all source-view offsets set to zero.",
+    "self_only": "Same parameters. Source sigmoid and target factor product read the target history alone. No source softmax across channels.",
+    "unprotected": "Identical warm start, temporal views and low-rank communication. Jointly train DLinear and residual; use raw linear residual directly with no gate, cap or shrinkage penalty. A joint ablation cannot attribute individual effects."
+  },
+  "design_basis": "Stage 2 training and validation only. Finite shifts; no period or shift selected by test performance. Accuracy can worsen for nonzero correction."
+}

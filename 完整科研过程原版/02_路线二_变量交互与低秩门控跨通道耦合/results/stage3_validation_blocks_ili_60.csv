@@ -1,0 +1,2 @@
+dataset,H,first_raw_target,end_raw_target_exclusive,target_time_span,n_origins,v0_mse,v2_mse,v3_mse,v3_anchor_gain_pct
+ili,60,676,773,97,38,0.2555195987224579,0.2316460758447647,0.25959324836730957,-1.5942573547363281

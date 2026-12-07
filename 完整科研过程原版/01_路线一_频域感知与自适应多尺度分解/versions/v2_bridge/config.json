@@ -1,0 +1,28 @@
+{
+  "version": "v2_bridge",
+  "variants": ["full", "no_bridge", "no_tail"],
+  "base_version": "v1_spectral",
+  "bridge_tail_max": 48,
+  "bridge_tail_divisor": 4,
+  "bridge_input": "Use the normalized last-minus-first historical sample as the amplitude of the right-edge ramp. All features end at the forecast origin.",
+  "bridge_failure_control": "A single terminal measurement spike can spread across the ramp and impair a stable cycle. Compare the same-capacity no_bridge retrain and keep this measured failure mode explicit. There is no validation-approved per-instance bridge bypass or deployment claim.",
+  "local_bins": 8,
+  "activity_differences": 12,
+  "gate_initial_value": 0.9,
+  "gate_eps": 1e-12,
+  "ablation_no_bridge": "Bypass the bridge while retaining all gate probes and the tail forecast.",
+  "ablation_no_tail": "Remove the local forecast and retain the adaptive spectral weight.",
+  "validation_plan": {
+    "basis": "Full v1 validation and history-only synthetic diagnostics.",
+    "full": "All 36 shared dataset-horizon cells.",
+    "ablation_method": "Independently train both controlled variants from the same seed and spectral initialization under the full model's training protocol.",
+    "ablation_variants": ["no_bridge", "no_tail"],
+    "ablation_cases": [
+      {"dataset": "weather", "horizon": 96, "purpose": "Near-lead loss and elevated recent activity."},
+      {"dataset": "ettm2", "horizon": 720, "purpose": "Overall v1 gain coexisting with near-lead regression."},
+      {"dataset": "electricity", "horizon": 96, "purpose": "Stable daily-cycle counterexample."},
+      {"dataset": "exchange_rate", "horizon": 720, "purpose": "Low-frequency drift and a short, overlapping validation span."}
+    ],
+    "seed": 2021
+  }
+}

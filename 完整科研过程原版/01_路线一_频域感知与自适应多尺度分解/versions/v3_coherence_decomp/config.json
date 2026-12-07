@@ -1,0 +1,42 @@
+{
+  "version": "v3_coherence_decomp",
+  "variants": ["full", "k32", "energy", "static", "single_scale"],
+  "trend": {
+    "causal_widths": [5, 25, 97],
+    "slope": "Trailing least-squares slope and width-specific exponential damping.",
+    "scale_weights": "Channel-window softmax conditioned on recent versus whole-history absolute difference."
+  },
+  "local": {
+    "tail_max": 24,
+    "pool_bins": 8,
+    "decay": "Independent two-term exponentially damped forecast with its own history activity gate."
+  },
+  "spectral": {
+    "frequency_band_edges_cycles_per_sample": [0.020833333333333332, 0.0625, 0.125, 0.25],
+    "minimum_half_cycles": 1,
+    "pooling": "Two tapered historical halves, aligned to the same time origin per frequency, aggregated by bandwidth. The gate uses real normalized cross power and shared energy.",
+    "grid": "All non-DC DFT bins with independent complex gains at non-real endpoints, including Nyquist with a real gain where present.",
+    "physical_period_candidates": [24, 52, 96, 144, 168],
+    "physical_period_rule": "Choose once from the training prefix using detrended held-out-half template skill minus 0.10 * period / half_length. Require a complete period in each half and a penalized skill above 0.12. Record the chosen period in the checkpoint. The fitted periodic profile is subtracted before grid forecasting and projected directly on the physical frequency lattice.",
+    "lead_gate": "Interpolate two learned sigmoid gate knots with a 48-step exponential transition. Both knots can retain reproducible high-order harmonics.",
+    "bridge": false
+  },
+  "ablation": {
+    "k32": "Retain frequencies through 32 / lookback on both lattices. Apply the same cutoff to gate feature aggregation. Keep allocated parameters.",
+    "energy": "Replace signed phase coherence in the adaptive gate with an additional feature derived from the same per-band common energy. Preserve allocated parameters.",
+    "static": "Zero the sample-dependent gate features and retrain both lead knots. Preserve allocated parameters.",
+    "single_scale": "Fix the moving-average and slope mixture at width 25. Preserve allocated parameters."
+  },
+  "validation_plan": {
+    "basis": "Stage 1 history diagnostics and Stage 2 validation evidence, without test-based selection.",
+    "full": "All 36 shared dataset-horizon cells at seed 2021. All four horizons for the shared six-dataset replication subset at seeds 2022 and 2023.",
+    "ablation_seed": 2021,
+    "ablation_cases": [
+      {"dataset": "electricity", "horizon": 96, "purpose": "Stable daily pattern and high harmonics."},
+      {"dataset": "ettm2", "horizon": 720, "purpose": "Off-grid 96-step daily periodicity and long lead."},
+      {"dataset": "weather", "horizon": 96, "purpose": "Recent activity and near-lead forecast."},
+      {"dataset": "exchange_rate", "horizon": 720, "purpose": "Slow drift and sparse overlapping validation origins."},
+      {"dataset": "ili", "horizon": 60, "purpose": "Weekly sampling and low half-window resolution."}
+    ]
+  }
+}

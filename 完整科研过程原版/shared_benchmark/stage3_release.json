@@ -1,0 +1,3521 @@
+{
+  "utc": "2026-12-04T20:01:36.479025+00:00",
+  "records": {
+    "v0_mse/2021/full/electricity_192": {
+      "code": "c2ce01ab2f0331722acad3aa837f7983ad954db5ca92e74488d9cb9ffd03fbff",
+      "validation": "52c1d6d016c0f127ab918d3ec907631d55e0cc374b158e209f748a37a0262593",
+      "checkpoint": "b1b8e25b9a4ece49323885747e290fd9c0e326e9c8445e847bcfd5e7caf77459"
+    },
+    "v0_mse/2021/full/electricity_336": {
+      "code": "c2ce01ab2f0331722acad3aa837f7983ad954db5ca92e74488d9cb9ffd03fbff",
+      "validation": "6223a2d592105e87718fcad24372196b879cf9f230ab6a49efbad0cf05602173",
+      "checkpoint": "b259133a706fb70f73d32e2df92df8db85cacf38d9faa1175a7271b6b11b16d0"
+    },
+    "v0_mse/2021/full/electricity_720": {
+      "code": "c2ce01ab2f0331722acad3aa837f7983ad954db5ca92e74488d9cb9ffd03fbff",
+      "validation": "4a12304bd7e67edeec8a2e074543e3f27613d03ce7798484d06917c24da454ad",
+      "checkpoint": "056225bbcd7fc93939254f1decb49c374a841dede67bf8ceb2d330f9eda715e5"
+    },
+    "v0_mse/2021/full/electricity_96": {
+      "code": "c2ce01ab2f0331722acad3aa837f7983ad954db5ca92e74488d9cb9ffd03fbff",
+      "validation": "8d1502908d6720607a4a9d583234b5a9282da4c55ddc6b77b99bf75c287a74e0",
+      "checkpoint": "e5668651924f2a09d6756a7afd3d13c4ee56cda80394759dd13ad6ae0b16a370"
+    },
+    "v0_mse/2021/full/etth1_192": {
+      "code": "c2ce01ab2f0331722acad3aa837f7983ad954db5ca92e74488d9cb9ffd03fbff",
+      "validation": "4293dbb1388524c3c3a85d324e26f8f4461230d44038989df7f40e3d857e516b",
+      "checkpoint": "da58487653a5a7c7d04e841d87295e5fae94c32a2e447db7210c4a136eb9d47b"
+    },
+    "v0_mse/2021/full/etth1_336": {
+      "code": "c2ce01ab2f0331722acad3aa837f7983ad954db5ca92e74488d9cb9ffd03fbff",
+      "validation": "77e69fd710391ed44283984398fee1081693698875cfe97836bdf54c64f985db",
+      "checkpoint": "b9f001aaef4127b8e6aece461172f79682ecb7d563df1cfbe80b4c1fc2dd59c0"
+    },
+    "v0_mse/2021/full/etth1_720": {
+      "code": "c2ce01ab2f0331722acad3aa837f7983ad954db5ca92e74488d9cb9ffd03fbff",
+      "validation": "7b81a5f08706ab933bfab87d4006953c1ec0ee187d504c965792440d0a408d77",
+      "checkpoint": "25648d80da9c9141b293db93987fa167c8851e573ed558fb14453fec20b22f45"
+    },
+    "v0_mse/2021/full/etth1_96": {
+      "code": "c2ce01ab2f0331722acad3aa837f7983ad954db5ca92e74488d9cb9ffd03fbff",
+      "validation": "fc37c1e36c5a907fb2d400e0f891053afbece5d07ba95fd0b59f703b4d967b96",
+      "checkpoint": "978d6400766e672a1acbaedd0b71ea45b3048e851baf995499c38f8113d16523"
+    },
+    "v0_mse/2021/full/etth2_192": {
+      "code": "c2ce01ab2f0331722acad3aa837f7983ad954db5ca92e74488d9cb9ffd03fbff",
+      "validation": "859c2b794b1c9bd1fff6e27ec8f734412d83671a1e41160f6cc7c08583220470",
+      "checkpoint": "908ea2a256f3e5b97df98571f7de21886fec0403831025837895ac4a866ee65d"
+    },
+    "v0_mse/2021/full/etth2_336": {
+      "code": "c2ce01ab2f0331722acad3aa837f7983ad954db5ca92e74488d9cb9ffd03fbff",
+      "validation": "0ed07bc4ee67de1fd12b969f1ab37c568bbcd7e97b228b446c3e4181c3da4efa",
+      "checkpoint": "8f50077ebae36ca0acf09664c4a9c1136dee15585e10b6b41ac043a6f674aeb6"
+    },
+    "v0_mse/2021/full/etth2_720": {
+      "code": "c2ce01ab2f0331722acad3aa837f7983ad954db5ca92e74488d9cb9ffd03fbff",
+      "validation": "f0fbec5ac1e1fdb21c990799daba7f13369b2bbba62fe07002463516a03eedf2",
+      "checkpoint": "60251e02a5712e63f1a78fc192d5bfc8cfab667d744c9335c9f7ac52153b86b4"
+    },
+    "v0_mse/2021/full/etth2_96": {
+      "code": "c2ce01ab2f0331722acad3aa837f7983ad954db5ca92e74488d9cb9ffd03fbff",
+      "validation": "69bd360adf4df6220fc808a0bf6987389a3d7868785e74bd147c3f85d2a6acbd",
+      "checkpoint": "fc0ddbd3e1dc8033fac82a400afaa42c41615423a2b2449d6d92ef718873fe48"
+    },
+    "v0_mse/2021/full/ettm1_192": {
+      "code": "c2ce01ab2f0331722acad3aa837f7983ad954db5ca92e74488d9cb9ffd03fbff",
+      "validation": "2d8bcd6c775b5a4dd17049bc05a1c1b140bdd09439533a32c6930866a4981714",
+      "checkpoint": "11c47ea74399a24233c4625a45f888a8702f9904d285ce33a6fb5e5f23526394"
+    },
+    "v0_mse/2021/full/ettm1_336": {
+      "code": "c2ce01ab2f0331722acad3aa837f7983ad954db5ca92e74488d9cb9ffd03fbff",
+      "validation": "cce870ee52a328125fad1995bc8330fe7c18401b84ed04b597d897b5f5c5a4fb",
+      "checkpoint": "cad6e761030d85efa716cde3a20df11eb9292dedb26487f8c917bd695d1af361"
+    },
+    "v0_mse/2021/full/ettm1_720": {
+      "code": "c2ce01ab2f0331722acad3aa837f7983ad954db5ca92e74488d9cb9ffd03fbff",
+      "validation": "5fcef419a272aa174365f8d1cef69b2dac3a73cf2c88d18c2aa41e22a6a0dbae",
+      "checkpoint": "d6e2caaae7f0b34fc710781644908bed623c24738e2d42c3db3fa79b26763e7f"
+    },
+    "v0_mse/2021/full/ettm1_96": {
+      "code": "c2ce01ab2f0331722acad3aa837f7983ad954db5ca92e74488d9cb9ffd03fbff",
+      "validation": "b7234a0faec9aa5cfad033f4563728543b668db7e79408b182db221f158d19b7",
+      "checkpoint": "d0fbbf77e17f9cf4152783b9fa4da85ee131f05dc4b53b592a304046dc3e0a8e"
+    },
+    "v0_mse/2021/full/ettm2_192": {
+      "code": "c2ce01ab2f0331722acad3aa837f7983ad954db5ca92e74488d9cb9ffd03fbff",
+      "validation": "7f3a10f3c7e4f39c8bdf53d096d069007f6ceea5e26d472085af34e0ff53615c",
+      "checkpoint": "572d3f9a6e57a6e81627c36fdc8abb2a02c681bba205272b3db2ee1fff625d40"
+    },
+    "v0_mse/2021/full/ettm2_336": {
+      "code": "c2ce01ab2f0331722acad3aa837f7983ad954db5ca92e74488d9cb9ffd03fbff",
+      "validation": "ec8041009b9fdf6407af358a5cdc3332f4f2894f1ceb476cf78601fc36d7c5f1",
+      "checkpoint": "75443a8a7b2c86c834d1c0cc5920da06d195a96da70eecf7a9eb1f08bdb75329"
+    },
+    "v0_mse/2021/full/ettm2_720": {
+      "code": "c2ce01ab2f0331722acad3aa837f7983ad954db5ca92e74488d9cb9ffd03fbff",
+      "validation": "9944bd42aab4f11b07543dd896426a22ed21de15fcc1b99e8c09e5d6976aad00",
+      "checkpoint": "313207dad2f2d154a742342b1d396dc41fbe31030f21ac80fdc40d1b51a7a8dc"
+    },
+    "v0_mse/2021/full/ettm2_96": {
+      "code": "c2ce01ab2f0331722acad3aa837f7983ad954db5ca92e74488d9cb9ffd03fbff",
+      "validation": "d085591b44008b62733d7f45b97f2ed7ef366ff47e7eca4cb304aa58b19e0801",
+      "checkpoint": "f3af6db6886225337602c5851ff88e889eab30dff0e6b15b490ff46260621cfd"
+    },
+    "v0_mse/2021/full/exchange_rate_192": {
+      "code": "c2ce01ab2f0331722acad3aa837f7983ad954db5ca92e74488d9cb9ffd03fbff",
+      "validation": "5917cf23e4ed44c06b5b063bc53baf9d5e6e5a94f53d6adf97888e72041b712a",
+      "checkpoint": "b0cda66a217e452e8e579490440c506bdbf6b1c6ff7a967b94020657c36980c1"
+    },
+    "v0_mse/2021/full/exchange_rate_336": {
+      "code": "c2ce01ab2f0331722acad3aa837f7983ad954db5ca92e74488d9cb9ffd03fbff",
+      "validation": "1c5ef27d75f6bc38c7f21bdc6f1384b4c34a4206b77c2faab2768bae2d40875b",
+      "checkpoint": "2903f2d89552996f642417b056f723aa0b3b32988d07b08bf204a13a97aa2aff"
+    },
+    "v0_mse/2021/full/exchange_rate_720": {
+      "code": "c2ce01ab2f0331722acad3aa837f7983ad954db5ca92e74488d9cb9ffd03fbff",
+      "validation": "e5773d85cb6f2f8421bf02a20707ae41dc317ec14fa12205833939eaacca7249",
+      "checkpoint": "9719a9b79ad86b53b3e45bcd74a22b97cdd8b377a8004c68389b9b6a6822d751"
+    },
+    "v0_mse/2021/full/exchange_rate_96": {
+      "code": "c2ce01ab2f0331722acad3aa837f7983ad954db5ca92e74488d9cb9ffd03fbff",
+      "validation": "84bed4f65060dd76976cd15392e5775e53f89957b5816e7eb939bb98a5f9c00c",
+      "checkpoint": "9ccddf80982038922c56316587c0471ba0a9e14ee8dc5c54cd0665ab6a1627f2"
+    },
+    "v0_mse/2021/full/ili_24": {
+      "code": "c2ce01ab2f0331722acad3aa837f7983ad954db5ca92e74488d9cb9ffd03fbff",
+      "validation": "de85580aafcedb518d5ed829d9946922323ea464fe9f59eadf9a1a5c2d75b192",
+      "checkpoint": "a665cbe58d857ad56a0936f6e9b231127958a1102d23efdef99c001353ee87dc"
+    },
+    "v0_mse/2021/full/ili_36": {
+      "code": "c2ce01ab2f0331722acad3aa837f7983ad954db5ca92e74488d9cb9ffd03fbff",
+      "validation": "3a3978919c3e740447198ee43e945935daef65b797c1f59e0d98c62dfe60e4f8",
+      "checkpoint": "841ba4d5b519b2ba8d3818070b6df8906d88e101896d725b21403be14502bd61"
+    },
+    "v0_mse/2021/full/ili_48": {
+      "code": "c2ce01ab2f0331722acad3aa837f7983ad954db5ca92e74488d9cb9ffd03fbff",
+      "validation": "be26e5ec3c66052db5b034c6d00fa080cc79bc4ea9bb5b1f862410b499884457",
+      "checkpoint": "1a607fdc42d1f738650ae92442c9f6baa9150f4feee6af257157fb6e9b69c7ea"
+    },
+    "v0_mse/2021/full/ili_60": {
+      "code": "c2ce01ab2f0331722acad3aa837f7983ad954db5ca92e74488d9cb9ffd03fbff",
+      "validation": "b29929470bb04b2dce8902b36ca7514e1ccdd813c81207f3afd2f47e1a9cfad8",
+      "checkpoint": "1195d2511a04fc14a55d7747f7f7b58a8692566e447b6caef9d251a7b3645697"
+    },
+    "v0_mse/2021/full/traffic_192": {
+      "code": "c2ce01ab2f0331722acad3aa837f7983ad954db5ca92e74488d9cb9ffd03fbff",
+      "validation": "c222ab50769949a501f2e01d29baaa6eb4dd82572bbe92061968e73b8132389c",
+      "checkpoint": "a4280d1d8bad46c8b08fd483b3cf7c49992d4a179a1ae3f15161291cce51db66"
+    },
+    "v0_mse/2021/full/traffic_336": {
+      "code": "c2ce01ab2f0331722acad3aa837f7983ad954db5ca92e74488d9cb9ffd03fbff",
+      "validation": "5f680d65b347f3e05554a21ff67d6623f2c1ff98b4a92131f087459db76ca570",
+      "checkpoint": "173a386043ff6af7f9cb8aa50fac22a12064c1f1448e5ff4053ebf0d4230ef74"
+    },
+    "v0_mse/2021/full/traffic_720": {
+      "code": "c2ce01ab2f0331722acad3aa837f7983ad954db5ca92e74488d9cb9ffd03fbff",
+      "validation": "233cacbd235f614b80f15a46291aa61dfb85f1af8f1075323a8c0e0cdfc0ae22",
+      "checkpoint": "314cdf524af56bbdf0e4f49b3fe55aa748baef7b418dca0c230c077e5572e782"
+    },
+    "v0_mse/2021/full/traffic_96": {
+      "code": "c2ce01ab2f0331722acad3aa837f7983ad954db5ca92e74488d9cb9ffd03fbff",
+      "validation": "c01f8794a5d416ac072e3d53a5aa574765f383c16e50ca99795ec69bd8f4066a",
+      "checkpoint": "2ec54f8b309a23322f292ac19ba5c24c6d6219739c952a9a975c188487428df5"
+    },
+    "v0_mse/2021/full/weather_192": {
+      "code": "c2ce01ab2f0331722acad3aa837f7983ad954db5ca92e74488d9cb9ffd03fbff",
+      "validation": "df54a97f1e70f6cf5acc3a1b991470e82715b89f05ddf8256ba6fd6e9ebdbf5e",
+      "checkpoint": "6bd98245371c2331856b1461e8ec783b2b02e0e3fc5e5717e059318f7dc58f7f"
+    },
+    "v0_mse/2021/full/weather_336": {
+      "code": "c2ce01ab2f0331722acad3aa837f7983ad954db5ca92e74488d9cb9ffd03fbff",
+      "validation": "ded55789339ee454bc5aa1ad0c914dadb16735c363273859515e1c66d100db6d",
+      "checkpoint": "7ed4f4f28fa7d5a1925a07a0aececf3c220a3f55a4b7bfd7a8f46b58d597ba15"
+    },
+    "v0_mse/2021/full/weather_720": {
+      "code": "c2ce01ab2f0331722acad3aa837f7983ad954db5ca92e74488d9cb9ffd03fbff",
+      "validation": "9329fcd82695a40e2deb081b9a36fb970de1c1d6a4f9e085ad1041a4a29931f6",
+      "checkpoint": "f96828fe4dbaa715bb9c3107bf157d3698521c0961c859e6278778000aca24a0"
+    },
+    "v0_mse/2021/full/weather_96": {
+      "code": "c2ce01ab2f0331722acad3aa837f7983ad954db5ca92e74488d9cb9ffd03fbff",
+      "validation": "8645b79f999372308bb8ea620e212bf66a3904987c0795cb3e82438eece7bee8",
+      "checkpoint": "217086dd266ef65d9873e0c3c624714a028a3c5351e07e6aeb826510d6975939"
+    },
+    "r1_v3/2021/full/electricity_192": {
+      "code": "7aaa3750680312942a7603e74d752fb40bb11bd217a6c626cc2d210e928189fb",
+      "validation": "c8c7b2c0d71cc3d9310366930df2e6600f81b470af0ff54775145b89a1f993db",
+      "checkpoint": "5b8aa7cab848b73158ae966e8e06db00200e6e4c695b22b14427f969383b9c1c"
+    },
+    "r1_v3/2021/full/electricity_336": {
+      "code": "7aaa3750680312942a7603e74d752fb40bb11bd217a6c626cc2d210e928189fb",
+      "validation": "ed3ab262677470bd0f8450fba1e44782d1ade9729d413e871d00d735d2585612",
+      "checkpoint": "da7a53b28c58aa5a82712919506e593461b3f31655ae362ef3c206d2f531b4e3"
+    },
+    "r1_v3/2021/full/electricity_720": {
+      "code": "7aaa3750680312942a7603e74d752fb40bb11bd217a6c626cc2d210e928189fb",
+      "validation": "10c5816f39de03399f01f35f5296746bf52ffb97ee0d7ae1b0efa676c04ab079",
+      "checkpoint": "db26c3f96c3db8f3d080690d6ae8393880863bcf641511ad22cb4547bf59dbb0"
+    },
+    "r1_v3/2021/full/electricity_96": {
+      "code": "7aaa3750680312942a7603e74d752fb40bb11bd217a6c626cc2d210e928189fb",
+      "validation": "6efb6638352622b6560177ec8380f3edb2b69dd39050041d5198dfb0f9e12859",
+      "checkpoint": "6d1049161e61e070d30fe2b30781c8b9495f08bb50e4baf4f75e2f7de5fa57cb"
+    },
+    "r1_v3/2021/full/etth1_192": {
+      "code": "7aaa3750680312942a7603e74d752fb40bb11bd217a6c626cc2d210e928189fb",
+      "validation": "7256f7ede1f912f3e2175e058830f4d7ad2ccc4eb7c1bddb64fb534c517ff07a",
+      "checkpoint": "22a6335a766c9f935d539f7f383704d5b3e8f1c8fbeba1b92880d4f26d941abb"
+    },
+    "r1_v3/2021/full/etth1_336": {
+      "code": "7aaa3750680312942a7603e74d752fb40bb11bd217a6c626cc2d210e928189fb",
+      "validation": "561a30f7fc17bc5144dfde27f9caba78c33f931bebeb883ed7850fd734ee0506",
+      "checkpoint": "bcbfba94d74422e6f1b8f4416b694c7d79d4e635e29dc87ac024092237e8937a"
+    },
+    "r1_v3/2021/full/etth1_720": {
+      "code": "7aaa3750680312942a7603e74d752fb40bb11bd217a6c626cc2d210e928189fb",
+      "validation": "1b6c80f1be5f08dd711964da4768ac3e7dc047e546e3bca791d4fe92b220bd73",
+      "checkpoint": "134b4226295bcad2ab8c2ee7d53062158dfe80677f59b97b42580d675b8a751e"
+    },
+    "r1_v3/2021/full/etth1_96": {
+      "code": "7aaa3750680312942a7603e74d752fb40bb11bd217a6c626cc2d210e928189fb",
+      "validation": "91e189b91f42d743c5c9eed4ac7b213fe189542e2dfb7df951e9569409f53576",
+      "checkpoint": "4cfed36294bd3b690ed631b3d88cb8f80f842f968b8889945815b8ad44988c4a"
+    },
+    "r1_v3/2021/full/etth2_192": {
+      "code": "7aaa3750680312942a7603e74d752fb40bb11bd217a6c626cc2d210e928189fb",
+      "validation": "d741ec52008de1b37e31035ba16711848b0f2ca9878c2f1b74028b5613d2ac49",
+      "checkpoint": "58b90d587f463e637a9f4901afe27717e1553c2adc4dcdd29a5a384d94c6a5f1"
+    },
+    "r1_v3/2021/full/etth2_336": {
+      "code": "7aaa3750680312942a7603e74d752fb40bb11bd217a6c626cc2d210e928189fb",
+      "validation": "f4d47850f93f671fbdb4017eeea87de3e54a29ee30f3ebc65dc5b8ac29afc728",
+      "checkpoint": "c04613ebd371048eb08e6ff31f0b6300246474cd4642b12baeddff9db0891a0c"
+    },
+    "r1_v3/2021/full/etth2_720": {
+      "code": "7aaa3750680312942a7603e74d752fb40bb11bd217a6c626cc2d210e928189fb",
+      "validation": "2ca2f3318b785f33f3d409dedd36879e1898b5a700e612578ad29b9c4122b2ba",
+      "checkpoint": "f0763c1195a98f0f06ba68b3bd929efb7ff61c25d41ee768484c00af544506f1"
+    },
+    "r1_v3/2021/full/etth2_96": {
+      "code": "7aaa3750680312942a7603e74d752fb40bb11bd217a6c626cc2d210e928189fb",
+      "validation": "18d499a6eb1d354af0b917169a29fc2fefb653008f82eab7ad4a9bcf38452d3d",
+      "checkpoint": "2f99a69a1eea1fdb15e7b30b5bf51cec378560f4825352d1b39ee97adb74f28e"
+    },
+    "r1_v3/2021/full/ettm1_192": {
+      "code": "7aaa3750680312942a7603e74d752fb40bb11bd217a6c626cc2d210e928189fb",
+      "validation": "66212e31d6e99735e1aec350b9222576398c93c8c28a74a7ae46ec9e2ed0aa26",
+      "checkpoint": "19d6f7f57ced0eaa765ed51dd9f0b29654fb0856b153bd9c3eb31f403da0d7bb"
+    },
+    "r1_v3/2021/full/ettm1_336": {
+      "code": "7aaa3750680312942a7603e74d752fb40bb11bd217a6c626cc2d210e928189fb",
+      "validation": "b368d479cb3ddf3fdaf150d8c88e91d2fb5aa1227c0c992da1cf6a4cd5ff376a",
+      "checkpoint": "8f4ce23c4ce1af65e8fe48fc663e06e1551f1eda2d1f1301d715866c07407fb2"
+    },
+    "r1_v3/2021/full/ettm1_720": {
+      "code": "7aaa3750680312942a7603e74d752fb40bb11bd217a6c626cc2d210e928189fb",
+      "validation": "b6e294d02b9c1b4ec3bb210c6e4b290c22204143842ebfb059e0eaabb90ba96d",
+      "checkpoint": "53be3e324f4c7a8960a9348832b13348abd2ed460fc5cf12696ad83de272f0fa"
+    },
+    "r1_v3/2021/full/ettm1_96": {
+      "code": "7aaa3750680312942a7603e74d752fb40bb11bd217a6c626cc2d210e928189fb",
+      "validation": "8dd55c062bc25ca81c018dac89d8d37de79c113c510f123c20bdb8d3c11ed2db",
+      "checkpoint": "2bb37ff0f54aad5937da21c654c0c5973793cf62d44f0acd46ca6466af08ba74"
+    },
+    "r1_v3/2021/full/ettm2_192": {
+      "code": "7aaa3750680312942a7603e74d752fb40bb11bd217a6c626cc2d210e928189fb",
+      "validation": "f690e6629c8e08519ce332ba616b0930aa3233f9b004a56ca5d5164005420d59",
+      "checkpoint": "08056eeea61851df309ef4bd4b7ef302844fde1ad4fbc9b2e76bae19827d3b3c"
+    },
+    "r1_v3/2021/full/ettm2_336": {
+      "code": "7aaa3750680312942a7603e74d752fb40bb11bd217a6c626cc2d210e928189fb",
+      "validation": "8ad27967ce4ee55723f3a01e40b9e488fbef3c156c97b60ddd023876ac15441b",
+      "checkpoint": "da57e5c2a3af21a46a2bada5e800ca6457fca44224e81ab61c0e7a292bad013e"
+    },
+    "r1_v3/2021/full/ettm2_720": {
+      "code": "7aaa3750680312942a7603e74d752fb40bb11bd217a6c626cc2d210e928189fb",
+      "validation": "cb74a99a16b0682e9b0f83def3a95a5c3ee22845f19e966a389bf701dc5d79e6",
+      "checkpoint": "65ee4d4b0dad86bef3741f34bcf022400a5532c7c40e33ae90a026f3d5b6f926"
+    },
+    "r1_v3/2021/full/ettm2_96": {
+      "code": "7aaa3750680312942a7603e74d752fb40bb11bd217a6c626cc2d210e928189fb",
+      "validation": "d9a35d88fb191bb494f83c3d5b23b6f52737c86451cdbf037771cb46808871c2",
+      "checkpoint": "6ac9c289ee54e709c152f0d31e3dbfc7c4fa5ce3ebab460c36f55ec3df324184"
+    },
+    "r1_v3/2021/full/exchange_rate_192": {
+      "code": "7aaa3750680312942a7603e74d752fb40bb11bd217a6c626cc2d210e928189fb",
+      "validation": "91f85fba2ab8d3a09cea3a4c881e8d5c34bdaeccfa6fcbb486338d454c08dfa7",
+      "checkpoint": "a6bc9cac68d1748242ae6a962841b854468c5abe9e83f362cd1216b74cc70687"
+    },
+    "r1_v3/2021/full/exchange_rate_336": {
+      "code": "7aaa3750680312942a7603e74d752fb40bb11bd217a6c626cc2d210e928189fb",
+      "validation": "0de5534b1011af3bb2d6fc4c7ed3151e530b06b95c364c5b9a338f2b975cb061",
+      "checkpoint": "7c8bd46c63a640f7d0e5572471783fbca5f9969514b28881993d9022b4a47fea"
+    },
+    "r1_v3/2021/full/exchange_rate_720": {
+      "code": "7aaa3750680312942a7603e74d752fb40bb11bd217a6c626cc2d210e928189fb",
+      "validation": "0768e69f05ce6d8141bfd3c664398e52628015bfc3d294a9fdab0b88739f2d72",
+      "checkpoint": "a513de37d9e432f49e8b1910e8cbb37f33da05a288cfa89763be54d817321f71"
+    },
+    "r1_v3/2021/full/exchange_rate_96": {
+      "code": "7aaa3750680312942a7603e74d752fb40bb11bd217a6c626cc2d210e928189fb",
+      "validation": "3aaba75e9889b05350e4db32417424cae0cc6bb47138553359810b4afb1694da",
+      "checkpoint": "c2ae6804503045c9e5bf56529d8506662059af4a02bda7b0730f1cf5d8306e46"
+    },
+    "r1_v3/2021/full/ili_24": {
+      "code": "7aaa3750680312942a7603e74d752fb40bb11bd217a6c626cc2d210e928189fb",
+      "validation": "016dec8dba0e1661b4bbbd3432b2f912568e19789c27f6958cde52448b3fd658",
+      "checkpoint": "cfa501c99d8e30fe3519d2f3bc7ccd81f4398c1db4c76e41c26ca16a4e8abcd1"
+    },
+    "r1_v3/2021/full/ili_36": {
+      "code": "7aaa3750680312942a7603e74d752fb40bb11bd217a6c626cc2d210e928189fb",
+      "validation": "ab698383b12f2471f1351e10d7deb4d3f073676949be1922731413106eb3a856",
+      "checkpoint": "90e00d8ee2ff6722e3b58dc4863b5ac2415536c2bcabadb05ea5947b8e324a2a"
+    },
+    "r1_v3/2021/full/ili_48": {
+      "code": "7aaa3750680312942a7603e74d752fb40bb11bd217a6c626cc2d210e928189fb",
+      "validation": "9fe11c55084f6391d3db1e4a8ff640e389e183f4dbd797071a09e1e80c875b34",
+      "checkpoint": "9356918c9de84e94530efc4efb6f468571a79d442567683ee4e684adb1cf66bf"
+    },
+    "r1_v3/2021/full/ili_60": {
+      "code": "7aaa3750680312942a7603e74d752fb40bb11bd217a6c626cc2d210e928189fb",
+      "validation": "6f14c4ff8c8597b6008db6995368d959425708b9e61127733a8cbbffc90167d5",
+      "checkpoint": "b0dd525c819e440aab1394099af91db8751f5582ca1a1a0c5a0a6c536d0cb104"
+    },
+    "r1_v3/2021/full/traffic_192": {
+      "code": "7aaa3750680312942a7603e74d752fb40bb11bd217a6c626cc2d210e928189fb",
+      "validation": "b936ac7f44f73d7e58d6050b67bdca61ce33ccf1c3c1157b801b86c63a70eebf",
+      "checkpoint": "4b54da12ca0b2832884bc71b04c9b13fe8c18da573f93ee28cc173e8650b88db"
+    },
+    "r1_v3/2021/full/traffic_336": {
+      "code": "7aaa3750680312942a7603e74d752fb40bb11bd217a6c626cc2d210e928189fb",
+      "validation": "a84f59b1d8d8c1efce5093b10941c9cb2091eb8a6da76e64c7b497aba4b65ef2",
+      "checkpoint": "7b9a3623362a396d609da5c5e7a328d57bb51e6dbd6137a9220946fe1e000f72"
+    },
+    "r1_v3/2021/full/traffic_720": {
+      "code": "7aaa3750680312942a7603e74d752fb40bb11bd217a6c626cc2d210e928189fb",
+      "validation": "16a119769836235e7290f818bf49d0d26465002fc94cdec93df82142fc927966",
+      "checkpoint": "f11551ba276cdcd5ac88ecedebfe63c463b5819527a7d1158366eb4cd2755b98"
+    },
+    "r1_v3/2021/full/traffic_96": {
+      "code": "7aaa3750680312942a7603e74d752fb40bb11bd217a6c626cc2d210e928189fb",
+      "validation": "7ce343dbdb747bd893f9368b74bc9f58baed24d9143e8b9e47f6edb9813a79d0",
+      "checkpoint": "91e2b758a0f03c6ad046adaad1ab3e49554bfd199de6eb94a39396210a014d55"
+    },
+    "r1_v3/2021/full/weather_192": {
+      "code": "7aaa3750680312942a7603e74d752fb40bb11bd217a6c626cc2d210e928189fb",
+      "validation": "87d7ce28ff57cc279f64393961a36a0cfe32568c88e5b24ee2b10fe8d5d90b6c",
+      "checkpoint": "caea42b6c2c179d23cf3aa5a57a0b0edd3f4172caf1e896beac0035458f26c99"
+    },
+    "r1_v3/2021/full/weather_336": {
+      "code": "7aaa3750680312942a7603e74d752fb40bb11bd217a6c626cc2d210e928189fb",
+      "validation": "06ee214daf5899c37bef6f33cf6c113afb15ea47a2c17b4693835574292f372a",
+      "checkpoint": "3d9631dab83f251082430c344f16d0ae8a62a2afadc2ba08e5909dd9b8efd4d9"
+    },
+    "r1_v3/2021/full/weather_720": {
+      "code": "7aaa3750680312942a7603e74d752fb40bb11bd217a6c626cc2d210e928189fb",
+      "validation": "d7e51ef676e383d51ff771ec8e6a7bd8685182877b10ec0f115c7ecc88f4a05d",
+      "checkpoint": "72809a5b69bad9499095f4763da22d261c68c74644fbdbc16bd6a0fa63ddfd68"
+    },
+    "r1_v3/2021/full/weather_96": {
+      "code": "7aaa3750680312942a7603e74d752fb40bb11bd217a6c626cc2d210e928189fb",
+      "validation": "5b7742a1ff16955735c50e00650886a02561c31b3fde7891ae79d9e8e094ce82",
+      "checkpoint": "6d12fb0f086422a9ef0932cb4b39c1a7d61d97aa7e9d2e439ff9bdf290a643b2"
+    },
+    "r2_v3/2021/full/electricity_192": {
+      "code": "695e5d0f04c4a5066c00b615f8988b9480a2c26c5cd2e8b496d4ac6abd68cbce",
+      "validation": "37ea1a9387442a465eacee295c49adea1ad7349c30c548725e5b0ce2081db8d9",
+      "checkpoint": "16505f0033db740fb1ff4ac812c4c1d4098878dbea66bf8a1f4b30121c3c7469"
+    },
+    "r2_v3/2021/full/electricity_336": {
+      "code": "695e5d0f04c4a5066c00b615f8988b9480a2c26c5cd2e8b496d4ac6abd68cbce",
+      "validation": "36b026adf125e9bc95859c38421d3ffeb40fc778d42e66e39d06d2192fc0b87a",
+      "checkpoint": "2d5044ddadb8fdaf14a59d3bf983591338b2838201851b4a5f293ef133e980db"
+    },
+    "r2_v3/2021/full/electricity_720": {
+      "code": "695e5d0f04c4a5066c00b615f8988b9480a2c26c5cd2e8b496d4ac6abd68cbce",
+      "validation": "f6eaf26f07e48f6739078fe82221950ad110b163df7f3db9bc8c77c6d457e8f5",
+      "checkpoint": "8921a6e853fb0298ec3f4ee636bc5a994e2cb6167bafc288822ea1464539ba12"
+    },
+    "r2_v3/2021/full/electricity_96": {
+      "code": "695e5d0f04c4a5066c00b615f8988b9480a2c26c5cd2e8b496d4ac6abd68cbce",
+      "validation": "e6b58fbeb2948af26c086e4b589cc923fc946ab726b0794e0b833cfcad9209f2",
+      "checkpoint": "8ba6b4133acef5bb4a83309b328b50c040d2bdcbf52e916f89ecdca7276ad9e1"
+    },
+    "r2_v3/2021/full/etth1_192": {
+      "code": "695e5d0f04c4a5066c00b615f8988b9480a2c26c5cd2e8b496d4ac6abd68cbce",
+      "validation": "f3d9e48295d2ce499696d570d592d87b555164e8cc159fad12ef4720456d6c92",
+      "checkpoint": "dc27fda40d9e306d77e5639c46f0a04ab5d2d14979865904dc11844948f2bb78"
+    },
+    "r2_v3/2021/full/etth1_336": {
+      "code": "695e5d0f04c4a5066c00b615f8988b9480a2c26c5cd2e8b496d4ac6abd68cbce",
+      "validation": "72eaf0e061357ef3bb9f59d05dc076e8741ab9e3931df71875ed1505d522c415",
+      "checkpoint": "53ede58b34ad068586c8a6b8b67ae1dd6db6564980f1dac96e14da186b989f08"
+    },
+    "r2_v3/2021/full/etth1_720": {
+      "code": "695e5d0f04c4a5066c00b615f8988b9480a2c26c5cd2e8b496d4ac6abd68cbce",
+      "validation": "17ac0de382f88fc0ed63352d1719ea6243d2d585155269f2af6fd148c60b94e9",
+      "checkpoint": "267962e2b14bfcbf0d3abb120c985bdc82846d8459bac963cf08409337537509"
+    },
+    "r2_v3/2021/full/etth1_96": {
+      "code": "695e5d0f04c4a5066c00b615f8988b9480a2c26c5cd2e8b496d4ac6abd68cbce",
+      "validation": "734b08aca019d76d83e5a7b0efb190426a54d052471f7f631d0198910152c141",
+      "checkpoint": "9e07398b8b0067d849641536bf43b103d12183678defb6eb02b1c4ecd3d65ab5"
+    },
+    "r2_v3/2021/full/etth2_192": {
+      "code": "695e5d0f04c4a5066c00b615f8988b9480a2c26c5cd2e8b496d4ac6abd68cbce",
+      "validation": "0f89437e551bb7b6da2f5dd45ef544b9ab41872894656a7e0eec8f58fe56cad8",
+      "checkpoint": "4ae4c781431676ed86616612cb13a2cc9ee37f96f2167b53046c80a36dec985f"
+    },
+    "r2_v3/2021/full/etth2_336": {
+      "code": "695e5d0f04c4a5066c00b615f8988b9480a2c26c5cd2e8b496d4ac6abd68cbce",
+      "validation": "b94d6d5e7f1e58c60a4ea520c085abba9db5044be69aed353e1b6f7429a812e6",
+      "checkpoint": "451d1e4bd1b6afc516feb351f212bfd71894e25250bf67624752c85ac47146e9"
+    },
+    "r2_v3/2021/full/etth2_720": {
+      "code": "695e5d0f04c4a5066c00b615f8988b9480a2c26c5cd2e8b496d4ac6abd68cbce",
+      "validation": "738ebf20001fc73b013329dc65c5e96341c11a187486059c328619c9b6976858",
+      "checkpoint": "55b2a13094cf4de96e2198efd5d330dee8f63537820d9e55a5f8ec9db0c05f39"
+    },
+    "r2_v3/2021/full/etth2_96": {
+      "code": "695e5d0f04c4a5066c00b615f8988b9480a2c26c5cd2e8b496d4ac6abd68cbce",
+      "validation": "8217d00dee1a8e5d394439e643503533f4e9a21d48ff7495e0e566440d07bc02",
+      "checkpoint": "937bda51b3e3a5b0db04c65eb9a2c02adf2eb7d37311c1f8f730cb4b3d7b6a9e"
+    },
+    "r2_v3/2021/full/ettm1_192": {
+      "code": "695e5d0f04c4a5066c00b615f8988b9480a2c26c5cd2e8b496d4ac6abd68cbce",
+      "validation": "35fd68dd19411809874f17a82d6819575681e7c7d7332af0375bd6270f83a589",
+      "checkpoint": "a2c07dfcb981e756ddfc9bf035aefcea48fee4ac5dbf096dda12db3e780eedaa"
+    },
+    "r2_v3/2021/full/ettm1_336": {
+      "code": "695e5d0f04c4a5066c00b615f8988b9480a2c26c5cd2e8b496d4ac6abd68cbce",
+      "validation": "79e6c45e8bdba0d60023182bb3cf382d6bd82bab804cf7527dd0671b15fe079e",
+      "checkpoint": "abe43ddbb57dfce1772b4745e311a5c6cd4171cd42d7da252120f15d8766722b"
+    },
+    "r2_v3/2021/full/ettm1_720": {
+      "code": "695e5d0f04c4a5066c00b615f8988b9480a2c26c5cd2e8b496d4ac6abd68cbce",
+      "validation": "fa4afebecee10f60d10fee63f6c4e2534f27d7fb1ee588c7e3d9633c2a7d6eab",
+      "checkpoint": "5edc2677a5a64db07bcaee1740efc8466c8cd699d0ba6f184dcdce8dd512cc6c"
+    },
+    "r2_v3/2021/full/ettm1_96": {
+      "code": "695e5d0f04c4a5066c00b615f8988b9480a2c26c5cd2e8b496d4ac6abd68cbce",
+      "validation": "a62449a5f8d4f7dcdca19bc7ea0f855a165c17b7141d5e165cb51e01cf15fd34",
+      "checkpoint": "84193a3e4aaef0f203588f0a8ca2503d7ea6d1732a990e435d2f79ef784c804d"
+    },
+    "r2_v3/2021/full/ettm2_192": {
+      "code": "695e5d0f04c4a5066c00b615f8988b9480a2c26c5cd2e8b496d4ac6abd68cbce",
+      "validation": "3bcd067038af7194ea6c576367d81ef13b24052daf64daa4f5568361957816df",
+      "checkpoint": "38e4508da7e9edfe1b70bea938586a10aa0ffb556e32dddc8989dd782a51dd9e"
+    },
+    "r2_v3/2021/full/ettm2_336": {
+      "code": "695e5d0f04c4a5066c00b615f8988b9480a2c26c5cd2e8b496d4ac6abd68cbce",
+      "validation": "7ba06a593e983655a27ca2b29a3e2c1d052b5820e5642569c9e04ca3a5749c65",
+      "checkpoint": "eb956fec2fa1544d35a0e8013aeddbfe27f999a5912eda925293f4ecfa1be93d"
+    },
+    "r2_v3/2021/full/ettm2_720": {
+      "code": "695e5d0f04c4a5066c00b615f8988b9480a2c26c5cd2e8b496d4ac6abd68cbce",
+      "validation": "371ef5e98b8ce4d371881389e36f4d9d58ebbed942a37da1823df0cf22aac571",
+      "checkpoint": "6d7daf4b4a55851caade559da1685cc13d5c807981e1bcbeb2f2b7cd9eef6fbc"
+    },
+    "r2_v3/2021/full/ettm2_96": {
+      "code": "695e5d0f04c4a5066c00b615f8988b9480a2c26c5cd2e8b496d4ac6abd68cbce",
+      "validation": "c5e56202e9e8df75386ed9eab87b1d1ad8c84446226be495cffd8f401be7bbcd",
+      "checkpoint": "e63c812b8b1d42dac17f0e81bbd1e9a52bc51eaeded6c47ccdd8c0892963e6fb"
+    },
+    "r2_v3/2021/full/exchange_rate_192": {
+      "code": "695e5d0f04c4a5066c00b615f8988b9480a2c26c5cd2e8b496d4ac6abd68cbce",
+      "validation": "92c57f75e2c478e3046219a618d1594e8f7bed4171dd9fbf8f2691751b7e9b98",
+      "checkpoint": "fb4908d4e09cc5518e37b935acaf37edbc0c2fbe8eb7f51f4a6d8c87d29a754e"
+    },
+    "r2_v3/2021/full/exchange_rate_336": {
+      "code": "695e5d0f04c4a5066c00b615f8988b9480a2c26c5cd2e8b496d4ac6abd68cbce",
+      "validation": "b64c95e8849b13bc2c19828e3909ef870cc3d43b5390536a5f010b1812c9e284",
+      "checkpoint": "d3045cf7470c1e94f754f2c77ca664fe6f89222a057d07dda7a027d43f547b36"
+    },
+    "r2_v3/2021/full/exchange_rate_720": {
+      "code": "695e5d0f04c4a5066c00b615f8988b9480a2c26c5cd2e8b496d4ac6abd68cbce",
+      "validation": "3cee329243b6dc031d90740021673313bf7eab638bb3eebae3a6cdeca6e9614b",
+      "checkpoint": "e47ec624766a0379153a21a0853a526286f4534f38ffea1fdc1711d0627d681c"
+    },
+    "r2_v3/2021/full/exchange_rate_96": {
+      "code": "695e5d0f04c4a5066c00b615f8988b9480a2c26c5cd2e8b496d4ac6abd68cbce",
+      "validation": "9b50348ac935102f94755413dcd578e0cc22fde1e968b530ddabd1d5c58c9b67",
+      "checkpoint": "196da7420c0e87ea0b80526d6cf00c37f4da7d29306ef4a3ff5fbb21676faa5d"
+    },
+    "r2_v3/2021/full/ili_24": {
+      "code": "695e5d0f04c4a5066c00b615f8988b9480a2c26c5cd2e8b496d4ac6abd68cbce",
+      "validation": "8754dc3cffd7ef30974d842aaddf186b85b3091e9940f7c4b45ed1a39cad5cd9",
+      "checkpoint": "5a0677c160f948754875f68229d93c96563423d8a5d6a5af578e342819c2b42e"
+    },
+    "r2_v3/2021/full/ili_36": {
+      "code": "695e5d0f04c4a5066c00b615f8988b9480a2c26c5cd2e8b496d4ac6abd68cbce",
+      "validation": "f64634034469bb5fe47cf86c8a0b6e9b6a0d795269946bc01b75e20ef00b528f",
+      "checkpoint": "fac992ad473a25c72fd7eb6f11fab82cd72e1037395ec3cde193b74704c511e8"
+    },
+    "r2_v3/2021/full/ili_48": {
+      "code": "695e5d0f04c4a5066c00b615f8988b9480a2c26c5cd2e8b496d4ac6abd68cbce",
+      "validation": "1121366b0571b091bb60f3e33181796aff26062526d527ee05725a7169eb660d",
+      "checkpoint": "96baba0169fb6cc0bef7d19cde327c93f05de0c1014a7e0aac9358e02788c718"
+    },
+    "r2_v3/2021/full/ili_60": {
+      "code": "695e5d0f04c4a5066c00b615f8988b9480a2c26c5cd2e8b496d4ac6abd68cbce",
+      "validation": "f97254ae422113406f8a83d23d6fc44d7e5148681342f1ccef0fcd67441aa67c",
+      "checkpoint": "1d7daae1bfcf2de45ce643365fd73f668e05b731a7436c873453150dd3a7b398"
+    },
+    "r2_v3/2021/full/traffic_192": {
+      "code": "695e5d0f04c4a5066c00b615f8988b9480a2c26c5cd2e8b496d4ac6abd68cbce",
+      "validation": "c825de2c1ddd0868a944319b7da341e34d8582ce1be630b1e6c89ca985e7e655",
+      "checkpoint": "12fda4e0ea6655809c75cd9cb361cd83b562a46255eed66edff5e5dcb5394456"
+    },
+    "r2_v3/2021/full/traffic_336": {
+      "code": "695e5d0f04c4a5066c00b615f8988b9480a2c26c5cd2e8b496d4ac6abd68cbce",
+      "validation": "a37a07d2ccde34eec6f5c790584e1a09055dfb6060f9b71aefb8bc22b9567413",
+      "checkpoint": "f7e39cb7ad781c3db95210c1152cdaff2795f3c25a7af4e8dfecf1212ea0c522"
+    },
+    "r2_v3/2021/full/traffic_720": {
+      "code": "695e5d0f04c4a5066c00b615f8988b9480a2c26c5cd2e8b496d4ac6abd68cbce",
+      "validation": "4b8e6ee60edee8418ed9da49f2eaf57d6caf61b09a0bd63bc5ce1595081787cf",
+      "checkpoint": "8df6d27778a70e3b61827b67eee966f67b54a8c7b060189c7f8c57a4767d82ad"
+    },
+    "r2_v3/2021/full/traffic_96": {
+      "code": "695e5d0f04c4a5066c00b615f8988b9480a2c26c5cd2e8b496d4ac6abd68cbce",
+      "validation": "a942965fe0e292e0209fd8272e90dc8ac0e2abf5ec8d37a48a38e6634f3dcb6f",
+      "checkpoint": "29ff05edecbfcfa6e3e082d2579d8fdbd6f266e81bd5c28108739222d115d6f8"
+    },
+    "r2_v3/2021/full/weather_192": {
+      "code": "695e5d0f04c4a5066c00b615f8988b9480a2c26c5cd2e8b496d4ac6abd68cbce",
+      "validation": "98b4fd6d7ddd164b1707ff354169bf11832135e5842afef14ff517406f17f31f",
+      "checkpoint": "dccbbf91ece2999cba49a0659bd9ea74952acd8ffb317b87ece71a1d9eb3b5b1"
+    },
+    "r2_v3/2021/full/weather_336": {
+      "code": "695e5d0f04c4a5066c00b615f8988b9480a2c26c5cd2e8b496d4ac6abd68cbce",
+      "validation": "edfb61bdbbd840b9aada13a1cf71b62ab8dab7ab5aef3bdd327e794cf84a99f4",
+      "checkpoint": "e95c80bd8c489b41018d77a1efea2c8a8142e69fc03d85876cb0f8cc5c9a81a4"
+    },
+    "r2_v3/2021/full/weather_720": {
+      "code": "695e5d0f04c4a5066c00b615f8988b9480a2c26c5cd2e8b496d4ac6abd68cbce",
+      "validation": "06e871327096ec2c455ccbdb769444327f3155ee49e6ce7e8f6d6ae940f5b11b",
+      "checkpoint": "a75de84b11814c679f5b563b4ec9c044ecdd689cf17f398f5419ecaf289eff4b"
+    },
+    "r2_v3/2021/full/weather_96": {
+      "code": "695e5d0f04c4a5066c00b615f8988b9480a2c26c5cd2e8b496d4ac6abd68cbce",
+      "validation": "60062ea794d6d1a991645cecde5cb6cae71f57c6537176c42dca8e4404f9a56a",
+      "checkpoint": "26e7c327e55da258135d562c4007a2b2abd2c4cc259e4382d75747f6b7be3e7b"
+    },
+    "r3_mse/2021/full/electricity_192": {
+      "code": "a777e1e7ddaee11946a099bba29b9855e5f2786d583919d4011f17419daf183d",
+      "validation": "6866c5f43f66b1a07eb05318372159ba3e4611981edcac1cce57293bced860af",
+      "checkpoint": "59cae852b0b04134c63951777f70a95ad58b2f86346a593e375af55a0462241d"
+    },
+    "r3_mse/2021/full/electricity_336": {
+      "code": "a777e1e7ddaee11946a099bba29b9855e5f2786d583919d4011f17419daf183d",
+      "validation": "a97f51400e2ad5ab4748d384597185add93058775bee79a581b83175b445afa0",
+      "checkpoint": "8a445afbcd029ef0acaa55469b15f116e520c6f7f9de014f09ebedff2c11c09c"
+    },
+    "r3_mse/2021/full/electricity_720": {
+      "code": "a777e1e7ddaee11946a099bba29b9855e5f2786d583919d4011f17419daf183d",
+      "validation": "9900b3be2acc1de77607e22974d49704b947cd9939f7b63d7a64ef769bf83ac7",
+      "checkpoint": "2f6e59d83948d6d97882e899041360350010d9fc48fa049e24774159e47d39fc"
+    },
+    "r3_mse/2021/full/electricity_96": {
+      "code": "a777e1e7ddaee11946a099bba29b9855e5f2786d583919d4011f17419daf183d",
+      "validation": "826c490e117df9a44a21fae1be046de19702dc1adc6256066272282e2e5021e6",
+      "checkpoint": "68f2dda231348b53d0be8f0a02e39cfff74343a2d2833d6fc030e6c2e987b913"
+    },
+    "r3_mse/2021/full/etth1_192": {
+      "code": "a777e1e7ddaee11946a099bba29b9855e5f2786d583919d4011f17419daf183d",
+      "validation": "4f63abbee28b95bf36d53bd5fd8d8c4ec6b073719143884b90b4712b9281608f",
+      "checkpoint": "16ddb5c6e9f1d61a0485e4ccabf34aeda5e1ed3e465a6f3bb15e046fbaa45dff"
+    },
+    "r3_mse/2021/full/etth1_336": {
+      "code": "a777e1e7ddaee11946a099bba29b9855e5f2786d583919d4011f17419daf183d",
+      "validation": "b1a0289b617b18b3ef4f893c32f702d0c406e42a52076105a22d3f0ecf83c967",
+      "checkpoint": "6c63353104d1a72d702cbab5f2257551080c1cc702d249a15ec8b07842a6463c"
+    },
+    "r3_mse/2021/full/etth1_720": {
+      "code": "a777e1e7ddaee11946a099bba29b9855e5f2786d583919d4011f17419daf183d",
+      "validation": "e3056e979303f73125baf953f9e240d67bc2b93f50e9f17d32813863818cde96",
+      "checkpoint": "2c786a9df35e177b434c8dc1e20295e02a256eb69e16c38948128a9368b77e61"
+    },
+    "r3_mse/2021/full/etth1_96": {
+      "code": "a777e1e7ddaee11946a099bba29b9855e5f2786d583919d4011f17419daf183d",
+      "validation": "204d96c903d8fd26b1859b7e13e1dc9b3368c982efeb282605ae51c77d5a4fd7",
+      "checkpoint": "ac2f20e25a1255f02e184350ecd68f287b013f99cb2d9ef98e34bb564def4b2c"
+    },
+    "r3_mse/2021/full/etth2_192": {
+      "code": "a777e1e7ddaee11946a099bba29b9855e5f2786d583919d4011f17419daf183d",
+      "validation": "8ecc3f383a88a4029baa232951ea8d134b022255b00aeeb8da11ab65890368b7",
+      "checkpoint": "d5468db686045251200350aa750b0398aff6f176fe619b0c3856c6d24378d95e"
+    },
+    "r3_mse/2021/full/etth2_336": {
+      "code": "a777e1e7ddaee11946a099bba29b9855e5f2786d583919d4011f17419daf183d",
+      "validation": "0ec414975d65397674abac15f09207d17e51fd28efa00e8c498c1ad05e3b7f1c",
+      "checkpoint": "4774c7f7acb7952b8235a737d032b0d6f5395878b5f20ecd64bca09379371781"
+    },
+    "r3_mse/2021/full/etth2_720": {
+      "code": "a777e1e7ddaee11946a099bba29b9855e5f2786d583919d4011f17419daf183d",
+      "validation": "8beb15c05f63c3f5ae1000882cb5991b73aa142e37244862c4f2528744a05147",
+      "checkpoint": "5289d36672746863e94aa6c1ee94413ed598e2ce9bc4784406278311c93461e6"
+    },
+    "r3_mse/2021/full/etth2_96": {
+      "code": "a777e1e7ddaee11946a099bba29b9855e5f2786d583919d4011f17419daf183d",
+      "validation": "b7fcf6228aa519a9ef6982962b2be4262f908ecad35b3e15ca532771a3e1da36",
+      "checkpoint": "bc51139933e593a55c2267ae31dc71e60ebfe9e1587b2a0ca9aaa347104759a3"
+    },
+    "r3_mse/2021/full/ettm1_192": {
+      "code": "a777e1e7ddaee11946a099bba29b9855e5f2786d583919d4011f17419daf183d",
+      "validation": "52425072dd6d6b6301fec8f65556378c87ffbcc82f08f2f2d53c90d7dba31dae",
+      "checkpoint": "832a374ae50fa3bd2c05203da95b48038c36f40a7221bcf418576e6afd263218"
+    },
+    "r3_mse/2021/full/ettm1_336": {
+      "code": "a777e1e7ddaee11946a099bba29b9855e5f2786d583919d4011f17419daf183d",
+      "validation": "56ddc5e746640d5e4baa0674f4f41f733f3ee2dfbd36cd0dbadfa6beb1c05b0f",
+      "checkpoint": "bc078e14fba1444b8962b70b788c59f501e085007322d191b7f88f19969612b2"
+    },
+    "r3_mse/2021/full/ettm1_720": {
+      "code": "a777e1e7ddaee11946a099bba29b9855e5f2786d583919d4011f17419daf183d",
+      "validation": "768ea9fe02c813fd2a4070ae0649b9e6cdd167c36f6dca36ed9ece4d9b46471a",
+      "checkpoint": "bee28df2139a2ff3c29fef95dade233048965648abfde32ba2b0d0e83936d7a3"
+    },
+    "r3_mse/2021/full/ettm1_96": {
+      "code": "a777e1e7ddaee11946a099bba29b9855e5f2786d583919d4011f17419daf183d",
+      "validation": "e74fb5de9f071fe1e080258d8dda32e61082d842d05682c854c317fcc341b107",
+      "checkpoint": "a5f4ee700d0df40791fa5336c7e660caade49a9bfd54c56dffa1131701bdd831"
+    },
+    "r3_mse/2021/full/ettm2_192": {
+      "code": "a777e1e7ddaee11946a099bba29b9855e5f2786d583919d4011f17419daf183d",
+      "validation": "b076c88de45430ce2377d4add1785eb372998bf93eb499d977d1aa91206eb64e",
+      "checkpoint": "f17b3739794117e66fd09b390d0187b3c4be3ad70d954fc16b6709115cec4f4a"
+    },
+    "r3_mse/2021/full/ettm2_336": {
+      "code": "a777e1e7ddaee11946a099bba29b9855e5f2786d583919d4011f17419daf183d",
+      "validation": "7cdb45f7aaa9bf1567a9e4c293b824d1d57b7aac06cb7de3c076d1528cd59692",
+      "checkpoint": "b2afea10af363e4afb0d3ab4e15b297e01e3308e7861856641bc61f7bb5e71f2"
+    },
+    "r3_mse/2021/full/ettm2_720": {
+      "code": "a777e1e7ddaee11946a099bba29b9855e5f2786d583919d4011f17419daf183d",
+      "validation": "2caa6f432a8c3ace9363078825736ab7001b73d04f420f903345b29ebdf01611",
+      "checkpoint": "855f37b2e4f38c4c863cad5dba0a23dff3acd213e677d211cc07356805535caf"
+    },
+    "r3_mse/2021/full/ettm2_96": {
+      "code": "a777e1e7ddaee11946a099bba29b9855e5f2786d583919d4011f17419daf183d",
+      "validation": "0f91151d05ba0c9fb61f1090701819dfb721e991ad31f5e89c5a2376bd514722",
+      "checkpoint": "f4a86d1fffa3b93391095793a611397bc07ca1d11934ea8ae891ba38fdfabe9f"
+    },
+    "r3_mse/2021/full/exchange_rate_192": {
+      "code": "a777e1e7ddaee11946a099bba29b9855e5f2786d583919d4011f17419daf183d",
+      "validation": "7cf657094c3850b0748d992ec6661fc9db173ead0247610049edd219be5b8842",
+      "checkpoint": "a09ae442820c3da6969d7d9cb222ab3ea392a61faff8c29b3d13b4805c685315"
+    },
+    "r3_mse/2021/full/exchange_rate_336": {
+      "code": "a777e1e7ddaee11946a099bba29b9855e5f2786d583919d4011f17419daf183d",
+      "validation": "9960861acdc5182286e59fd80482a3a974059defc7832713ea76090670c3cc9e",
+      "checkpoint": "1fbea296ebd80fa6457eb1a0e122a52544e3ed977862ef098c9b1655084baf89"
+    },
+    "r3_mse/2021/full/exchange_rate_720": {
+      "code": "a777e1e7ddaee11946a099bba29b9855e5f2786d583919d4011f17419daf183d",
+      "validation": "5654f0c740d92756c7fbc38394276b6d8d85206474ed25a387265ea3d19a5e7e",
+      "checkpoint": "9bab4b44dc981d26c38c8b06a3e4e3a048ee32e17c0f940cf6cf1b2bb4434bcb"
+    },
+    "r3_mse/2021/full/exchange_rate_96": {
+      "code": "a777e1e7ddaee11946a099bba29b9855e5f2786d583919d4011f17419daf183d",
+      "validation": "533177d5bcc5005c2ddd68406b5b8753ec25d02cdf0cecafb9ce592251b5a35e",
+      "checkpoint": "f6639fb2639ca000e5125ebd20b918d1e161aaedda18bd08470108de89737674"
+    },
+    "r3_mse/2021/full/ili_24": {
+      "code": "a777e1e7ddaee11946a099bba29b9855e5f2786d583919d4011f17419daf183d",
+      "validation": "559962aefc98246392a34fc2842c025d75b730cce2f95d7e40366847b8a7463d",
+      "checkpoint": "12a15f85ce4a61274856d362a136d18212230e200b562b7c6ed700e70057e09b"
+    },
+    "r3_mse/2021/full/ili_36": {
+      "code": "a777e1e7ddaee11946a099bba29b9855e5f2786d583919d4011f17419daf183d",
+      "validation": "ed97650d183d14bec2034e08ceba2c64b4a2c30c9e70c1324d00e798312aeaa2",
+      "checkpoint": "0dc893a05801e995dddc9eec0ba092eaa28f6ed0f989841ebb5cdfbf7a57eb6f"
+    },
+    "r3_mse/2021/full/ili_48": {
+      "code": "a777e1e7ddaee11946a099bba29b9855e5f2786d583919d4011f17419daf183d",
+      "validation": "b11c94679ff1ee949b5ce68cceaad5fd54953bc844473c99f2030a33c6213a5c",
+      "checkpoint": "878f9810f0be91c470009ebeaf1fc1f85d930229e15ec11c6891f619222c5ca2"
+    },
+    "r3_mse/2021/full/ili_60": {
+      "code": "a777e1e7ddaee11946a099bba29b9855e5f2786d583919d4011f17419daf183d",
+      "validation": "8d524ffe52b0442ff70e71f025802f9f2ac2485b60a694f3c10af55e1a822238",
+      "checkpoint": "459e51f64f7c2df0ac643e3a21491595c2155372b42aa941b57951a03a162cb6"
+    },
+    "r3_mse/2021/full/traffic_192": {
+      "code": "a777e1e7ddaee11946a099bba29b9855e5f2786d583919d4011f17419daf183d",
+      "validation": "eb23883780e60e71422e8be44775b89422a1ed99f800cd35f0854fafbe1e4697",
+      "checkpoint": "152491b4326679537f33f107b9d02944cfcd316b1b2d28b215812754c29b89f3"
+    },
+    "r3_mse/2021/full/traffic_336": {
+      "code": "a777e1e7ddaee11946a099bba29b9855e5f2786d583919d4011f17419daf183d",
+      "validation": "1789c24e843b4616f16d2bac95f70b323ef258d4c0608c7207046dc83456f537",
+      "checkpoint": "3bcfb6cc71a92ad49066bfb726cb8510be41a37124a409813686c71b6071c0b0"
+    },
+    "r3_mse/2021/full/traffic_720": {
+      "code": "a777e1e7ddaee11946a099bba29b9855e5f2786d583919d4011f17419daf183d",
+      "validation": "18f74ccda5c43b3b32b427898c01f6f8a2f7649585225325d4942f4b1193f173",
+      "checkpoint": "42e91d73694f8de0222301de8e0c088eb1c085bce0c126cf72ee9934c55c1f2c"
+    },
+    "r3_mse/2021/full/traffic_96": {
+      "code": "a777e1e7ddaee11946a099bba29b9855e5f2786d583919d4011f17419daf183d",
+      "validation": "6be8d37a6e4ba5c2e2c85962ee65dc79eef3de3410836e9eb70953b4ab757887",
+      "checkpoint": "897fc5b516f6d14ce95f80cec49bfaf4629ffd6156768f9dbd7514c07bbf9747"
+    },
+    "r3_mse/2021/full/weather_192": {
+      "code": "a777e1e7ddaee11946a099bba29b9855e5f2786d583919d4011f17419daf183d",
+      "validation": "ba175d0470f142ecfcf9f3bc896bd29f5e16c1a8c5321e05c2fd85e87f09d0cc",
+      "checkpoint": "b1819f553ff6c140cdc1f511fc8bd1f0652cdd9d0699c2d60f4cc32d2c5fdf38"
+    },
+    "r3_mse/2021/full/weather_336": {
+      "code": "a777e1e7ddaee11946a099bba29b9855e5f2786d583919d4011f17419daf183d",
+      "validation": "47163a3881abf9f56aa3786d03dc6b07d67294fac933edf15694943695403152",
+      "checkpoint": "f72e1a2c4a572a9a7e505b43f02985bcc9f247fc17ed8489e8c89864a5982b1f"
+    },
+    "r3_mse/2021/full/weather_720": {
+      "code": "a777e1e7ddaee11946a099bba29b9855e5f2786d583919d4011f17419daf183d",
+      "validation": "4e716bcf26eb532701e2a6eb4a4dd24bd69288dab03d6b7dac7eaaaa9b03f7a2",
+      "checkpoint": "4f22fe00d89feb973876f80b1a57e1f57d22365da09792f8b46a691551574e29"
+    },
+    "r3_mse/2021/full/weather_96": {
+      "code": "a777e1e7ddaee11946a099bba29b9855e5f2786d583919d4011f17419daf183d",
+      "validation": "1022cb764f324e3be829cad25a0a587c17a2bdbb2073e572bd5e53a4c078eb09",
+      "checkpoint": "ffb9f66715a1b5e203028f274c7d8d4a930f92b1ea8a1b0b47b2d71f4f05c318"
+    },
+    "dlinear_s11/2021/full/electricity_192": {
+      "code": "09081181ed9a6a4aa1025177c33e4c287507428b79c1adc9566afc1ea0ba93af",
+      "validation": "6116b51ac98da2dee337d1e871c5363730664531a58413d112f2d6799260a17c",
+      "checkpoint": "6be1cab6ec14d639dc5aaef74bdd761b7791cacbfb1f1068c767cbfe8be49f25"
+    },
+    "dlinear_s11/2021/full/electricity_336": {
+      "code": "09081181ed9a6a4aa1025177c33e4c287507428b79c1adc9566afc1ea0ba93af",
+      "validation": "f0db12e15dad2e7abd25be00a85044265b81d84dab52df8578c2ccd964ab72c9",
+      "checkpoint": "eb81cf8e015ad427170f3b9d905dfbc6f1e9d300dda70b5fdf71d4c6e5c1c04d"
+    },
+    "dlinear_s11/2021/full/electricity_720": {
+      "code": "09081181ed9a6a4aa1025177c33e4c287507428b79c1adc9566afc1ea0ba93af",
+      "validation": "c92d4c36ffc831b1046a1f1256f5a17ccfcef49656bb59b63cebae313cb6d679",
+      "checkpoint": "91d02e61ee06fe3a6bc1131678b080803aeb0bb01de192e8d5a0fc6cc1116ea4"
+    },
+    "dlinear_s11/2021/full/electricity_96": {
+      "code": "09081181ed9a6a4aa1025177c33e4c287507428b79c1adc9566afc1ea0ba93af",
+      "validation": "78e61b6087ec147d4c4f72d18537a8e579ed921bd393b73a4b8562e4c2211118",
+      "checkpoint": "cbd230c1692bbb935f3f8722e58e2c576092cd6b49f8e9d8d542a726480daeb8"
+    },
+    "dlinear_s11/2021/full/etth1_192": {
+      "code": "09081181ed9a6a4aa1025177c33e4c287507428b79c1adc9566afc1ea0ba93af",
+      "validation": "12b27de67848e03e923c6a05231e11d7a00c403c96b65cd2937303bbd9b8d21a",
+      "checkpoint": "4a99ed01e1010aabba73d87f4b7b9ce6f882a2c00b5a78aef4c536aaca953cca"
+    },
+    "dlinear_s11/2021/full/etth1_336": {
+      "code": "09081181ed9a6a4aa1025177c33e4c287507428b79c1adc9566afc1ea0ba93af",
+      "validation": "80e1484007e32d8ab9440f31c31056fe8af66dcdcb2193e839b031ab779257b3",
+      "checkpoint": "a2b46188a1cb4e261c8ec41eff4d6bb6c23ef64d08dbeef1d097649cc3387883"
+    },
+    "dlinear_s11/2021/full/etth1_720": {
+      "code": "09081181ed9a6a4aa1025177c33e4c287507428b79c1adc9566afc1ea0ba93af",
+      "validation": "bdd52375dc0b5f7c777123edaf113045d136ba9ebb14aa7cb4472cb4ebdeadd7",
+      "checkpoint": "bd3d45f9ea5d5017638f9d1133f330d5ae8ac46f83e17c75f9bc359d042a9802"
+    },
+    "dlinear_s11/2021/full/etth1_96": {
+      "code": "09081181ed9a6a4aa1025177c33e4c287507428b79c1adc9566afc1ea0ba93af",
+      "validation": "fb8ab814f22f9365aaad4400c7aece9d75242edff1921f102309955660121d3e",
+      "checkpoint": "299eb673a535e8ca5ed65a2ab61130b34f89978bfa8bf9f2ee1fe5400610f7b9"
+    },
+    "dlinear_s11/2021/full/etth2_192": {
+      "code": "09081181ed9a6a4aa1025177c33e4c287507428b79c1adc9566afc1ea0ba93af",
+      "validation": "ac4edcb6835e0ac003288b636e04dec0c1b4c8339ba25da87d322e13dc517c86",
+      "checkpoint": "f3d12851688002b15e75da7c59fcdd29e84b211e9b096a1dd389f753c79d5c18"
+    },
+    "dlinear_s11/2021/full/etth2_336": {
+      "code": "09081181ed9a6a4aa1025177c33e4c287507428b79c1adc9566afc1ea0ba93af",
+      "validation": "10ce2081b4667c32a46e602b66f0bc2a865aaeb1859a8eaf72a7624ddf6e64a8",
+      "checkpoint": "802152f389e955ce985f414a34ac37a290d40dedfe6679b7de57f6009e197304"
+    },
+    "dlinear_s11/2021/full/etth2_720": {
+      "code": "09081181ed9a6a4aa1025177c33e4c287507428b79c1adc9566afc1ea0ba93af",
+      "validation": "038fb1a368e583e2f6e725de7b2d5bd101481a0514497420ed0079cd20e41ca1",
+      "checkpoint": "681975473cd4262c120e17a516fe6c0d6ef3f545bff0e6f7aa55e6eb499feaea"
+    },
+    "dlinear_s11/2021/full/etth2_96": {
+      "code": "09081181ed9a6a4aa1025177c33e4c287507428b79c1adc9566afc1ea0ba93af",
+      "validation": "ab32cf605a3ee8215c3104e6696ffb8f74e2bcbdc516fa7e478d79833c8e89a2",
+      "checkpoint": "b0979dcf2dfe551e7906254e8e3851e765f6df032835a4575827008be97a2b96"
+    },
+    "dlinear_s11/2021/full/ettm1_192": {
+      "code": "09081181ed9a6a4aa1025177c33e4c287507428b79c1adc9566afc1ea0ba93af",
+      "validation": "2512b4d9075391435eeb36cc285f149c19c486ad7e2c5deef649a493bdc8bb38",
+      "checkpoint": "725493a3ee5615bfaf6480031d7692f419afb337468f473071cec2a30f4a1622"
+    },
+    "dlinear_s11/2021/full/ettm1_336": {
+      "code": "09081181ed9a6a4aa1025177c33e4c287507428b79c1adc9566afc1ea0ba93af",
+      "validation": "cbdc8ea0eef935e75b12c8cce4e6fb178c7eb1637f0940de27b2d41e6835c1a1",
+      "checkpoint": "39df0ad4e7efab650f4449bfe226a65dcc2ee3661e2826c0326f778e2f64c1ae"
+    },
+    "dlinear_s11/2021/full/ettm1_720": {
+      "code": "09081181ed9a6a4aa1025177c33e4c287507428b79c1adc9566afc1ea0ba93af",
+      "validation": "d5a77d52cc8887ab1831a64714d492889380143158bda31b3cea391b1df6c3dc",
+      "checkpoint": "bc63d43d75a0c64959beedfb3330e0ab2d706892a56b7ee95a20353890ca776b"
+    },
+    "dlinear_s11/2021/full/ettm1_96": {
+      "code": "09081181ed9a6a4aa1025177c33e4c287507428b79c1adc9566afc1ea0ba93af",
+      "validation": "dc74b14bfaa73b59816cbe05ae6013aca2323eb87f171783ad771adfb2e66f4e",
+      "checkpoint": "3d6cd5cf35e52bdf95167c2dd6aa5ce5d9f2f5462ba916ad8de131ef26c310b4"
+    },
+    "dlinear_s11/2021/full/ettm2_192": {
+      "code": "09081181ed9a6a4aa1025177c33e4c287507428b79c1adc9566afc1ea0ba93af",
+      "validation": "6bbfd4faebd321cb2e73b7f87c96c8213028e4e88db77caab780af65e087e258",
+      "checkpoint": "f62cb3434d4df0ca82d744e67c5b51737639738dd3987a322dbc3fb46659da43"
+    },
+    "dlinear_s11/2021/full/ettm2_336": {
+      "code": "09081181ed9a6a4aa1025177c33e4c287507428b79c1adc9566afc1ea0ba93af",
+      "validation": "993f4346d1d0b7bec37430b156c3f07835a8e0568a58ab417f736694d26c1f2f",
+      "checkpoint": "00288245a5097f8b5cadaf9a07774d729fe252155052ce23e9be3a4851796994"
+    },
+    "dlinear_s11/2021/full/ettm2_720": {
+      "code": "09081181ed9a6a4aa1025177c33e4c287507428b79c1adc9566afc1ea0ba93af",
+      "validation": "3944162ec84e1fa43af0160e48aaef480b38d7b92e64d98666dfa9c015c376e0",
+      "checkpoint": "d75b5f00e678d046ec880020ae85888014fd8be3d1d285512ab6b69a9e1eee94"
+    },
+    "dlinear_s11/2021/full/ettm2_96": {
+      "code": "09081181ed9a6a4aa1025177c33e4c287507428b79c1adc9566afc1ea0ba93af",
+      "validation": "ca492bfc39dfa8e789ab84c3908be0ea7751e16b0a99dfc3a7494bf88189a668",
+      "checkpoint": "7cb342e6c735975163192ed5a154f6512869e2ec2dec2f33e3249c3e6e88393d"
+    },
+    "dlinear_s11/2021/full/exchange_rate_192": {
+      "code": "09081181ed9a6a4aa1025177c33e4c287507428b79c1adc9566afc1ea0ba93af",
+      "validation": "49d49fc71946f99b20f905d1cb261095bc241606f9adcb52df77c47d3edb690f",
+      "checkpoint": "ffaddb544c69d0c00fa785f8c75b50d8c24397f2d9c9d50b1d442794c390ed59"
+    },
+    "dlinear_s11/2021/full/exchange_rate_336": {
+      "code": "09081181ed9a6a4aa1025177c33e4c287507428b79c1adc9566afc1ea0ba93af",
+      "validation": "9c5e7df9411f482287045cb6ab493cb5d9af9d80afcf36862de6445b75a63d70",
+      "checkpoint": "02d3b8d5e00f051af3d5a1c3a2c965c8d8ea701d07208e997578f6d3208b139c"
+    },
+    "dlinear_s11/2021/full/exchange_rate_720": {
+      "code": "09081181ed9a6a4aa1025177c33e4c287507428b79c1adc9566afc1ea0ba93af",
+      "validation": "653cb1679517ebb636c8f44f82eed2eb2c96bc9bd6e4acd0841260a7b08bacd1",
+      "checkpoint": "adf6ea1ec3cc20d17d760ad01f468ed641f14c909e71e88b9801ac77b8f8ed3a"
+    },
+    "dlinear_s11/2021/full/exchange_rate_96": {
+      "code": "09081181ed9a6a4aa1025177c33e4c287507428b79c1adc9566afc1ea0ba93af",
+      "validation": "37996c37e7112561c133fdac6c1b058e74f55da484064ef92314afc6b387745c",
+      "checkpoint": "3eab3435a8270c9c1efd190e3d7fe2e61ebc255cc366e1f26acc0ae0db579a77"
+    },
+    "dlinear_s11/2021/full/ili_24": {
+      "code": "09081181ed9a6a4aa1025177c33e4c287507428b79c1adc9566afc1ea0ba93af",
+      "validation": "eb71312bdedf15dfc3c0b1baca7d5258bef5b3fc11e8bdf9f7f38152bda3efc7",
+      "checkpoint": "3cfe1a2db4b6d676e393c1a64c04415ea960d9630023a3e17d5da12f3af436d9"
+    },
+    "dlinear_s11/2021/full/ili_36": {
+      "code": "09081181ed9a6a4aa1025177c33e4c287507428b79c1adc9566afc1ea0ba93af",
+      "validation": "02b8fb61ad8330341476c85e6458f94e82ab5d9a5f2a7b0ee1a3f1112146b3e8",
+      "checkpoint": "662d4b708273c4001df703b5f443d4d3ecc62cd28a4ce253641d521279405f1b"
+    },
+    "dlinear_s11/2021/full/ili_48": {
+      "code": "09081181ed9a6a4aa1025177c33e4c287507428b79c1adc9566afc1ea0ba93af",
+      "validation": "cfb2efc10bcbcc1ae4b6320e2b8e63879036f9ffd6aefe422558873287ebb11d",
+      "checkpoint": "17316bf4534cbc7b03fae7e07d67d37c9144487bd80c9ef2bdeada5a1c122413"
+    },
+    "dlinear_s11/2021/full/ili_60": {
+      "code": "09081181ed9a6a4aa1025177c33e4c287507428b79c1adc9566afc1ea0ba93af",
+      "validation": "481920bd75ce3daf98f2a1923f54cce0b563edf4b59d04ea76c69c2362e3a1fa",
+      "checkpoint": "564b1cf6e2bd9505e73ab856a531fcd7facdb629c3d913df33f1afaf505f4d02"
+    },
+    "dlinear_s11/2021/full/traffic_192": {
+      "code": "09081181ed9a6a4aa1025177c33e4c287507428b79c1adc9566afc1ea0ba93af",
+      "validation": "6724ca0d8bb2935fddf2c3f6a6cb73275aa50db3275cb8614b1bac9fcac7b35c",
+      "checkpoint": "443ad9b0b6a76dfecf53d6a4ca589af37c51028a1295adad12c21d090171c58b"
+    },
+    "dlinear_s11/2021/full/traffic_336": {
+      "code": "09081181ed9a6a4aa1025177c33e4c287507428b79c1adc9566afc1ea0ba93af",
+      "validation": "ac579c48a92bcb094bf882967d66a56461748268849bcf449f4c5c620ee5f619",
+      "checkpoint": "51ee7cb262d9a95aab7dc36257c85edda4bdf21afae33200d0de93532ae79b3c"
+    },
+    "dlinear_s11/2021/full/traffic_720": {
+      "code": "09081181ed9a6a4aa1025177c33e4c287507428b79c1adc9566afc1ea0ba93af",
+      "validation": "6bc6cc618af10b0a13195095693853423a7416fd03a4e4b4d89080baab24f0bc",
+      "checkpoint": "68505ab25b5f3d8018ed808060b3af28579baf59d938574301f3b3dfada2930c"
+    },
+    "dlinear_s11/2021/full/traffic_96": {
+      "code": "09081181ed9a6a4aa1025177c33e4c287507428b79c1adc9566afc1ea0ba93af",
+      "validation": "a5edbe1c529e8195891b756206f5d380845d9257ba6ae53bd2df8e41d4b24985",
+      "checkpoint": "6fdf08b319d60f778793e127ab19fde88adf99f7a95720b131e6b45d5c2de8b7"
+    },
+    "dlinear_s11/2021/full/weather_192": {
+      "code": "09081181ed9a6a4aa1025177c33e4c287507428b79c1adc9566afc1ea0ba93af",
+      "validation": "f6363ed380ead39e7d5c8438ff3939ff4f7a5336b504a36ad131980844c41098",
+      "checkpoint": "181df782a404579375dc3d650e170f30cd2deede0cea46d656f2b1d62cc19caf"
+    },
+    "dlinear_s11/2021/full/weather_336": {
+      "code": "09081181ed9a6a4aa1025177c33e4c287507428b79c1adc9566afc1ea0ba93af",
+      "validation": "99f7674e5e234f0b736720897d41d77a4f98241c1a3bc3e4de9e23071bf93c6c",
+      "checkpoint": "57ef8a46e6521b8c794ff9e0a1fe20e004fb5d8dad2fede2d8520fa8b6af957a"
+    },
+    "dlinear_s11/2021/full/weather_720": {
+      "code": "09081181ed9a6a4aa1025177c33e4c287507428b79c1adc9566afc1ea0ba93af",
+      "validation": "21f3071d8dda8cdf1967cc2f619cae8eab3fe51637bcbb8153e7b92304eaaf33",
+      "checkpoint": "1e9b6db9fb512ec52e3c8c574153a1f9239d51d922a0c760c126c40a420a88fe"
+    },
+    "dlinear_s11/2021/full/weather_96": {
+      "code": "09081181ed9a6a4aa1025177c33e4c287507428b79c1adc9566afc1ea0ba93af",
+      "validation": "59f8171a44345ff2d3b3bad8f61eae9843bc1428aeb94e716adb1c314b65e6c1",
+      "checkpoint": "6d0876c9b283bfa2e55c9e6d54fa0d6bade62457b83ef6c544690170a123a57d"
+    },
+    "r3_s11/2021/full/electricity_192": {
+      "code": "dc7de69297870a2f01eb386b19d63a728570fef77a15a2b3d24d90c61f8f9d77",
+      "validation": "1c73e38b6ae4db6c81918715cc8842a2db04134ed7f2a4e1961bd39be930e55a",
+      "checkpoint": "3f78b79541ebd40f5fcf138988b56f9d709fe7ddc4268510a99bcbe6be4755a5"
+    },
+    "r3_s11/2021/full/electricity_336": {
+      "code": "dc7de69297870a2f01eb386b19d63a728570fef77a15a2b3d24d90c61f8f9d77",
+      "validation": "7ab0cc84ad1eca5d5804126fbd0358fbcb2e9b0560abf6559320487984f4a0ea",
+      "checkpoint": "27f01160865f2cea6fc8aaf394895e7c73f6ccf8a9c7783f2c99ffab12131d8e"
+    },
+    "r3_s11/2021/full/electricity_720": {
+      "code": "dc7de69297870a2f01eb386b19d63a728570fef77a15a2b3d24d90c61f8f9d77",
+      "validation": "61dfaf6ecb5e1ca4b289110b7c365875be40222194eaa6585ac7fe514ccd4f65",
+      "checkpoint": "8eeb0c8e9689f39d7d2c14cda6d0db7002a02fef248cc6be23622d976f3d9f2b"
+    },
+    "r3_s11/2021/full/electricity_96": {
+      "code": "dc7de69297870a2f01eb386b19d63a728570fef77a15a2b3d24d90c61f8f9d77",
+      "validation": "e7be3982b1424ef46188e180875bc2cdd2dc6664ed0692f54cd7f0b2a4cf03dc",
+      "checkpoint": "5b8736d8fb8113ad6da209269567d1d2bc001a5a9cb6420ebfe2b1d2ed22fb1d"
+    },
+    "r3_s11/2021/full/etth1_192": {
+      "code": "dc7de69297870a2f01eb386b19d63a728570fef77a15a2b3d24d90c61f8f9d77",
+      "validation": "5816d8dc80008d6a8707ab9bb768291327ef228cda2e3c49052879fbb1fd009d",
+      "checkpoint": "ade9a0f290d7df3449340db8e7b6c90d9c4c02deb5ee0469243aa482bc6c5b5a"
+    },
+    "r3_s11/2021/full/etth1_336": {
+      "code": "dc7de69297870a2f01eb386b19d63a728570fef77a15a2b3d24d90c61f8f9d77",
+      "validation": "2a5ea4b1392a32cf80425ebdf002b3a35137c84b4391fad1374e9032eea3be50",
+      "checkpoint": "a4a6c2221a3960999538008a526e6b7a87673f33752f96f70222145470904f67"
+    },
+    "r3_s11/2021/full/etth1_720": {
+      "code": "dc7de69297870a2f01eb386b19d63a728570fef77a15a2b3d24d90c61f8f9d77",
+      "validation": "3105b12b5547eb7fda7024942fe057204f96a4ff3b1098c99a99dea7d5fd8072",
+      "checkpoint": "f76e853e372a5866bbe1d181caa51952b7d82199c0206101f7c627566c8782ee"
+    },
+    "r3_s11/2021/full/etth1_96": {
+      "code": "dc7de69297870a2f01eb386b19d63a728570fef77a15a2b3d24d90c61f8f9d77",
+      "validation": "05b0b350d518fdcf6b4a4e45ae542828d1963b25ca927c420db0ca85c98dfe76",
+      "checkpoint": "a2248da42262f5cb80d8767de685b0b4343c796c72911ea6bf66f98dffb6dda6"
+    },
+    "r3_s11/2021/full/etth2_192": {
+      "code": "dc7de69297870a2f01eb386b19d63a728570fef77a15a2b3d24d90c61f8f9d77",
+      "validation": "c2149d6142071ce89fdddd164abe9cd1405d914c2d846343d42d12a990376658",
+      "checkpoint": "d11c1f3aaff6fb6d936f370af0d0cff64db6f323297089f5015a0fa02a21cc2f"
+    },
+    "r3_s11/2021/full/etth2_336": {
+      "code": "dc7de69297870a2f01eb386b19d63a728570fef77a15a2b3d24d90c61f8f9d77",
+      "validation": "7afa6f6ddaf9b6781bd577cb531280a220e4e74769868d6cf73508435b0b8454",
+      "checkpoint": "8391e5a1fdc664c73a205dc50a9ea1437573bd2c4a6a5dc1f09b6963629c6ad1"
+    },
+    "r3_s11/2021/full/etth2_720": {
+      "code": "dc7de69297870a2f01eb386b19d63a728570fef77a15a2b3d24d90c61f8f9d77",
+      "validation": "807f981979a1409aa94a9dade3ff4c256c8d8bda20181998aa41e391dbb1fad4",
+      "checkpoint": "f5b215214e4581fd11793b4bc281de58dabd29bee3ae6ac0c64cd438622a1a0f"
+    },
+    "r3_s11/2021/full/etth2_96": {
+      "code": "dc7de69297870a2f01eb386b19d63a728570fef77a15a2b3d24d90c61f8f9d77",
+      "validation": "7fff03fd0abefc6940cfc8c58dba25f03fef9e190ea8585717cdfb61d9c07db8",
+      "checkpoint": "b132dcdddc1b2e7619f032eff8ada48405935038c7f77b3fde20ac132034efc2"
+    },
+    "r3_s11/2021/full/ettm1_192": {
+      "code": "dc7de69297870a2f01eb386b19d63a728570fef77a15a2b3d24d90c61f8f9d77",
+      "validation": "b1ee0fe66cbefc5d677d2bb0bba05570c758d00d49b395676ac6a56c0295f82b",
+      "checkpoint": "9d2bc23d12f9fd20355deb97119ea984546df70b9651e32046cbd303d90acba9"
+    },
+    "r3_s11/2021/full/ettm1_336": {
+      "code": "dc7de69297870a2f01eb386b19d63a728570fef77a15a2b3d24d90c61f8f9d77",
+      "validation": "9ad45816e2fe11fb076b4c0c6999008e372c3d6cc633d932119b8d3451177dd9",
+      "checkpoint": "9b6ffd52d7a94a97fa3d5dc0814c7b4391fd6f9399825d2f2173d8d9db20da4f"
+    },
+    "r3_s11/2021/full/ettm1_720": {
+      "code": "dc7de69297870a2f01eb386b19d63a728570fef77a15a2b3d24d90c61f8f9d77",
+      "validation": "1a25ed8986c4ca6db0b1c87f98f39e5e5823c4d176fb727cd5e250bcd425de2e",
+      "checkpoint": "f9d7996b3691367a1d4b6d9e1e8576e22deeef183fc4bf3525b9dc2232ee089d"
+    },
+    "r3_s11/2021/full/ettm1_96": {
+      "code": "dc7de69297870a2f01eb386b19d63a728570fef77a15a2b3d24d90c61f8f9d77",
+      "validation": "337c2ef6e64ad1de74bd73222657d7ee6f7b5469db218ec85b416ada0d2d47c5",
+      "checkpoint": "b102f7e335bd116b8a2c639f9fe5ebad34107dd67619da2463ab4700fdd26c29"
+    },
+    "r3_s11/2021/full/ettm2_192": {
+      "code": "dc7de69297870a2f01eb386b19d63a728570fef77a15a2b3d24d90c61f8f9d77",
+      "validation": "7098f826032be7060a5cccc54f04d8633f124e9fe3c598b7d1ddfacaee02f656",
+      "checkpoint": "0b29fbd700a1b325419d54f5db8e35f221a3ff4645a54c157050e53ca6e1bb76"
+    },
+    "r3_s11/2021/full/ettm2_336": {
+      "code": "dc7de69297870a2f01eb386b19d63a728570fef77a15a2b3d24d90c61f8f9d77",
+      "validation": "808e75b9121e8668e23232b6615d51abe7ca9b0344dcdeb9e64b96ba95bca8b5",
+      "checkpoint": "9b824161d3d8fceb1244e5787e56a47fcef3e319d5dab716ef2629bfcf671393"
+    },
+    "r3_s11/2021/full/ettm2_720": {
+      "code": "dc7de69297870a2f01eb386b19d63a728570fef77a15a2b3d24d90c61f8f9d77",
+      "validation": "868006bf07dd0088885dfe6e2d14c6823b87082a2dc21bbb7da9357fd8548e37",
+      "checkpoint": "0d024d90f6bd6a8edc09bf41e9a93a4a06a743fea445fe8f032e2da9fd24428a"
+    },
+    "r3_s11/2021/full/ettm2_96": {
+      "code": "dc7de69297870a2f01eb386b19d63a728570fef77a15a2b3d24d90c61f8f9d77",
+      "validation": "7ba99a72a9ebff1e9ef54085cb5e72021f7b0e73fa2390b46fc1a7150235b2fe",
+      "checkpoint": "ab9fdf3b33185ca52182c373580204e961ee14acc6098d51a1e881f15147869c"
+    },
+    "r3_s11/2021/full/exchange_rate_192": {
+      "code": "dc7de69297870a2f01eb386b19d63a728570fef77a15a2b3d24d90c61f8f9d77",
+      "validation": "b6f17eefae0f20ca40db8ec86ca0f1fc59327a72508a00f221adad362a43f1d9",
+      "checkpoint": "65fe0f7229b14ea1a143045328ead51316e4ebeb3259d4dac0e350c9bc7827c5"
+    },
+    "r3_s11/2021/full/exchange_rate_336": {
+      "code": "dc7de69297870a2f01eb386b19d63a728570fef77a15a2b3d24d90c61f8f9d77",
+      "validation": "25639d2b67b4e9ec90c7f4521b574930c035e9f2e384ea9b2557e2f6732d799d",
+      "checkpoint": "554d880954475d6630b6df119cfbbd6c3926533d7120e6a135f6550422c7483f"
+    },
+    "r3_s11/2021/full/exchange_rate_720": {
+      "code": "dc7de69297870a2f01eb386b19d63a728570fef77a15a2b3d24d90c61f8f9d77",
+      "validation": "6a42453d840bd62494137cd14543471d3d1b941f6538c0e88a5e19ef80d49a39",
+      "checkpoint": "8ee05f5c3d61d34399112ff6eb0e81189206c2dc1ec4e04895eacf913b7b8b13"
+    },
+    "r3_s11/2021/full/exchange_rate_96": {
+      "code": "dc7de69297870a2f01eb386b19d63a728570fef77a15a2b3d24d90c61f8f9d77",
+      "validation": "3fb055710849d9e266096d034cdfa5a569bf2c8591b84e3850f5821ccdd82e08",
+      "checkpoint": "9a51ccbf68a15e3eb7d54a2df789f098d91596bf9938e3a172dda8b406739de4"
+    },
+    "r3_s11/2021/full/ili_24": {
+      "code": "dc7de69297870a2f01eb386b19d63a728570fef77a15a2b3d24d90c61f8f9d77",
+      "validation": "cf36a464c80879b75cae030b56952c2a4d59a91ca103927e93bf9a14bad4d68a",
+      "checkpoint": "4dfac960a96d8bd9dbbde01647c241706d8e3e71f607c4fd222d10cd5b0bd952"
+    },
+    "r3_s11/2021/full/ili_36": {
+      "code": "dc7de69297870a2f01eb386b19d63a728570fef77a15a2b3d24d90c61f8f9d77",
+      "validation": "8652ff12f277d5567796ddbf56067a43dfd16fd29661e704275efee1e1d2caa6",
+      "checkpoint": "b365b60415e4d890096a69dad173f48e368033d8451b859b6fcd8db1058c932f"
+    },
+    "r3_s11/2021/full/ili_48": {
+      "code": "dc7de69297870a2f01eb386b19d63a728570fef77a15a2b3d24d90c61f8f9d77",
+      "validation": "e36380631eb80aad07f346795d84d4408b39bb261fb6c4d34e966f666a9d4f91",
+      "checkpoint": "310cd837d9299532a51b42f0fb0e090fb107efb80d472851760168800cecc492"
+    },
+    "r3_s11/2021/full/ili_60": {
+      "code": "dc7de69297870a2f01eb386b19d63a728570fef77a15a2b3d24d90c61f8f9d77",
+      "validation": "9e43a03d8272b4909e5ca63bb22e89f0098f11b8bed53c553027f088c5300239",
+      "checkpoint": "b085ccdb9b8285c61330101dd87081c7f964f4934110fef1b7eddafbfad543ee"
+    },
+    "r3_s11/2021/full/traffic_192": {
+      "code": "dc7de69297870a2f01eb386b19d63a728570fef77a15a2b3d24d90c61f8f9d77",
+      "validation": "98142f2fe39a9c4321facb2f0764ffdeed64d4763e8774ada86f165c1eb6686d",
+      "checkpoint": "04e7aee7cb277d21b859d4697e0697326ead668b7c7041a81cefb60172fb3656"
+    },
+    "r3_s11/2021/full/traffic_336": {
+      "code": "dc7de69297870a2f01eb386b19d63a728570fef77a15a2b3d24d90c61f8f9d77",
+      "validation": "dfcc4b79430585bfae39c65932c1633ff1852dc939d14f68c0d54d57cc2175fe",
+      "checkpoint": "eca92c8406cc8ee029407776037ea4dc98bf4f694680d1485d6106b2acb324de"
+    },
+    "r3_s11/2021/full/traffic_720": {
+      "code": "dc7de69297870a2f01eb386b19d63a728570fef77a15a2b3d24d90c61f8f9d77",
+      "validation": "50c0ce5f0cff8ae1d40c8edfdad084049233e62ba9f8f723a5a1122396b35efe",
+      "checkpoint": "b97b103f1041c034bf453e0e96335a043d00a212cf70f9985c3f345f333fecd3"
+    },
+    "r3_s11/2021/full/traffic_96": {
+      "code": "dc7de69297870a2f01eb386b19d63a728570fef77a15a2b3d24d90c61f8f9d77",
+      "validation": "6d444e8683a9282aea53a59344a283e6f780031515521570c6585a2a75a899c7",
+      "checkpoint": "4fef9ead8fa975f7042b18ddc3313a2b318b42e628821d2f71cbeef7fe3084a3"
+    },
+    "r3_s11/2021/full/weather_192": {
+      "code": "dc7de69297870a2f01eb386b19d63a728570fef77a15a2b3d24d90c61f8f9d77",
+      "validation": "ad1d93b48743bb352b41dd746cd1d742905d0eba3ad3068721bd1a257933bed4",
+      "checkpoint": "3572957c28a5a60bebb46d44fb6fe619b42fe4ca15941086bb92db733e9f9bb5"
+    },
+    "r3_s11/2021/full/weather_336": {
+      "code": "dc7de69297870a2f01eb386b19d63a728570fef77a15a2b3d24d90c61f8f9d77",
+      "validation": "2d14fc78ac31c09ac2e41489ae03dc9e78ee5b587c8b7c6f16c5c9ff903c3541",
+      "checkpoint": "2738f3dcc52558bd75d8a8c85caa47bb8c09d89c6e82576c895b485c71e288f8"
+    },
+    "r3_s11/2021/full/weather_720": {
+      "code": "dc7de69297870a2f01eb386b19d63a728570fef77a15a2b3d24d90c61f8f9d77",
+      "validation": "c284c981407ee62b7105885593d01925d41b4c413c86dddf2c97116894a6c24e",
+      "checkpoint": "e13c67331d77ab2900874c2f882a1651841b27db904703c92247e77a7fd04eed"
+    },
+    "r3_s11/2021/full/weather_96": {
+      "code": "dc7de69297870a2f01eb386b19d63a728570fef77a15a2b3d24d90c61f8f9d77",
+      "validation": "272adb80de19c3d69c0a3609701cf16b6a9af116162d453c9c40f11cf0e5c418",
+      "checkpoint": "0620dd495942bf27cbd029306067aebd787754291e801187584b51c9ccda8d34"
+    },
+    "v0_mse/2022/full/electricity_192": {
+      "code": "0c6437762bc7eddcb413057f12d44421a2127b48347768139ca5e03683f84c21",
+      "validation": "11f76b51847450f613bd13957b6d50f011633f6e57dab1b85e8f4494467be810",
+      "checkpoint": "28669117ee0cf7e8caf688277653e8644915dd009bb337b2a1228ccd36366679"
+    },
+    "v0_mse/2022/full/electricity_336": {
+      "code": "0c6437762bc7eddcb413057f12d44421a2127b48347768139ca5e03683f84c21",
+      "validation": "d7d2aa2c926c907f329a06f1d69872383ef403de0639282badd9dfe1f20906ec",
+      "checkpoint": "a3ce4c1677e362d9b9fbccc589daa50613ca76c04ed90c2acc8e87db3aba5f4e"
+    },
+    "v0_mse/2022/full/electricity_720": {
+      "code": "0c6437762bc7eddcb413057f12d44421a2127b48347768139ca5e03683f84c21",
+      "validation": "32cc0cd7c903affab222404a3a8542d967de4f4ce01c258dfbf0c7d16a573acf",
+      "checkpoint": "269de40648ef3e168b11ebc952a480917c0f42c2a3331cf3ca964789009e71ec"
+    },
+    "v0_mse/2022/full/electricity_96": {
+      "code": "0c6437762bc7eddcb413057f12d44421a2127b48347768139ca5e03683f84c21",
+      "validation": "98aafcadd84c8f3729f9b28f3eebc844fb1e4ff1dcee7c32ff4480a13e1d175d",
+      "checkpoint": "b60108e2df547da0595a651d454c04db752c4281b5aa678d0b4d9bd3acf8c5cb"
+    },
+    "v0_mse/2022/full/etth1_192": {
+      "code": "0c6437762bc7eddcb413057f12d44421a2127b48347768139ca5e03683f84c21",
+      "validation": "f0bad1d11736fcb3175ab55dd04e939609a9c0a5fdda289b1f5e4be77f154f0e",
+      "checkpoint": "b22d8a6b7be0229cc1cbd7b8425b8dbde23b910cc1f92877c1f592de987a48dd"
+    },
+    "v0_mse/2022/full/etth1_336": {
+      "code": "0c6437762bc7eddcb413057f12d44421a2127b48347768139ca5e03683f84c21",
+      "validation": "6aefb1d8200a72a6dc7d89cd9c43a5bda895ed78ac31c4b4993d983cdfa8283e",
+      "checkpoint": "b5b06b56eed6a9ae84ed8dea1f3166d2a930a6ad253b4d474c4310012d422510"
+    },
+    "v0_mse/2022/full/etth1_720": {
+      "code": "0c6437762bc7eddcb413057f12d44421a2127b48347768139ca5e03683f84c21",
+      "validation": "3438318db00042003e9f16e71ccdeadfb4ee095e66ba969d3fa37a163b0475cb",
+      "checkpoint": "bb700da3e935d26ddcae2d0334f72bfed17ee2bf4ce313e993aa0e196f180641"
+    },
+    "v0_mse/2022/full/etth1_96": {
+      "code": "0c6437762bc7eddcb413057f12d44421a2127b48347768139ca5e03683f84c21",
+      "validation": "932daf8167994bd3f6421720ec5ed093b8e2cfab347464e7c5ca57fc543a9af3",
+      "checkpoint": "c6b47cde6934e919f8500bc984799127fca57ce6db4d27820df9d9f4213ba134"
+    },
+    "v0_mse/2022/full/etth2_192": {
+      "code": "0c6437762bc7eddcb413057f12d44421a2127b48347768139ca5e03683f84c21",
+      "validation": "0cb203345cc03c8772fcaa665365e8230740444cf041bdeb2d65028f6ffac9da",
+      "checkpoint": "7fe576134713d9f755c3d80d9ff6d1901d9048e9bb5e77ed23fd0553142350aa"
+    },
+    "v0_mse/2022/full/etth2_336": {
+      "code": "0c6437762bc7eddcb413057f12d44421a2127b48347768139ca5e03683f84c21",
+      "validation": "477b3232552c3ac688864aff1bc76878780e3307f2480a599d3dbb8eaaa2bfe6",
+      "checkpoint": "88ee542e6cd6a1307824167f1457905aa0690ff83e6cc1cca56eea992ddc624e"
+    },
+    "v0_mse/2022/full/etth2_720": {
+      "code": "0c6437762bc7eddcb413057f12d44421a2127b48347768139ca5e03683f84c21",
+      "validation": "f78545975fa15bb269876e60d62fd5466ef0aa5c5b5c285f4fa3fc787efbfd33",
+      "checkpoint": "6e62ffa53200f8cd509be6c86c1748b48b913f95651eb1313376c0ac180d4657"
+    },
+    "v0_mse/2022/full/etth2_96": {
+      "code": "0c6437762bc7eddcb413057f12d44421a2127b48347768139ca5e03683f84c21",
+      "validation": "b584dc7b733173c666f6ab4afec084fd8f030c71d85109b3953c0c885f151e42",
+      "checkpoint": "730c7d2ff0e228ad96e661662ed6c218f321437efd467a4107dfbfd4d68027b7"
+    },
+    "v0_mse/2022/full/ettm2_192": {
+      "code": "0c6437762bc7eddcb413057f12d44421a2127b48347768139ca5e03683f84c21",
+      "validation": "72c8f0335dc5d26cfdf296a52ba076fffca0d2527c25aa6b7be3aa5449a404ea",
+      "checkpoint": "b82c129c1edf5da444799c5f2fc75cfd4ff0ff104739794481eb6011e7d71965"
+    },
+    "v0_mse/2022/full/ettm2_336": {
+      "code": "0c6437762bc7eddcb413057f12d44421a2127b48347768139ca5e03683f84c21",
+      "validation": "ca86bc1107ff39f55ff30ea2e9c4e4d387470e0d65f82bd4a1d7b40b5d4b2ae5",
+      "checkpoint": "3e1e9e911eb4a923bc0054ead143dbf37080566af6761f824cb42b36d87e87c4"
+    },
+    "v0_mse/2022/full/ettm2_720": {
+      "code": "0c6437762bc7eddcb413057f12d44421a2127b48347768139ca5e03683f84c21",
+      "validation": "edaaa0c5f790a5a7b8cd65476ab280f46bce79a1bf2b5f95a79ef8f0b9562724",
+      "checkpoint": "e657e4e34ac90c423058def21cb691a61b995b1881caf80c4ea577d1827ab360"
+    },
+    "v0_mse/2022/full/ettm2_96": {
+      "code": "0c6437762bc7eddcb413057f12d44421a2127b48347768139ca5e03683f84c21",
+      "validation": "e756dee61630d6881f7b3788e9266ad8a9d21ca5cbeb5ad909430734cc561aeb",
+      "checkpoint": "b4bc9676f5e0e5cd8397137090a3c152bd03feb9f1cc82d541b68f7eae0fdaac"
+    },
+    "v0_mse/2022/full/exchange_rate_192": {
+      "code": "0c6437762bc7eddcb413057f12d44421a2127b48347768139ca5e03683f84c21",
+      "validation": "6a6a491c4125993df4e2540c981854f813581815943f4cbcef57cd0a582e0f90",
+      "checkpoint": "bfafd18514aab161d6f92e2ce508543e61564e0f127b1e1ee46121f485874438"
+    },
+    "v0_mse/2022/full/exchange_rate_336": {
+      "code": "0c6437762bc7eddcb413057f12d44421a2127b48347768139ca5e03683f84c21",
+      "validation": "21003ffdb09525decee292fa00732aa656b29592228184b535bbbab85df19918",
+      "checkpoint": "d7e147a3893e5210561aae557daf47ce3080cea3cc93ef73fd54239ff743f537"
+    },
+    "v0_mse/2022/full/exchange_rate_720": {
+      "code": "0c6437762bc7eddcb413057f12d44421a2127b48347768139ca5e03683f84c21",
+      "validation": "74b6b99f3530b6eda63ea921facec90326255b7246b7704dbed4ae2f2b7103f5",
+      "checkpoint": "d6ad0110e8ac3b19889e333d01f6495d7bb5cd14ef4b66bb480a0670494ade04"
+    },
+    "v0_mse/2022/full/exchange_rate_96": {
+      "code": "0c6437762bc7eddcb413057f12d44421a2127b48347768139ca5e03683f84c21",
+      "validation": "7ab474e7b92f9a80940d267c93a2f616520cde4528d761bccc2d167a1c97e05c",
+      "checkpoint": "30262b8c3d004eab65f7e3b5fb055d40d01ad9976183da286cce4456a2eac32c"
+    },
+    "v0_mse/2022/full/weather_192": {
+      "code": "0c6437762bc7eddcb413057f12d44421a2127b48347768139ca5e03683f84c21",
+      "validation": "8637d75e3752e10c4e200ba578e94f0fe1bedafc641b881e9cd277cc694e3432",
+      "checkpoint": "8f2fd6950e25439a5c3d5ce81aee08a6ffa11cea6649cc2123b43482c7b0a742"
+    },
+    "v0_mse/2022/full/weather_336": {
+      "code": "0c6437762bc7eddcb413057f12d44421a2127b48347768139ca5e03683f84c21",
+      "validation": "742bc6722c768904a736a641ff83ea5607feb9bfa635224216bd7101402fbd7e",
+      "checkpoint": "fdbe53d61af7afc2931f1adf935f70f2fbbe56d93d4a31554f072125ceeaa3df"
+    },
+    "v0_mse/2022/full/weather_720": {
+      "code": "0c6437762bc7eddcb413057f12d44421a2127b48347768139ca5e03683f84c21",
+      "validation": "fb550cf532cd6beaa39becec98885580c60d4d101b1d0c9e58dbc64d3b61afb2",
+      "checkpoint": "a6ee8b5d7525b6882087e8bcd774cc1608dc5e7d1cdb29597be3c880ce79a436"
+    },
+    "v0_mse/2022/full/weather_96": {
+      "code": "0c6437762bc7eddcb413057f12d44421a2127b48347768139ca5e03683f84c21",
+      "validation": "2661b2ab764716932c240d04b13bd5bc3a82850ee19a019936390fe03c2b05a0",
+      "checkpoint": "c2101839b01eb741d6bdb49be04a0d9f08de0cf0f8d674d294118bed3d6001df"
+    },
+    "v0_mse/2023/full/electricity_192": {
+      "code": "e1b67d4b61895ad33f225aa24e34356d23bfcdea76bfab34741bca3e555eca13",
+      "validation": "87a30a314693d0df7f001de106e68d6b6823b9fa8d04c2d137734237a7eab4e7",
+      "checkpoint": "d5df8f79dfc8d3bddd5b81a39d86e01a5a2c7bcff525ecad28aea03574d406ba"
+    },
+    "v0_mse/2023/full/electricity_336": {
+      "code": "e1b67d4b61895ad33f225aa24e34356d23bfcdea76bfab34741bca3e555eca13",
+      "validation": "02ec2303d0bc1260b67bb56af4774498cfe46f3840be6f52971dadad10a72469",
+      "checkpoint": "4c8cea4fa3ad2ec52fc5d2975d28ea5e7132459560ca9566c91916a97b9bd6be"
+    },
+    "v0_mse/2023/full/electricity_720": {
+      "code": "e1b67d4b61895ad33f225aa24e34356d23bfcdea76bfab34741bca3e555eca13",
+      "validation": "bdc10bfa40d1500d1e81aa7d309060a877932904e1c9e05e7c1e66eb19119354",
+      "checkpoint": "03976250310f566ec5e2166094305d3fe929ad34aa74b472e01e9716e6d2b667"
+    },
+    "v0_mse/2023/full/electricity_96": {
+      "code": "e1b67d4b61895ad33f225aa24e34356d23bfcdea76bfab34741bca3e555eca13",
+      "validation": "0b737b497fbc9e490869d8e2933f0fbf8cbc1742471fb30a42c3cbb56456c384",
+      "checkpoint": "66b973bfb99873237200ac7ec70c5bb08f0a979a64b1bed9f5d70e176c17b5a7"
+    },
+    "v0_mse/2023/full/etth1_192": {
+      "code": "e1b67d4b61895ad33f225aa24e34356d23bfcdea76bfab34741bca3e555eca13",
+      "validation": "5e3e08d9eaacb8161d34534537b28ddc2c583009a79d2396261ec3a44cfada37",
+      "checkpoint": "28d2f55969a774b5081df966329c4be29501cb31552b0b17833de0bb2649cc23"
+    },
+    "v0_mse/2023/full/etth1_336": {
+      "code": "e1b67d4b61895ad33f225aa24e34356d23bfcdea76bfab34741bca3e555eca13",
+      "validation": "62bbe6339a0fda736618b98271e182a8fbced505f00f2096acb0e0a07aa7018f",
+      "checkpoint": "9ac0eb0bb6590697c651d8770119016b97132902a159ffb2e566b125f628bc0b"
+    },
+    "v0_mse/2023/full/etth1_720": {
+      "code": "e1b67d4b61895ad33f225aa24e34356d23bfcdea76bfab34741bca3e555eca13",
+      "validation": "d7848d6f288eeb3f92abd437c8a40691281b2f5027f6bbec8832ee43b1811be8",
+      "checkpoint": "a06995a32555f24ea65bd25f5b015c1c21b243c52948b64aea4dba227badadf4"
+    },
+    "v0_mse/2023/full/etth1_96": {
+      "code": "e1b67d4b61895ad33f225aa24e34356d23bfcdea76bfab34741bca3e555eca13",
+      "validation": "b836cd7d3b5fc76e0b8b2472337457fe79413529d1164efa72fceee626cc07fa",
+      "checkpoint": "57cc85f97fdf0e2cc7e85b0cf5b6d2c9975d3d970f8c05299cd9b38ca5d9c5c7"
+    },
+    "v0_mse/2023/full/etth2_192": {
+      "code": "e1b67d4b61895ad33f225aa24e34356d23bfcdea76bfab34741bca3e555eca13",
+      "validation": "6643946638c48c84e7a966b2ba1457b45e072d685a4fe79c2b66689258fc19f6",
+      "checkpoint": "3641d7e1caba53111f37db148b78bd37ccfb0bf908e416aea6ab830dc648b184"
+    },
+    "v0_mse/2023/full/etth2_336": {
+      "code": "e1b67d4b61895ad33f225aa24e34356d23bfcdea76bfab34741bca3e555eca13",
+      "validation": "72aa287a6045c4ffd791e3517f5a9a86396dc4b9b5cb870f705f1419c1c94104",
+      "checkpoint": "9d528cc7f650b55040430ba57fe453a81942312a7338d6048c32b21b1ccf9531"
+    },
+    "v0_mse/2023/full/etth2_720": {
+      "code": "e1b67d4b61895ad33f225aa24e34356d23bfcdea76bfab34741bca3e555eca13",
+      "validation": "cd479b085d69a102daecee23169cc23bd439b282f18257ea28661efd7c8f6524",
+      "checkpoint": "19451fdee8d9ae8d93d9e5824ed6f536ecfd4cdab7673d0553febdf106f6ecc5"
+    },
+    "v0_mse/2023/full/etth2_96": {
+      "code": "e1b67d4b61895ad33f225aa24e34356d23bfcdea76bfab34741bca3e555eca13",
+      "validation": "f28037b45fa6846f0f9bb30f0260495908a82d24e084be6e83e7b534be1602bb",
+      "checkpoint": "6b887084fd4667aaa600b2eb7337989ca11422913c56515c3bfdbbfffd65d227"
+    },
+    "v0_mse/2023/full/ettm2_192": {
+      "code": "e1b67d4b61895ad33f225aa24e34356d23bfcdea76bfab34741bca3e555eca13",
+      "validation": "edbf56b033fc067e5e5e819ea0ce8eb46bc70446b2e5171339b06a7f2fe49675",
+      "checkpoint": "5de8440bfb9a082f999ffe61665212e59db282c842e55f2cbf1fab9578669e37"
+    },
+    "v0_mse/2023/full/ettm2_336": {
+      "code": "e1b67d4b61895ad33f225aa24e34356d23bfcdea76bfab34741bca3e555eca13",
+      "validation": "d5d97c25b63988eef8b71b451470c13f82ecdc3b547ccfd2107122aca6e8fa11",
+      "checkpoint": "0e619ecfcdc0628f8c6e21c86cb34589be4a43ba5404a12df3df5cf063582ec4"
+    },
+    "v0_mse/2023/full/ettm2_720": {
+      "code": "e1b67d4b61895ad33f225aa24e34356d23bfcdea76bfab34741bca3e555eca13",
+      "validation": "fb1daffa43b3c51bbb487414b601496bdf9c85ae25d66bbf6c421feb2d28896f",
+      "checkpoint": "f09c69b066b6e6f129c41b6cee2b79aea31f437797a226837e800a1eb69e2b8e"
+    },
+    "v0_mse/2023/full/ettm2_96": {
+      "code": "e1b67d4b61895ad33f225aa24e34356d23bfcdea76bfab34741bca3e555eca13",
+      "validation": "f672e5a53ca3a9f48190110437ae3dd9f0e5c092681117d622afe842b08e68de",
+      "checkpoint": "5586404f6aa48cf60ca6b3b8dddf3c712ec7d9f707b41679da944a6fd48c7966"
+    },
+    "v0_mse/2023/full/exchange_rate_192": {
+      "code": "e1b67d4b61895ad33f225aa24e34356d23bfcdea76bfab34741bca3e555eca13",
+      "validation": "52c9d65dde6ec59301bbd5d5230048e91f9c4c50f0d807831377dc3a528860af",
+      "checkpoint": "c09a5ac1f8270c6220308dfb684c1ac00f871f13cd4d5ae208be147e249687cb"
+    },
+    "v0_mse/2023/full/exchange_rate_336": {
+      "code": "e1b67d4b61895ad33f225aa24e34356d23bfcdea76bfab34741bca3e555eca13",
+      "validation": "17c99205a2378a0a79386d16352084f34dbcd71092dcb83f286e6bb52143b32a",
+      "checkpoint": "02956e97a2884859b6986bc91d7691152036a237d137baef567fdbd59efad35e"
+    },
+    "v0_mse/2023/full/exchange_rate_720": {
+      "code": "e1b67d4b61895ad33f225aa24e34356d23bfcdea76bfab34741bca3e555eca13",
+      "validation": "13dc2c2f0c0c9579a4848a2174f4df7e7b7bea338878ef5d310a0afd8ddbc7bd",
+      "checkpoint": "1079d430aef7aeb6ebdd192c3eae51049ecf589e619d347237d8ad21a7863e16"
+    },
+    "v0_mse/2023/full/exchange_rate_96": {
+      "code": "e1b67d4b61895ad33f225aa24e34356d23bfcdea76bfab34741bca3e555eca13",
+      "validation": "207501758563fad5343ebe6bb5bb72d351791ff4b2ba62188aff49c5489a9a49",
+      "checkpoint": "fd58ba1b0f1755b846180ceab9483c21b83397c717bcfbdef67badda147dc638"
+    },
+    "v0_mse/2023/full/weather_192": {
+      "code": "e1b67d4b61895ad33f225aa24e34356d23bfcdea76bfab34741bca3e555eca13",
+      "validation": "1db4f0aac4e7729126238f41729fbbc2208f39d7fa3edb5b7c36e6915c7daea6",
+      "checkpoint": "cd8c1d320fbdd37eec027f64d979ec44e337de3bac57d1acfb8a671ea2d95ada"
+    },
+    "v0_mse/2023/full/weather_336": {
+      "code": "e1b67d4b61895ad33f225aa24e34356d23bfcdea76bfab34741bca3e555eca13",
+      "validation": "75fb83e63c751358786e30566c432cef998654c37370073aca668168037e55f6",
+      "checkpoint": "2764dfc3c638fa659218184a77427281b67020cd71cd2854978970604047be4d"
+    },
+    "v0_mse/2023/full/weather_720": {
+      "code": "e1b67d4b61895ad33f225aa24e34356d23bfcdea76bfab34741bca3e555eca13",
+      "validation": "8aea12fb875bcbf4ff361965e971a2156dbeaa363221c291a8e209d9bb7dc7e3",
+      "checkpoint": "9a7c46f84982fe9d8f312cd9712dc2045a1d8eee4fac54ca6e3e54fa24d0596f"
+    },
+    "v0_mse/2023/full/weather_96": {
+      "code": "e1b67d4b61895ad33f225aa24e34356d23bfcdea76bfab34741bca3e555eca13",
+      "validation": "9c461dec330289fcddd67abe2d693ad94f29be713c550554a9e71a6e05624274",
+      "checkpoint": "391d7bddf193db70652eb14a75b027dfcc08e96e44ee985af0b00fe4b979d1bd"
+    },
+    "r1_v3/2022/full/electricity_192": {
+      "code": "48f42fbc60f7e3e9c07269dabeae3d8c173f9742dd44b2f5199afb24cbc6bca2",
+      "validation": "fafc1487d17f2b148d22976a1c629b249da822244a4fcaa80a3e43c723c2878f",
+      "checkpoint": "4c737da6a482f6018d70edbd4e21f9e767e83ad9ddbce49d083c84ce04320f81"
+    },
+    "r1_v3/2022/full/electricity_336": {
+      "code": "48f42fbc60f7e3e9c07269dabeae3d8c173f9742dd44b2f5199afb24cbc6bca2",
+      "validation": "ad8aaa81b289ffaed6edcf11c245346106c1df02ce4e9dae7480ba5b7c87d919",
+      "checkpoint": "cc5bd7619243777e31fa2b16f00d707fa7b6bf5529daffc43943f0738a6383d6"
+    },
+    "r1_v3/2022/full/electricity_720": {
+      "code": "48f42fbc60f7e3e9c07269dabeae3d8c173f9742dd44b2f5199afb24cbc6bca2",
+      "validation": "0174a369370c35b261ca1579b80e5eab9001cc31a4f34ab9ff1ff0ad0f858a1c",
+      "checkpoint": "990d9716923cdc46dfea84c07f84bbcbe2a4f7ee4c2888229d798ab8f59bee7c"
+    },
+    "r1_v3/2022/full/electricity_96": {
+      "code": "48f42fbc60f7e3e9c07269dabeae3d8c173f9742dd44b2f5199afb24cbc6bca2",
+      "validation": "66f4ee411f0850a3888cd35ae8e7fea3283c692c89f635550b019ad806cb6fa7",
+      "checkpoint": "f2750ac5a2356c8b6ab0d06019ae86e76d2d9c47adf977f46b0e1aaee7bbd429"
+    },
+    "r1_v3/2022/full/etth1_192": {
+      "code": "48f42fbc60f7e3e9c07269dabeae3d8c173f9742dd44b2f5199afb24cbc6bca2",
+      "validation": "0db3dc5206d2211bde01d96a67f860b0d57d5b1312ba1b8dafa01c3f78ba5ffe",
+      "checkpoint": "39492b70b4624737d79aa7952f92daa03b27063aeaf5b4b215a85ead16b39eb1"
+    },
+    "r1_v3/2022/full/etth1_336": {
+      "code": "48f42fbc60f7e3e9c07269dabeae3d8c173f9742dd44b2f5199afb24cbc6bca2",
+      "validation": "cd7510bc294549e527296f953dc4d655cac75dd5028e7b1310032e64c42e50a5",
+      "checkpoint": "da778c988380eb90eaab708c60ba9aea5ae543e6eda563b5527fb0fa37be676e"
+    },
+    "r1_v3/2022/full/etth1_720": {
+      "code": "48f42fbc60f7e3e9c07269dabeae3d8c173f9742dd44b2f5199afb24cbc6bca2",
+      "validation": "74139b52f3266dc0f1fba2a1388e8cefc2959b2186876f566e948bd85822b578",
+      "checkpoint": "700ef4d1c332adc74d5dfa29cf6c0f5db4a7ae74afc54b131d417cd0e185fdb7"
+    },
+    "r1_v3/2022/full/etth1_96": {
+      "code": "48f42fbc60f7e3e9c07269dabeae3d8c173f9742dd44b2f5199afb24cbc6bca2",
+      "validation": "eff2b3daf0940f49bc6b2ef7309590eb844e6d74528a7e0e1fa90445582f35a4",
+      "checkpoint": "ca1a69c7a30d77dff6c4eab70558a2166361534790d724dcc51a000b3cb96bb6"
+    },
+    "r1_v3/2022/full/etth2_192": {
+      "code": "48f42fbc60f7e3e9c07269dabeae3d8c173f9742dd44b2f5199afb24cbc6bca2",
+      "validation": "8c9dfb2abf41f09a1cd5b8c99582ebded2f24b11e516b4084f03c9f6d54496cf",
+      "checkpoint": "841f64de1dd12851e56db9a12548ef80876f8b6fa1221d1bd122be74abea1645"
+    },
+    "r1_v3/2022/full/etth2_336": {
+      "code": "48f42fbc60f7e3e9c07269dabeae3d8c173f9742dd44b2f5199afb24cbc6bca2",
+      "validation": "6fd69543d01bd6d37f5b8b99883aa81194a3a18bb035342e21c0626281a667a8",
+      "checkpoint": "cff603808b9624382c07ff53cdabb29a7c798f65d3d3d28b124fcc7fc26e5358"
+    },
+    "r1_v3/2022/full/etth2_720": {
+      "code": "48f42fbc60f7e3e9c07269dabeae3d8c173f9742dd44b2f5199afb24cbc6bca2",
+      "validation": "73e7b990f608a906ca07e3183f60bce717a34d812dc02d6eb66216624d52456b",
+      "checkpoint": "26bcaec3c8f6d1c267797e4d00d21111da397ea6c5ea4a350887a31a87c987ee"
+    },
+    "r1_v3/2022/full/etth2_96": {
+      "code": "48f42fbc60f7e3e9c07269dabeae3d8c173f9742dd44b2f5199afb24cbc6bca2",
+      "validation": "c41336a1cdb73dc81954a50fe4769ccd4df78b965883ff5e2fed63be23bb314d",
+      "checkpoint": "4b3212e8703218d6594509d8209b3ab97ec9e7cc9a41693c27ded125a48eab65"
+    },
+    "r1_v3/2022/full/ettm2_192": {
+      "code": "48f42fbc60f7e3e9c07269dabeae3d8c173f9742dd44b2f5199afb24cbc6bca2",
+      "validation": "457bab5ef9df614d912b75f4c38a2b856a22dca2a5b75ed8172dac9890a19144",
+      "checkpoint": "96eacd38b977efa6a211273ef7b120c4244834fc89e1ef7c41a62e6b866aa1f8"
+    },
+    "r1_v3/2022/full/ettm2_336": {
+      "code": "48f42fbc60f7e3e9c07269dabeae3d8c173f9742dd44b2f5199afb24cbc6bca2",
+      "validation": "7da9d15ace29dd251bef5ffbe5e0cd26b8856d02fb24a9a366b1b77a90f8cc53",
+      "checkpoint": "d448c51e8fd30056aed285b40fc19888888324e1156a9da8a3441b800977c12a"
+    },
+    "r1_v3/2022/full/ettm2_720": {
+      "code": "48f42fbc60f7e3e9c07269dabeae3d8c173f9742dd44b2f5199afb24cbc6bca2",
+      "validation": "a229bbfa2c6e1b2db21ac62ec9c5e43397c7801f5f40ea2b839b1bf3ed317ff8",
+      "checkpoint": "7e30249a92ea9ee4be66963568a525db3a0498f1273a208440dc7fc097111ac2"
+    },
+    "r1_v3/2022/full/ettm2_96": {
+      "code": "48f42fbc60f7e3e9c07269dabeae3d8c173f9742dd44b2f5199afb24cbc6bca2",
+      "validation": "5473b46cda6ef822a4e19e1a8ac2084a2753df8eee5e403b4366234e3e4f2e66",
+      "checkpoint": "ed3dea5f45d11e565fe24cd2ce86af18ac5c03b963e096b8542973d16f094c16"
+    },
+    "r1_v3/2022/full/exchange_rate_192": {
+      "code": "48f42fbc60f7e3e9c07269dabeae3d8c173f9742dd44b2f5199afb24cbc6bca2",
+      "validation": "91e1520704f8d805487d6204d6f5cc6cb9e52d801a34b8d9be0e158813c0b5db",
+      "checkpoint": "784e711c1da95f5b714b2ccf52b145353e9daa5f31db5acd69aa4ae2f674f673"
+    },
+    "r1_v3/2022/full/exchange_rate_336": {
+      "code": "48f42fbc60f7e3e9c07269dabeae3d8c173f9742dd44b2f5199afb24cbc6bca2",
+      "validation": "ef0a87b3978ea5c896dd2aa1704cf91d306544115b6884af7ac4a797f6ae0811",
+      "checkpoint": "75bc0b48941f4aa24938e61938e20ef3dd0f65dd8de8f32598c3f574a19a6819"
+    },
+    "r1_v3/2022/full/exchange_rate_720": {
+      "code": "48f42fbc60f7e3e9c07269dabeae3d8c173f9742dd44b2f5199afb24cbc6bca2",
+      "validation": "2dbc09dde3f4d39b51f3ea43706e49cf4790ad30047fe76e3adb4c220bebacef",
+      "checkpoint": "d166db7f5667ae0c7a0298ddcf407c05a0834d715f441a45a7f24d3f0b5936e7"
+    },
+    "r1_v3/2022/full/exchange_rate_96": {
+      "code": "48f42fbc60f7e3e9c07269dabeae3d8c173f9742dd44b2f5199afb24cbc6bca2",
+      "validation": "122892d27204ec2363de063205c9a78223ca7982770237c506234560b89b732b",
+      "checkpoint": "4a18775e3a41d94320556a1044050f153e09d77ec65b6c13f26711464ade1050"
+    },
+    "r1_v3/2022/full/weather_192": {
+      "code": "48f42fbc60f7e3e9c07269dabeae3d8c173f9742dd44b2f5199afb24cbc6bca2",
+      "validation": "a6012cc8eeaf528ca4b5a344a4f46e1d489d07fe54e7b5d4ff308aff5e6b888c",
+      "checkpoint": "bd5dfe683b328aae5f121b2ce6ada81cba49be89249cc39d160a889396681424"
+    },
+    "r1_v3/2022/full/weather_336": {
+      "code": "48f42fbc60f7e3e9c07269dabeae3d8c173f9742dd44b2f5199afb24cbc6bca2",
+      "validation": "98da1b960fba3948dbcf6a77b04c78b47843ebf172302a91c2b8891186204dbc",
+      "checkpoint": "2295edfb7a85ee8ec0d8be922652cafe2c7f3005db9c714f5b0e594edc048d6d"
+    },
+    "r1_v3/2022/full/weather_720": {
+      "code": "48f42fbc60f7e3e9c07269dabeae3d8c173f9742dd44b2f5199afb24cbc6bca2",
+      "validation": "02ddb6f96e4533a980fb46fa28f1a21aa4c5b1bf81bf62886b058201f8c7d313",
+      "checkpoint": "a638723af13ebff60f46266c83cee76b1b3a2ebf9cad17ab9d151286a86c0429"
+    },
+    "r1_v3/2022/full/weather_96": {
+      "code": "48f42fbc60f7e3e9c07269dabeae3d8c173f9742dd44b2f5199afb24cbc6bca2",
+      "validation": "10b6a49ccffecdac349a854d23110fcddc8d80cee2b6a7d9474a2b3dc65a52fe",
+      "checkpoint": "c476b8bb1db56331905d6a9c3e58d08388b97bf7fa3b2350542aff094a8c6aaa"
+    },
+    "r1_v3/2023/full/electricity_192": {
+      "code": "2e0fc3d608fd3ca4a1c4532a6f91d19d7b68a8daae875f2e37585bba736d29f1",
+      "validation": "2d0f8eb96c9ef72d31d61e24d470b1658be8f6227605dfd8757120721ee129b2",
+      "checkpoint": "e28339fe52cf6ddeea9a52a2085e45a654bab03e5a23173d85e778c17364de75"
+    },
+    "r1_v3/2023/full/electricity_336": {
+      "code": "2e0fc3d608fd3ca4a1c4532a6f91d19d7b68a8daae875f2e37585bba736d29f1",
+      "validation": "427d7dd6b008ceaadfebf1872dd7b68ea271b275e3fc5811a86a68e7c325f267",
+      "checkpoint": "fe90ee1d0cc067ffaf62ad73a065c952c00232f00ea8c4479b38e4860953ec96"
+    },
+    "r1_v3/2023/full/electricity_720": {
+      "code": "2e0fc3d608fd3ca4a1c4532a6f91d19d7b68a8daae875f2e37585bba736d29f1",
+      "validation": "39b79c5781b16b6ad7efeebeeb98c312d0d1055ee6cfae37a5ac6295c45f0aea",
+      "checkpoint": "b6ce483ac39191642b862939e69c2531bccc93ffb120ee05d7a33e7ad973c31c"
+    },
+    "r1_v3/2023/full/electricity_96": {
+      "code": "2e0fc3d608fd3ca4a1c4532a6f91d19d7b68a8daae875f2e37585bba736d29f1",
+      "validation": "71265dfa80a4643459f5e26e9242ad785c413f7e8c4f477c548abc3ed29a01d3",
+      "checkpoint": "7f93cd00d3431087f6bf1a855331444d46067e4079e36e1ba430bfd3d4ed7dd7"
+    },
+    "r1_v3/2023/full/etth1_192": {
+      "code": "2e0fc3d608fd3ca4a1c4532a6f91d19d7b68a8daae875f2e37585bba736d29f1",
+      "validation": "b9ba9844ecedef9354d69c5f28aa17f19161a528a0a707fcaa656d9088651714",
+      "checkpoint": "e0a5dd591b72fce391dfe358a72f39fcdae3b3b9c72484f0fbd7722cbf1c08ea"
+    },
+    "r1_v3/2023/full/etth1_336": {
+      "code": "2e0fc3d608fd3ca4a1c4532a6f91d19d7b68a8daae875f2e37585bba736d29f1",
+      "validation": "87743ad2a9c7f4ea19f8921a19fc508114c6102dfee7a413d490a27d4ea381c7",
+      "checkpoint": "4956bdd46cd2044fa40d836a1b7e5fb3f574c9895ddd0b433d4817f8fbcb9247"
+    },
+    "r1_v3/2023/full/etth1_720": {
+      "code": "2e0fc3d608fd3ca4a1c4532a6f91d19d7b68a8daae875f2e37585bba736d29f1",
+      "validation": "e0ef878f8779a10e38d80aaaa87dd0aba921e3a8fad900043d70b0ad86264e8f",
+      "checkpoint": "9b118fe71be3893430f707974f4426cc1a6f2e0ed018e45795bab136167afec1"
+    },
+    "r1_v3/2023/full/etth1_96": {
+      "code": "2e0fc3d608fd3ca4a1c4532a6f91d19d7b68a8daae875f2e37585bba736d29f1",
+      "validation": "fb5680a581459b71117612d470a8417b83aa3b85e5858e949978532d95b821be",
+      "checkpoint": "f0c39d4e9a84e1b75a55aa2cac3497d5e30066e98c0b71fda6f71e4d9997b2a9"
+    },
+    "r1_v3/2023/full/etth2_192": {
+      "code": "2e0fc3d608fd3ca4a1c4532a6f91d19d7b68a8daae875f2e37585bba736d29f1",
+      "validation": "2025e71494a3db05ecb5709de40a519f5d95e722eed4d7ba78e6569001a7e00a",
+      "checkpoint": "2270e3984e0c8f407ea3f34ce6a67a0fcc9abbe7646a5934ca61849ae50af026"
+    },
+    "r1_v3/2023/full/etth2_336": {
+      "code": "2e0fc3d608fd3ca4a1c4532a6f91d19d7b68a8daae875f2e37585bba736d29f1",
+      "validation": "6704d3de79b034671c96f33b489aced7aac043f1b2e5f65aa72ccc81bac10970",
+      "checkpoint": "6e0b6f13c7f236d1d36eaf1e0b50b8e832a335d11c51d8369a36a7ebdc25561a"
+    },
+    "r1_v3/2023/full/etth2_720": {
+      "code": "2e0fc3d608fd3ca4a1c4532a6f91d19d7b68a8daae875f2e37585bba736d29f1",
+      "validation": "6d249dc937011fed3375f46b83929995d27542cd8ca0bb03f145fac25b1f10f6",
+      "checkpoint": "bf9c28531cac710d9a4e4972e4c611beba20d6b7f18912a24dc7fe03c65b9d30"
+    },
+    "r1_v3/2023/full/etth2_96": {
+      "code": "2e0fc3d608fd3ca4a1c4532a6f91d19d7b68a8daae875f2e37585bba736d29f1",
+      "validation": "c58c4e405a30eae1cdf3fbc07befdae8c0ce76a44a7248fa0c313fa01923c9bd",
+      "checkpoint": "4c2e481aacb82b306d0afedf85f73952cc10aeb4b070af73d703049f2401d28c"
+    },
+    "r1_v3/2023/full/ettm2_192": {
+      "code": "2e0fc3d608fd3ca4a1c4532a6f91d19d7b68a8daae875f2e37585bba736d29f1",
+      "validation": "2c025fd26cb92b246d6240beab74efc1a62c035c98bd96d8714e20001665b887",
+      "checkpoint": "14ac871c85b7fc1500eef2b9b31da2db917d7c6274227591f68313f29159ff1d"
+    },
+    "r1_v3/2023/full/ettm2_336": {
+      "code": "2e0fc3d608fd3ca4a1c4532a6f91d19d7b68a8daae875f2e37585bba736d29f1",
+      "validation": "8e36ed731acff5482608f081ac1116527b0ff822cea2aec9db3a68e2b614448d",
+      "checkpoint": "97f2973fe65d9a334c21058e9179d7b8245f5bc1adf9aea133deebf42ded8cba"
+    },
+    "r1_v3/2023/full/ettm2_720": {
+      "code": "2e0fc3d608fd3ca4a1c4532a6f91d19d7b68a8daae875f2e37585bba736d29f1",
+      "validation": "6642c8a7681f9d12082e23d12247345c0e4b5406a5f57ff05e52fcc2e4add5d4",
+      "checkpoint": "aaf1be0c61c1f8dbc596cdbe2b8bda8d4274f8cee16b9570cac2b9adb412e705"
+    },
+    "r1_v3/2023/full/ettm2_96": {
+      "code": "2e0fc3d608fd3ca4a1c4532a6f91d19d7b68a8daae875f2e37585bba736d29f1",
+      "validation": "352835c70f6b0d701efaecd864a440001355d282324c2b0d1fe670eb60af5251",
+      "checkpoint": "2fed0463186e0bdfd17373780a4f86391fd51535d92579b0f993aa74f9f804a3"
+    },
+    "r1_v3/2023/full/exchange_rate_192": {
+      "code": "2e0fc3d608fd3ca4a1c4532a6f91d19d7b68a8daae875f2e37585bba736d29f1",
+      "validation": "5228ad827fcf50439dc89adbe66571cfe4166fdf49b29458191f692a8ee3d29e",
+      "checkpoint": "226d7bca16858450d1230f3f1ac26dbbf7fd2df9a70ca530113fb378ad725655"
+    },
+    "r1_v3/2023/full/exchange_rate_336": {
+      "code": "2e0fc3d608fd3ca4a1c4532a6f91d19d7b68a8daae875f2e37585bba736d29f1",
+      "validation": "30ac3945452d2a92c67293a093fe0454761014da75e5e21842253d2b0f250d32",
+      "checkpoint": "d1f9cd2f48c4e768be691f4849a697312adfd0c1527c4d9ee4d944c9c5e105c1"
+    },
+    "r1_v3/2023/full/exchange_rate_720": {
+      "code": "2e0fc3d608fd3ca4a1c4532a6f91d19d7b68a8daae875f2e37585bba736d29f1",
+      "validation": "4c3d9870a532cca71a43711f351e3a90da18c45e778d85302316bee1ecea17cb",
+      "checkpoint": "7bab8e4b691005d8e96c3f4d2dc9a5c057a3e3ab88b2124d31a2dbcb6fc24e31"
+    },
+    "r1_v3/2023/full/exchange_rate_96": {
+      "code": "2e0fc3d608fd3ca4a1c4532a6f91d19d7b68a8daae875f2e37585bba736d29f1",
+      "validation": "488e3f86a64854260a0691740299d8948cafb52eb0966d30bf380fb5b46802b0",
+      "checkpoint": "9705e1245b08d699e367c35cb97bca048befce0e8c3160e24c5ed65544791695"
+    },
+    "r1_v3/2023/full/weather_192": {
+      "code": "2e0fc3d608fd3ca4a1c4532a6f91d19d7b68a8daae875f2e37585bba736d29f1",
+      "validation": "e252bbc12bb638742c5be9ed631cc9d535c1726126258eac54c47815bbe71395",
+      "checkpoint": "bc5025636310d36424dd23932d062dd570605a4c74fe64f273c6e829d3e1be87"
+    },
+    "r1_v3/2023/full/weather_336": {
+      "code": "2e0fc3d608fd3ca4a1c4532a6f91d19d7b68a8daae875f2e37585bba736d29f1",
+      "validation": "6fad8af8bc09f8bc127da5f31371044cd02a8f6354aebcd23f93a1a9f94cd83a",
+      "checkpoint": "6e713782b8a12208a7983585910129156494f82b7d6896e1e13a36f616b45b14"
+    },
+    "r1_v3/2023/full/weather_720": {
+      "code": "2e0fc3d608fd3ca4a1c4532a6f91d19d7b68a8daae875f2e37585bba736d29f1",
+      "validation": "84e55734a7a92b76995fc30b1e6d0e4cb1b6ebb5fb2b5603dba45534b488f643",
+      "checkpoint": "e38d06fef065e6b5fbed90f27d4330e50f045f85550e98e68a4160728575e323"
+    },
+    "r1_v3/2023/full/weather_96": {
+      "code": "2e0fc3d608fd3ca4a1c4532a6f91d19d7b68a8daae875f2e37585bba736d29f1",
+      "validation": "a138682dd736e707a3ad0e5e0138a58c0df04ed5ab59117d0ecfab6dc3814588",
+      "checkpoint": "d02a73b703c0ac9c0f953007fd9de6c8ce20aafe1eaabec8d7a83ee2590f7440"
+    },
+    "r2_v3/2022/full/electricity_192": {
+      "code": "5f3ecd9ed44f7fe5d6481bf73141318370ca0c1b1c15ac07502ea4644e0a5313",
+      "validation": "f496d91dee9b1d1e6d01af2faafe7546355abaeff0d9f4f236839cba1a70a522",
+      "checkpoint": "4d9e4e541e94d39eb19ba864477cc6cfed1f06ddd1b828386df2408d3be0228b"
+    },
+    "r2_v3/2022/full/electricity_336": {
+      "code": "5f3ecd9ed44f7fe5d6481bf73141318370ca0c1b1c15ac07502ea4644e0a5313",
+      "validation": "b47df1ff99898b1802d340c738ffd4278dfb71e21f258d028a9712bd27883e0d",
+      "checkpoint": "f5e3ec995663b52e0c7650e335930004db51a84fd1130a6053aec99885ff982f"
+    },
+    "r2_v3/2022/full/electricity_720": {
+      "code": "5f3ecd9ed44f7fe5d6481bf73141318370ca0c1b1c15ac07502ea4644e0a5313",
+      "validation": "d1569b84e16b370ba59cf1145021592c40037de35a68e2f0b12398de2bf9e00a",
+      "checkpoint": "34ba1407439bdd4aed9228c232088fbf00ccb2b5b706354838cd00e0796f1cbd"
+    },
+    "r2_v3/2022/full/electricity_96": {
+      "code": "5f3ecd9ed44f7fe5d6481bf73141318370ca0c1b1c15ac07502ea4644e0a5313",
+      "validation": "6dffa40e57e80bf260c42779624474f225d64fd3b1be91ab4301804ba9d90c53",
+      "checkpoint": "4a8a8c0b665a841d072c923dba3d0fa863f633b7a37ab6c12dc376668e3df1fe"
+    },
+    "r2_v3/2022/full/etth1_192": {
+      "code": "5f3ecd9ed44f7fe5d6481bf73141318370ca0c1b1c15ac07502ea4644e0a5313",
+      "validation": "d8a362a64db0e2630b1c7d63b97d888e026d24df15f750c2c768c722c989026f",
+      "checkpoint": "e89bbf5109560eee261072895065bad80f803c02a6cc9d53fb48718c398ddd5f"
+    },
+    "r2_v3/2022/full/etth1_336": {
+      "code": "5f3ecd9ed44f7fe5d6481bf73141318370ca0c1b1c15ac07502ea4644e0a5313",
+      "validation": "13321cbc4fccc8fd9932dbad12a55cf18416890b4f7333af314b0f353987488b",
+      "checkpoint": "54ced5a3ef41386af5e1701a6911f3bd31680475583a3406bd8f9b7a55226304"
+    },
+    "r2_v3/2022/full/etth1_720": {
+      "code": "5f3ecd9ed44f7fe5d6481bf73141318370ca0c1b1c15ac07502ea4644e0a5313",
+      "validation": "8f030022028e8c1edb1db6845df0a6f8a7ef55fc173365fb363075a7187ea17f",
+      "checkpoint": "e0c3d6b24d252f64150f0b99813dcf98e239d8c705adb7336d6aa840e62ddf5b"
+    },
+    "r2_v3/2022/full/etth1_96": {
+      "code": "5f3ecd9ed44f7fe5d6481bf73141318370ca0c1b1c15ac07502ea4644e0a5313",
+      "validation": "2323375859c0e23bf157540731f1cf0f9f2ed7644a46e2597b9dded7d0116cc5",
+      "checkpoint": "26e4deb5b6e854e83f72fca3327b7dd62e1ffb87a05d8f08d36b731e0beb14ee"
+    },
+    "r2_v3/2022/full/etth2_192": {
+      "code": "5f3ecd9ed44f7fe5d6481bf73141318370ca0c1b1c15ac07502ea4644e0a5313",
+      "validation": "43cb9ff765f80c3e9024d4e6993c8889621f2d0eac18118bad1c2a0bf7aefbf0",
+      "checkpoint": "318e2e7788b9e8e0b1183bdffc56c2de2ca7b1eddc197467a4e8b0becaf6951e"
+    },
+    "r2_v3/2022/full/etth2_336": {
+      "code": "5f3ecd9ed44f7fe5d6481bf73141318370ca0c1b1c15ac07502ea4644e0a5313",
+      "validation": "da571a3040f7116d89a08913e59a0d9206c2bc780ccfca88aac26160e126abae",
+      "checkpoint": "b7472ea6ad483e8a83b1c6323196064892a7eb7e92e724f00e8750eafc8fd6b8"
+    },
+    "r2_v3/2022/full/etth2_720": {
+      "code": "5f3ecd9ed44f7fe5d6481bf73141318370ca0c1b1c15ac07502ea4644e0a5313",
+      "validation": "974440e244e567fada8e562e82a12e50c7964e5d392c649fd0dad90676041572",
+      "checkpoint": "486e383836ad81436c73aee016870f2166f8073f53e7e199026d42eb415ad7b9"
+    },
+    "r2_v3/2022/full/etth2_96": {
+      "code": "5f3ecd9ed44f7fe5d6481bf73141318370ca0c1b1c15ac07502ea4644e0a5313",
+      "validation": "f92a569d0cc9b3a0e3225d1a5bb49d69324ac48c067774af65c6fedb34a0e5a6",
+      "checkpoint": "dd821828dba04fb9f7c0f6e3d05598750204d652f47dadc5ae7b2c65e6157663"
+    },
+    "r2_v3/2022/full/ettm2_192": {
+      "code": "5f3ecd9ed44f7fe5d6481bf73141318370ca0c1b1c15ac07502ea4644e0a5313",
+      "validation": "361ebe3e585ceae67979ef611a9489a6749b4c58dfba11ba21ee19393e964b78",
+      "checkpoint": "601a1e0bb04d3abb9a1d837c3ed081164aad35608a220d9c27bca758d0f42ee6"
+    },
+    "r2_v3/2022/full/ettm2_336": {
+      "code": "5f3ecd9ed44f7fe5d6481bf73141318370ca0c1b1c15ac07502ea4644e0a5313",
+      "validation": "2cda60fa54523e4415c69144bdf0bedce33f85a3631437d95abc300215f4f199",
+      "checkpoint": "b203a97eb254edd439bfa280572cfe4fbb0fbd965a71fe6b1e0bfb06087f0472"
+    },
+    "r2_v3/2022/full/ettm2_720": {
+      "code": "5f3ecd9ed44f7fe5d6481bf73141318370ca0c1b1c15ac07502ea4644e0a5313",
+      "validation": "7a03a2bdb924ae567a2827085fa3d94b8da7e361b7950f33d589c3fd94db47f2",
+      "checkpoint": "d4a475d1d5fa40bfc5e00cc991ddb96dc884deb1d41aa903891674055412af98"
+    },
+    "r2_v3/2022/full/ettm2_96": {
+      "code": "5f3ecd9ed44f7fe5d6481bf73141318370ca0c1b1c15ac07502ea4644e0a5313",
+      "validation": "900552d55ad65fd37aa107fd1479eaf0b8ae22d428c31e92ef6bdb2a1a12e146",
+      "checkpoint": "7e52fc7873b526078e7bbddc6c84f7dd006cd4deda431585b76598c3be9edee9"
+    },
+    "r2_v3/2022/full/exchange_rate_192": {
+      "code": "5f3ecd9ed44f7fe5d6481bf73141318370ca0c1b1c15ac07502ea4644e0a5313",
+      "validation": "0f2dacc9b62ea701fe6233a63fd0fb50424346bf6039e62afad4933f185e6c07",
+      "checkpoint": "ac21dd6a67e51b4f40c1441fa74649065f27a23e7b6fca3c23d13ee31c58f073"
+    },
+    "r2_v3/2022/full/exchange_rate_336": {
+      "code": "5f3ecd9ed44f7fe5d6481bf73141318370ca0c1b1c15ac07502ea4644e0a5313",
+      "validation": "8985b29873bfd950a04acf032dd9689b8b69f4262b9fa5ad238312e627856f1f",
+      "checkpoint": "0c5d6a265177e80b8237c64d94613c77ee24dc4b5c1efeae9045411fc87fd469"
+    },
+    "r2_v3/2022/full/exchange_rate_720": {
+      "code": "5f3ecd9ed44f7fe5d6481bf73141318370ca0c1b1c15ac07502ea4644e0a5313",
+      "validation": "a0271d2a46d02f470e4d7c67daf4f9f62e86d634efc5206e15fd2b684d3e7d41",
+      "checkpoint": "3c53cfc83e0432aca5462109eb684ca414556b0a8f270fb6034acaf685d57c3c"
+    },
+    "r2_v3/2022/full/exchange_rate_96": {
+      "code": "5f3ecd9ed44f7fe5d6481bf73141318370ca0c1b1c15ac07502ea4644e0a5313",
+      "validation": "6cdee6f5e8e497ef2d6df6a87b77b95c0b1574c653b54c821dd370457fe24c0d",
+      "checkpoint": "14e833fb2a5375cb4dc7f90902d9db608f685dd0135ebe1d34c7afe09cd58412"
+    },
+    "r2_v3/2022/full/weather_192": {
+      "code": "5f3ecd9ed44f7fe5d6481bf73141318370ca0c1b1c15ac07502ea4644e0a5313",
+      "validation": "f086d0af1f08bbdf1208d9470cfedb766ca0024846bf0d3a0c1a54f9dec7bf50",
+      "checkpoint": "84769515c90e59fa6e9d319174ae6e00d3c0229aebdc4c214c6f10df47dbc81a"
+    },
+    "r2_v3/2022/full/weather_336": {
+      "code": "5f3ecd9ed44f7fe5d6481bf73141318370ca0c1b1c15ac07502ea4644e0a5313",
+      "validation": "1ca1b605c72b0055be83a41905eddb6d46e310a3ecd4c5257f34a29d106456a2",
+      "checkpoint": "edb8099dc84cad0b9fcd91f601d8d65c2c73f4388cceca5fa82d559a1835c7c0"
+    },
+    "r2_v3/2022/full/weather_720": {
+      "code": "5f3ecd9ed44f7fe5d6481bf73141318370ca0c1b1c15ac07502ea4644e0a5313",
+      "validation": "256890fe959045d1d095a1cd688c850f6b5cbfbe5dd44ad5ccb5342b786cb72e",
+      "checkpoint": "c4f8a55d25b921a8aeba7d0e26cffed15e8ffaaf740cba341f438b1cc8aeb6a5"
+    },
+    "r2_v3/2022/full/weather_96": {
+      "code": "5f3ecd9ed44f7fe5d6481bf73141318370ca0c1b1c15ac07502ea4644e0a5313",
+      "validation": "781f21e9093f2f68e57287686512317db48acfe6206af54e56ef6988a3fca1ed",
+      "checkpoint": "e210370070bfddc345279138bf15f203262ce45010c1f8499eb4fb98704a74fa"
+    },
+    "r2_v3/2023/full/electricity_192": {
+      "code": "9ff89fd975ee3a50465c55b6f8a02093c8dcc00b72b29913baaeb06279bee74d",
+      "validation": "ae44509fc68cbdc8f77c27d335e7f55ca0c099d5424fa9e762c4e0dd27b26206",
+      "checkpoint": "052f3e61a45e725c749cfe1f237a5e749c9129fb82499155ad0c1cca76d02754"
+    },
+    "r2_v3/2023/full/electricity_336": {
+      "code": "9ff89fd975ee3a50465c55b6f8a02093c8dcc00b72b29913baaeb06279bee74d",
+      "validation": "e4372cf5f2ede7ece12d59ed20b85727236637cea47ece3dd973a7406e2ddef9",
+      "checkpoint": "eaa8bbb942e1f70e40a1b15d00cfde37c565cc5f9bea8dcb5ccac41a865e4977"
+    },
+    "r2_v3/2023/full/electricity_720": {
+      "code": "9ff89fd975ee3a50465c55b6f8a02093c8dcc00b72b29913baaeb06279bee74d",
+      "validation": "ac6d10450a50ad88fdd12424718a802cf4b5e682790449df7db47169d385a431",
+      "checkpoint": "50bf7a9021e33b22bf63890db3a581c7457b79160dbe476d71020ecfd2fdffe2"
+    },
+    "r2_v3/2023/full/electricity_96": {
+      "code": "9ff89fd975ee3a50465c55b6f8a02093c8dcc00b72b29913baaeb06279bee74d",
+      "validation": "942309416f1bb4b5af4087801017780b3d827632e064c5e5ce3bd8c4bef4434f",
+      "checkpoint": "69eb70fa911833fba0eb5dbf029e6997c5d0f15dabcb6733c4eb18470f7dc405"
+    },
+    "r2_v3/2023/full/etth1_192": {
+      "code": "9ff89fd975ee3a50465c55b6f8a02093c8dcc00b72b29913baaeb06279bee74d",
+      "validation": "514edc8b808cf8ce15ea053fbc482d4921777997babf4d6d8cc6ccb1f56a1af9",
+      "checkpoint": "d47c879bd9cbf23e1914e8562e9d72f2bc3fd617e754afe2ec5f506f19b980b5"
+    },
+    "r2_v3/2023/full/etth1_336": {
+      "code": "9ff89fd975ee3a50465c55b6f8a02093c8dcc00b72b29913baaeb06279bee74d",
+      "validation": "95f373f5061cce35e2b5cafa43f072ff08448633097395274d1bed7397a74952",
+      "checkpoint": "a57e6b88f4a27527cc8c3941914ff7889011996132fa4a57196da688e66f388d"
+    },
+    "r2_v3/2023/full/etth1_720": {
+      "code": "9ff89fd975ee3a50465c55b6f8a02093c8dcc00b72b29913baaeb06279bee74d",
+      "validation": "340fc6b559669a08147ea662b1d0b0f875a0f671a1e36869a5cafe8da93c0e10",
+      "checkpoint": "3d106365b6653fcf179a8598539def86818d18e0086e3a469c53dc6b98cd5a2e"
+    },
+    "r2_v3/2023/full/etth1_96": {
+      "code": "9ff89fd975ee3a50465c55b6f8a02093c8dcc00b72b29913baaeb06279bee74d",
+      "validation": "07cad47cc8664b719d40ac167e7e4e5afa4d9d815a81626a6ff20acbd9d80d0c",
+      "checkpoint": "7258fae31336291bea240e9f0d8dd4abb91ce40591ee6f8d26ab8b6d95a4c6d3"
+    },
+    "r2_v3/2023/full/etth2_192": {
+      "code": "9ff89fd975ee3a50465c55b6f8a02093c8dcc00b72b29913baaeb06279bee74d",
+      "validation": "bcfca58e92bfe7e57b8deea0b973fdf0d38bc27ea525922a2a5391e7215e4274",
+      "checkpoint": "9fdddff92019f5ae087e7ab3ba8c9c5119c6a8992f4a964f4c2a3352b17768c4"
+    },
+    "r2_v3/2023/full/etth2_336": {
+      "code": "9ff89fd975ee3a50465c55b6f8a02093c8dcc00b72b29913baaeb06279bee74d",
+      "validation": "ba5c97274dc603a8ffd8bdff0b8c2b2404bfc2dc5d908197e40d19c35d40bd5c",
+      "checkpoint": "7e5b4d4cefe19f9251f57e11ba143fcd9020b1b0dacfa532175f072502a6b9c0"
+    },
+    "r2_v3/2023/full/etth2_720": {
+      "code": "9ff89fd975ee3a50465c55b6f8a02093c8dcc00b72b29913baaeb06279bee74d",
+      "validation": "58c4a4a09a4fa9116e63e37a6abcbd19d21ff0e95b38b8b6cd574b686c94c2c4",
+      "checkpoint": "a2524e9880937bd562dc3b3e9a9e6ff29e18b9215084232268bbbe290f69fc37"
+    },
+    "r2_v3/2023/full/etth2_96": {
+      "code": "9ff89fd975ee3a50465c55b6f8a02093c8dcc00b72b29913baaeb06279bee74d",
+      "validation": "37c5a006f80302c07f3d9dd291091c5e29e9ff5bab42123af98f7586b724ce83",
+      "checkpoint": "9298e61ec0b673bc428afeab857d80882717a33840e0271d91b5b6b30e2f0391"
+    },
+    "r2_v3/2023/full/ettm2_192": {
+      "code": "9ff89fd975ee3a50465c55b6f8a02093c8dcc00b72b29913baaeb06279bee74d",
+      "validation": "699527a9cb63e75f67021281ba83d56102a5920372862e8fdeb50a56c5e42d72",
+      "checkpoint": "567a1a2bac6045a4be987aa89a402a43948e6da1aa947c35620468af88ec785a"
+    },
+    "r2_v3/2023/full/ettm2_336": {
+      "code": "9ff89fd975ee3a50465c55b6f8a02093c8dcc00b72b29913baaeb06279bee74d",
+      "validation": "41404c0598b4d57f95fdd9526551f890419ae93e75110760e4db5d9257e91799",
+      "checkpoint": "2e61990bcfe4a2bb3a2662b1f87220e554b8d812e0d2dfe84cdbbea5fb6a4a57"
+    },
+    "r2_v3/2023/full/ettm2_720": {
+      "code": "9ff89fd975ee3a50465c55b6f8a02093c8dcc00b72b29913baaeb06279bee74d",
+      "validation": "29b37c96b116d1a58fef99efe28f20bfe3ead56ef8102f1b10bc217a21d3a809",
+      "checkpoint": "2aed1d91bb48080003c95aac3125c1559e6b68f1058670b6671efe7852fbad4b"
+    },
+    "r2_v3/2023/full/ettm2_96": {
+      "code": "9ff89fd975ee3a50465c55b6f8a02093c8dcc00b72b29913baaeb06279bee74d",
+      "validation": "0fe261a3ae26851e5972893a84f81441a6d7607e30ac8173f3ff681ee1375d64",
+      "checkpoint": "03536090302e38346589aa1b5ead1050558b647ccc14c6691c6ab20f45bc5cf7"
+    },
+    "r2_v3/2023/full/exchange_rate_192": {
+      "code": "9ff89fd975ee3a50465c55b6f8a02093c8dcc00b72b29913baaeb06279bee74d",
+      "validation": "690b543b6eb91ac80bcf0e81df52bdbe0c5c8a60579a478e6c41bfeeb8e83351",
+      "checkpoint": "65c386fdf7f1927c78e0fd5b449bbc9b45e892748d18d8c9b9cedf92acafbb86"
+    },
+    "r2_v3/2023/full/exchange_rate_336": {
+      "code": "9ff89fd975ee3a50465c55b6f8a02093c8dcc00b72b29913baaeb06279bee74d",
+      "validation": "7855ad95e5f5480dcffbcf307b68005a2b14d526862fdfce1db45af441bd8daf",
+      "checkpoint": "1f611b1c87ce66426536f8ec82c60f774f17ae2538ba9b8dc69e8eeffc521a0f"
+    },
+    "r2_v3/2023/full/exchange_rate_720": {
+      "code": "9ff89fd975ee3a50465c55b6f8a02093c8dcc00b72b29913baaeb06279bee74d",
+      "validation": "2ab2e65b60f2eb1dab75b456a694c75312e46a036f79696c139caf45a1556e22",
+      "checkpoint": "cf7e8577aeb713182ecad98dc71099fb018771b0dcd7c538335a8fdd37a5137c"
+    },
+    "r2_v3/2023/full/exchange_rate_96": {
+      "code": "9ff89fd975ee3a50465c55b6f8a02093c8dcc00b72b29913baaeb06279bee74d",
+      "validation": "500716280db82c0620ac62eb874eb6928c3a5ff3a0800d5e2b06c9990db511b3",
+      "checkpoint": "5b2acb630400288bd6f21289d17616db732081349a873bdefc050e1aed260892"
+    },
+    "r2_v3/2023/full/weather_192": {
+      "code": "9ff89fd975ee3a50465c55b6f8a02093c8dcc00b72b29913baaeb06279bee74d",
+      "validation": "2c3f869a8ca618f6f4429957e04f33f3d79491083075bfbc8c7256597eb2a7c8",
+      "checkpoint": "2e6ecaf597c4bf1247f0113802bd98bc7655a613bd8480687658f51e316cee8c"
+    },
+    "r2_v3/2023/full/weather_336": {
+      "code": "9ff89fd975ee3a50465c55b6f8a02093c8dcc00b72b29913baaeb06279bee74d",
+      "validation": "e4b521fd6db2af43ba5eda6a7ef01554cfea7775f4777773ccb236b0f6071d9f",
+      "checkpoint": "5e89cdbfe10645d5e3676317a04fc6c4d2d180523211b4c2f83ad7aed79ada4b"
+    },
+    "r2_v3/2023/full/weather_720": {
+      "code": "9ff89fd975ee3a50465c55b6f8a02093c8dcc00b72b29913baaeb06279bee74d",
+      "validation": "619db3668ac103841a354a20c7d17c5d52be34fd1641cb6887b8b127b72e2a90",
+      "checkpoint": "c6efe31ef38b7b95fea23246248733596467ed190ff15ed3e177b47737418735"
+    },
+    "r2_v3/2023/full/weather_96": {
+      "code": "9ff89fd975ee3a50465c55b6f8a02093c8dcc00b72b29913baaeb06279bee74d",
+      "validation": "5ef040f0bfc816a17694ce1c53b39c82b38c3810f61a7d36d3ffaf0abab85fe1",
+      "checkpoint": "4224c037d96dc1d376c00af0f202e817482561bc991c774bd87f0f2d9cda11d0"
+    },
+    "r3_s11/2022/full/electricity_192": {
+      "code": "ab41e3f25929b57bf400457593d1299d4beb3bd6af5e120f9f2e0ed7ceb70010",
+      "validation": "6a59b6738ead8eae99e7cd972993da73f65b6b777d0176c2a57e75ce51cb0848",
+      "checkpoint": "72a3dbaeb2cac223bd637878634d45790d82a201584d2021b5fc74ae16d02336"
+    },
+    "r3_s11/2022/full/electricity_336": {
+      "code": "ab41e3f25929b57bf400457593d1299d4beb3bd6af5e120f9f2e0ed7ceb70010",
+      "validation": "6b09b2b94a31f87fb9a09f170b7a8e60c88cb6bafacbe6628027c3e4f88b3bea",
+      "checkpoint": "ba94ea4321b2e222c56e321e27d6a683853b8fe836a0532ed5d9caa0aa45770e"
+    },
+    "r3_s11/2022/full/electricity_720": {
+      "code": "ab41e3f25929b57bf400457593d1299d4beb3bd6af5e120f9f2e0ed7ceb70010",
+      "validation": "d03025087727690eb818f9b316cc0bdb7f33c5a14a84b997aae299deeb35b17c",
+      "checkpoint": "b0e02db043f0b54a762fd1ee670803c24e088149aa9e5987e8b136de6b8bfc0d"
+    },
+    "r3_s11/2022/full/electricity_96": {
+      "code": "ab41e3f25929b57bf400457593d1299d4beb3bd6af5e120f9f2e0ed7ceb70010",
+      "validation": "2c717ef6f570ea9292dfa9b09477881d7684e1fef4c5ff3d5addccac391eaedd",
+      "checkpoint": "de3bb5eecaf77a136fb9ab7f382e9bb58370f33cfd03c7d296008376e95741fc"
+    },
+    "r3_s11/2022/full/etth1_192": {
+      "code": "ab41e3f25929b57bf400457593d1299d4beb3bd6af5e120f9f2e0ed7ceb70010",
+      "validation": "554c049ab5b16e3ae91818cbee8d7c1859a65d496308ad90c2907fc8e780e9ee",
+      "checkpoint": "b9134dd2ccd77b269a8248d338d05b7fbab130168d1eaacd6d9bac2d15335359"
+    },
+    "r3_s11/2022/full/etth1_336": {
+      "code": "ab41e3f25929b57bf400457593d1299d4beb3bd6af5e120f9f2e0ed7ceb70010",
+      "validation": "efd65e08576d8013a379c3f55fa8cabf9199d963cbf1a9989b173ba5cb96d3e5",
+      "checkpoint": "876896f2a32b8547f329baab482ed8653f3e00f3aaff9d91f440dfb0056411d4"
+    },
+    "r3_s11/2022/full/etth1_720": {
+      "code": "ab41e3f25929b57bf400457593d1299d4beb3bd6af5e120f9f2e0ed7ceb70010",
+      "validation": "d5e8ace0cadd83236c08ecb110b956618421743c2843f7e6e5e64b10b9a054c3",
+      "checkpoint": "e88f73ee893e43c45987ab4219751c547e2d17e48e65beba19a04b8a8af6d01e"
+    },
+    "r3_s11/2022/full/etth1_96": {
+      "code": "ab41e3f25929b57bf400457593d1299d4beb3bd6af5e120f9f2e0ed7ceb70010",
+      "validation": "8a1ea17e1a2ef70cb0dfd755a7685e996bf50b945402478f9e6795b4510a2852",
+      "checkpoint": "d4efaae2fc05ba8152196091d17043b94e416a457b978678e09062f810eb2b23"
+    },
+    "r3_s11/2022/full/etth2_192": {
+      "code": "ab41e3f25929b57bf400457593d1299d4beb3bd6af5e120f9f2e0ed7ceb70010",
+      "validation": "907f9fc58f4df80d42827acb1293abc9b2cba60050be7a9195f852b1243dcbfa",
+      "checkpoint": "c5d1151188fff9c351ece6324d3161611c7fcafea2fbe08580c524c8c1ed63d0"
+    },
+    "r3_s11/2022/full/etth2_336": {
+      "code": "ab41e3f25929b57bf400457593d1299d4beb3bd6af5e120f9f2e0ed7ceb70010",
+      "validation": "f117d26d87e6539523a98a4c9a10856ac9e47426474e10be9273091eb2063c31",
+      "checkpoint": "95619b5da84854ee56346a12dc1508b8541eeacd04d816bfb3c40bdb8f74e3b9"
+    },
+    "r3_s11/2022/full/etth2_720": {
+      "code": "ab41e3f25929b57bf400457593d1299d4beb3bd6af5e120f9f2e0ed7ceb70010",
+      "validation": "7a1fc66f164cd1430fea0ce628a5964a068d89f9037a0c06b97a1f9852767a45",
+      "checkpoint": "b6dba07e49237f8d1a288286d054191d5eb5f0093cd05213b2f4a64eb81129c7"
+    },
+    "r3_s11/2022/full/etth2_96": {
+      "code": "ab41e3f25929b57bf400457593d1299d4beb3bd6af5e120f9f2e0ed7ceb70010",
+      "validation": "8944f61af61046508ae8a7a4938e228f582d21a5d599d781c3420b7df59477e8",
+      "checkpoint": "1f7911c8056acb9f6c8af9655a462bcbf27e7cd721a37c23aa1faafa9d9e200e"
+    },
+    "r3_s11/2022/full/ettm2_192": {
+      "code": "ab41e3f25929b57bf400457593d1299d4beb3bd6af5e120f9f2e0ed7ceb70010",
+      "validation": "62afb1157f03652b116d8d0d1018f17894ae9495a935b66c93d4d373a9d503e0",
+      "checkpoint": "f62e00f85ebe607b91c979156732ccfef71337572f24dec64c502c5d5613e856"
+    },
+    "r3_s11/2022/full/ettm2_336": {
+      "code": "ab41e3f25929b57bf400457593d1299d4beb3bd6af5e120f9f2e0ed7ceb70010",
+      "validation": "b00dd367d3ffe23341b37d1310f0e059da9a93ba55fecee17841f40f4518e36e",
+      "checkpoint": "1fba8f4b671362a296da83452358cbd2cbbb1a9ea27808c8657bd900184acd2d"
+    },
+    "r3_s11/2022/full/ettm2_720": {
+      "code": "ab41e3f25929b57bf400457593d1299d4beb3bd6af5e120f9f2e0ed7ceb70010",
+      "validation": "73a663088c2ac0c1d280a8b3ddbf98d0a7e4d932c72dc6da1368002e192d6b17",
+      "checkpoint": "df63db1e95e07603c7e3597b48e9625614804bd1961e1ebe4877114b0ee5473d"
+    },
+    "r3_s11/2022/full/ettm2_96": {
+      "code": "ab41e3f25929b57bf400457593d1299d4beb3bd6af5e120f9f2e0ed7ceb70010",
+      "validation": "daf925ab1d6a3ea0d491873167bca660f92b13843a1e11aee04018dda4febc43",
+      "checkpoint": "b230cc34eb82509e95e6d3c3b8465c488ff22d42383d03884a38fde510c9e307"
+    },
+    "r3_s11/2022/full/exchange_rate_192": {
+      "code": "ab41e3f25929b57bf400457593d1299d4beb3bd6af5e120f9f2e0ed7ceb70010",
+      "validation": "cf892ebb77e18918e87937ca575c0dc1fd4f8cdebe06c0cfc95848b27d8ad03b",
+      "checkpoint": "7d4c1e30e9f7105a1887c32eea0df8004a192d6115b33b9e49e64a0db1dad65b"
+    },
+    "r3_s11/2022/full/exchange_rate_336": {
+      "code": "ab41e3f25929b57bf400457593d1299d4beb3bd6af5e120f9f2e0ed7ceb70010",
+      "validation": "26b6b8da65276b50e2f6b6b4e7b7c13c2e53b2bcfe9c8a7bd422019d4aa67bca",
+      "checkpoint": "16684f8995c7ba131fbf5810a8809694da6c07714443cf54978c634b2139cd09"
+    },
+    "r3_s11/2022/full/exchange_rate_720": {
+      "code": "ab41e3f25929b57bf400457593d1299d4beb3bd6af5e120f9f2e0ed7ceb70010",
+      "validation": "ddbc8c68f25e3d7a16a5e75e10c4b73fcf8c602fb1adcf8eae48232d8ed5bdae",
+      "checkpoint": "373af04c1dd3e2487ecba18de2c479368e2baf90711bd6a53391cebb9563e4e0"
+    },
+    "r3_s11/2022/full/exchange_rate_96": {
+      "code": "ab41e3f25929b57bf400457593d1299d4beb3bd6af5e120f9f2e0ed7ceb70010",
+      "validation": "da931285d9c79e41bb281c4e7f9e8e516ccb71a88ab09a525f0757e50387b5c4",
+      "checkpoint": "b974ad481b8be33235832cf920098c19151ca246dd902d456d1dcfc9526d53e1"
+    },
+    "r3_s11/2022/full/weather_192": {
+      "code": "ab41e3f25929b57bf400457593d1299d4beb3bd6af5e120f9f2e0ed7ceb70010",
+      "validation": "7a6f669b63dbcb17184a89957936923bf16e656f476fedd16f396612f8964522",
+      "checkpoint": "f5a3c97f44f5fb801e6d2bdd082582563f62dd8e504b9420ad158e05017ab9b6"
+    },
+    "r3_s11/2022/full/weather_336": {
+      "code": "ab41e3f25929b57bf400457593d1299d4beb3bd6af5e120f9f2e0ed7ceb70010",
+      "validation": "53ebac21d88d72393655b66e03942a9a7b445d9bad4533a24204f72fdef7fed0",
+      "checkpoint": "e00934660ffbda277bcc9de031ca959259f96510c83b8ea3498b25d54da23fa7"
+    },
+    "r3_s11/2022/full/weather_720": {
+      "code": "ab41e3f25929b57bf400457593d1299d4beb3bd6af5e120f9f2e0ed7ceb70010",
+      "validation": "aec120c184a75826474635a26382ad75999c9f899b2265317a02964bc1530520",
+      "checkpoint": "b73125d8fc949fbd36b298dc54301eae4988752a5aee8d0235a27558a0e1b8cd"
+    },
+    "r3_s11/2022/full/weather_96": {
+      "code": "ab41e3f25929b57bf400457593d1299d4beb3bd6af5e120f9f2e0ed7ceb70010",
+      "validation": "c5887494cd762544c5604ae1ace0c267890d22302b5ef03bb61991199eeede1b",
+      "checkpoint": "687fdacdd8de9b2b9cb69a601b7b147f22a9ad22cbf1a5538a6662f2ce117df3"
+    },
+    "r3_s11/2023/full/electricity_192": {
+      "code": "a7389be20deda0be1b75daf081de3f4f68e7a04f07e42370e687ebbfbefae366",
+      "validation": "094c0441521c213ccb034887a779b52494dd1609dac2c6e0f03df65cb705adba",
+      "checkpoint": "1330ca2485056025ea415c1f7daf0d9943eedba5947eebd647ac0971cc416476"
+    },
+    "r3_s11/2023/full/electricity_336": {
+      "code": "a7389be20deda0be1b75daf081de3f4f68e7a04f07e42370e687ebbfbefae366",
+      "validation": "1d410a204f33b8c0f808789602cf66e53f269e39170cf47c0d856697f78cb649",
+      "checkpoint": "2f8385b8c4a54994fe6e4b659a96f421ab5043dd3b50e99154634a56e6236a4e"
+    },
+    "r3_s11/2023/full/electricity_720": {
+      "code": "a7389be20deda0be1b75daf081de3f4f68e7a04f07e42370e687ebbfbefae366",
+      "validation": "9c2f8aa10b90b9516b25ae5799fea7db005d4f4586adb4c2dbb4c39c24e7c67f",
+      "checkpoint": "d521d2b3b8b55207fe005172518e7248bf979d978534c8da6e0d25d2b53a06ff"
+    },
+    "r3_s11/2023/full/electricity_96": {
+      "code": "a7389be20deda0be1b75daf081de3f4f68e7a04f07e42370e687ebbfbefae366",
+      "validation": "db2622df9dc86cfc97808d3be134f4b214b2cd8a94e7d5003e5ec3d87d1d4f9a",
+      "checkpoint": "8588d3fb733d0daea4270044f2203c7be14dcf839e7949e86afaaf1bf3b6c75d"
+    },
+    "r3_s11/2023/full/etth1_192": {
+      "code": "a7389be20deda0be1b75daf081de3f4f68e7a04f07e42370e687ebbfbefae366",
+      "validation": "18a03fa46d6cf23dc02071fc7738bf0300f5d33e7a56c4f60003fd6ceb0f6729",
+      "checkpoint": "93fb0ab951ad56be488a046cebc65fca85a4cd9588edbe2f85f090d3297ad90b"
+    },
+    "r3_s11/2023/full/etth1_336": {
+      "code": "a7389be20deda0be1b75daf081de3f4f68e7a04f07e42370e687ebbfbefae366",
+      "validation": "e9e52b5669f34cbc004fe6f9e3c605572316597c0135b7cc386595831fcb1ec6",
+      "checkpoint": "3e316e9418a906d131d82329a63366f0ff79ac1543aa6e656272b00113ad9767"
+    },
+    "r3_s11/2023/full/etth1_720": {
+      "code": "a7389be20deda0be1b75daf081de3f4f68e7a04f07e42370e687ebbfbefae366",
+      "validation": "82ed90f82df5d3960f4d638513c57dad0c051e577e648ff725314382d73d462e",
+      "checkpoint": "04c4a057e7ad0353ef16949997a497acd1ed42767d2eb96c8ebb93272e0272c8"
+    },
+    "r3_s11/2023/full/etth1_96": {
+      "code": "a7389be20deda0be1b75daf081de3f4f68e7a04f07e42370e687ebbfbefae366",
+      "validation": "ac5158988ac7abfdc7e0b633ce4b9d5059cc35cfacf7529123502e2b1148fc6a",
+      "checkpoint": "3ca81d82aabd2271b14c08114ec9c7a91ccff0ff32f0ea006ad4cb3f031ffc64"
+    },
+    "r3_s11/2023/full/etth2_192": {
+      "code": "a7389be20deda0be1b75daf081de3f4f68e7a04f07e42370e687ebbfbefae366",
+      "validation": "bf81300fca46a574b28488b9dbfe45a3896697433e209271ffcac144edcf849f",
+      "checkpoint": "f77efea5b20dada2c025fc5a560f399170c8ba43c96a786ec5ffe0b0ed3fa18c"
+    },
+    "r3_s11/2023/full/etth2_336": {
+      "code": "a7389be20deda0be1b75daf081de3f4f68e7a04f07e42370e687ebbfbefae366",
+      "validation": "27c354993fb8b3f13b1d578f286edbb6d3f38f1cfde4d8f129097a7bcfe91177",
+      "checkpoint": "e86cf8aad3759826e10f5c35c093c718fa93eb97b5912ab0fea84ae565c4e98c"
+    },
+    "r3_s11/2023/full/etth2_720": {
+      "code": "a7389be20deda0be1b75daf081de3f4f68e7a04f07e42370e687ebbfbefae366",
+      "validation": "a98aec6451e7cb4145589757385e5b129d4289f7cbd647e3e92656c8b1f8edf5",
+      "checkpoint": "4e63dbf11529fccd392f938dc9ae57aed35200668316fcad4fe8245820e2a8ac"
+    },
+    "r3_s11/2023/full/etth2_96": {
+      "code": "a7389be20deda0be1b75daf081de3f4f68e7a04f07e42370e687ebbfbefae366",
+      "validation": "e5977bc9d13cc64673162e266ee80e962d7c7827746e41813ab46b5a389fb17e",
+      "checkpoint": "b5c2b3148618e99cf576bc1d67bdca3e0eee30be6795c6ae4032b479daa3a320"
+    },
+    "r3_s11/2023/full/ettm2_192": {
+      "code": "a7389be20deda0be1b75daf081de3f4f68e7a04f07e42370e687ebbfbefae366",
+      "validation": "70ca335b619ca3e9448818d3b624b7ee8448b7df60a61939c42bb5fbf2642cdf",
+      "checkpoint": "354f80bdf49f35cc90739121f5fda9ecd64929dce32cbe6a4d33540f31c40f89"
+    },
+    "r3_s11/2023/full/ettm2_336": {
+      "code": "a7389be20deda0be1b75daf081de3f4f68e7a04f07e42370e687ebbfbefae366",
+      "validation": "ac4fac81a2ae7316fd2d7f161007496295644e2d76f2d68e8fdc8066adeb638e",
+      "checkpoint": "b1d292e612eb58a51f4b7bff344cbca301cbcdda7f51e7da1dace5963f186c1f"
+    },
+    "r3_s11/2023/full/ettm2_720": {
+      "code": "a7389be20deda0be1b75daf081de3f4f68e7a04f07e42370e687ebbfbefae366",
+      "validation": "af0efa94b9fd08dc5b3f9f6596d75c34987247facae35ef7af50959525aedece",
+      "checkpoint": "2d507d97c93ab3c21e98d9439b5b71e479ff0b10498ecdd9c5c249d75583692c"
+    },
+    "r3_s11/2023/full/ettm2_96": {
+      "code": "a7389be20deda0be1b75daf081de3f4f68e7a04f07e42370e687ebbfbefae366",
+      "validation": "e08195048cb40d1b2cc2e4edfaca9f80b9a0492b7f9ef7db7fcd7a9afd2dca72",
+      "checkpoint": "15b1fe8c61eb4fd1be11b0f2b9480b0a5bf088f73ad0964abafbe0534d1b3800"
+    },
+    "r3_s11/2023/full/exchange_rate_192": {
+      "code": "a7389be20deda0be1b75daf081de3f4f68e7a04f07e42370e687ebbfbefae366",
+      "validation": "46834a62da5699b66c9b0423d3480145c416a65f58f28800fe8b946063069dd0",
+      "checkpoint": "4a084b8f105839c3cc840c938f1fb536c14db6df958248bc2088d3b976494ff1"
+    },
+    "r3_s11/2023/full/exchange_rate_336": {
+      "code": "a7389be20deda0be1b75daf081de3f4f68e7a04f07e42370e687ebbfbefae366",
+      "validation": "3e1898663ef0da63cf972ff541dad4b95fd7a1c63a0799ad58af8a7a80ae0a9c",
+      "checkpoint": "4f21ed711fae83a614c46cfc3ab50168414d48a0de9bc6be2bd5c864c508e2a3"
+    },
+    "r3_s11/2023/full/exchange_rate_720": {
+      "code": "a7389be20deda0be1b75daf081de3f4f68e7a04f07e42370e687ebbfbefae366",
+      "validation": "7081eb9a1ef4e154588be16ea31a3dff94cca91dfcb8d3ebabd96b0b187dfdb0",
+      "checkpoint": "5a034ba2458b8b51387871b7c25024c441201e7b53ccefc32f5cfd0ea29c2c7a"
+    },
+    "r3_s11/2023/full/exchange_rate_96": {
+      "code": "a7389be20deda0be1b75daf081de3f4f68e7a04f07e42370e687ebbfbefae366",
+      "validation": "0201c4df770c0af47d0fcb2a60da96f53566dad29cdc088670daab545bdcad59",
+      "checkpoint": "067471f9a79d8e42f09a10fea987ed477bcf224136efca5d135b35fcea27ffe3"
+    },
+    "r3_s11/2023/full/weather_192": {
+      "code": "a7389be20deda0be1b75daf081de3f4f68e7a04f07e42370e687ebbfbefae366",
+      "validation": "ef7064dbe3c155759826d7c11b2c4d7dfd110f8749af1478545d4f742496b403",
+      "checkpoint": "5b9624f603846f0d78c297b4eebca73319f892bd527c6884914280a7989eb95c"
+    },
+    "r3_s11/2023/full/weather_336": {
+      "code": "a7389be20deda0be1b75daf081de3f4f68e7a04f07e42370e687ebbfbefae366",
+      "validation": "b0ba4b312cb18173c8713834e918f2118783e68c478dcd6078137ac61cd91708",
+      "checkpoint": "96f52b572c4e6fe5e7f4e5a84824b2349452eeb1eab26e173c49676631591b23"
+    },
+    "r3_s11/2023/full/weather_720": {
+      "code": "a7389be20deda0be1b75daf081de3f4f68e7a04f07e42370e687ebbfbefae366",
+      "validation": "94bc10b134824081757290c2c12f809546cf127199d73be28a1b9769737ad107",
+      "checkpoint": "697f1938277295c44c8740883b87cf1fc34f0a14a6d47913196aab2ada61dc95"
+    },
+    "r3_s11/2023/full/weather_96": {
+      "code": "a7389be20deda0be1b75daf081de3f4f68e7a04f07e42370e687ebbfbefae366",
+      "validation": "4bb33029506628e6980ebe80d10ff1e77071e5963cc2986d35a1a3c2fa569af8",
+      "checkpoint": "b4a2e6db45b3cd5ab7d06de813ae84637ce1f230eedc5b1872e33763452188d0"
+    },
+    "r1_v3/2021/k32/electricity_96": {
+      "code": "90f1649cdffc6da44556e8168d3a5bc9c4acaff1be72eef7f72f52f83bf1d3ff",
+      "validation": "4717810d52850db51ebc8fff270a521cf5dde135ae50b5ec22a5b7476a99299a",
+      "checkpoint": "e49e8ef126bf37ee2e9efe7a022ccbca58e35b2b3130fcc0f690f40ef6db9f0a"
+    },
+    "r1_v3/2021/k32/ettm2_720": {
+      "code": "90f1649cdffc6da44556e8168d3a5bc9c4acaff1be72eef7f72f52f83bf1d3ff",
+      "validation": "2fbccfccf7dfabf4e0f2411c75020f7668e8d7d37dcb88d7bd093ac02508be02",
+      "checkpoint": "4b71f59a49462f2490958be8a3570c85640995141fe68975e4045baaba257be3"
+    },
+    "r1_v3/2021/k32/exchange_rate_720": {
+      "code": "90f1649cdffc6da44556e8168d3a5bc9c4acaff1be72eef7f72f52f83bf1d3ff",
+      "validation": "f210a13d186b0e19c34f1214b6344479cadd6097e4b69d45c216e68fd09ad415",
+      "checkpoint": "f8af1c377e0f7e552fbc3ba1824b58d1141da565ca84bd3ce1d622618300dcb3"
+    },
+    "r1_v3/2021/k32/ili_60": {
+      "code": "90f1649cdffc6da44556e8168d3a5bc9c4acaff1be72eef7f72f52f83bf1d3ff",
+      "validation": "bf843bdd865a6cf16bbeb3be1e63fa969335a6d68ae6df61ca5025d9a36c7885",
+      "checkpoint": "8ac50a60f2a61cefbaccb9726bcb6ff6a0df2b59e9ae7926389523500a51e07c"
+    },
+    "r1_v3/2021/k32/weather_96": {
+      "code": "90f1649cdffc6da44556e8168d3a5bc9c4acaff1be72eef7f72f52f83bf1d3ff",
+      "validation": "d426135c3b4d756cec6125471f2b276ffd1bd99f5c54c4f3a878e2b124865b57",
+      "checkpoint": "b31274a2377b3d877333b795e84fc100794ed492868cd9432fa3813bb921580a"
+    },
+    "r1_v3/2021/energy/electricity_96": {
+      "code": "25c3422fa1b884c8d06a27dcdde656518df8e40ce06abb943e3d818a4ed8a4d2",
+      "validation": "0857c1d82d7c03c05faf5693274eb3a87985eff77802f92ca644c0603bc3767c",
+      "checkpoint": "2723f09ccd8a4cff826bbd43917dfffbc1dd14e20c2b107cb8395f8637dcf5d3"
+    },
+    "r1_v3/2021/energy/ettm2_720": {
+      "code": "25c3422fa1b884c8d06a27dcdde656518df8e40ce06abb943e3d818a4ed8a4d2",
+      "validation": "1b4b4411403c5ebed5c7b674032bb566b48625f58fa0a33db1fc04838feb563e",
+      "checkpoint": "030899bb8f67469ed64e2d3d0023586a5a312958993e6b95ed5358d48f51be40"
+    },
+    "r1_v3/2021/energy/exchange_rate_720": {
+      "code": "25c3422fa1b884c8d06a27dcdde656518df8e40ce06abb943e3d818a4ed8a4d2",
+      "validation": "f3a5fbfc471c41517f778e46b03a618837adf98969251bc3c9cd7c6efc33c360",
+      "checkpoint": "934d06e2f0d6f2a37bdd1b6836bb4bcf36d341d84984e608ca7b8a7ee67689a0"
+    },
+    "r1_v3/2021/energy/ili_60": {
+      "code": "25c3422fa1b884c8d06a27dcdde656518df8e40ce06abb943e3d818a4ed8a4d2",
+      "validation": "0c424e3929b0ffb9e2d3a544e6c68fc3ec6d71062ee4aa7670c6f34f2bb263e3",
+      "checkpoint": "9c9419485a81e35a0841bc16a7c8e9da8821293bcc232de92612060adaaead43"
+    },
+    "r1_v3/2021/energy/weather_96": {
+      "code": "25c3422fa1b884c8d06a27dcdde656518df8e40ce06abb943e3d818a4ed8a4d2",
+      "validation": "adef8d403d336f52d79b891985084676257275f1edd2ea4f1ff1aba4186c972c",
+      "checkpoint": "f94ab06d3131d30760421cf38b298455fff3031b19f4e696225cb5306f05de21"
+    },
+    "r1_v3/2021/static/electricity_96": {
+      "code": "62eb6abf273eaa44baabadc3a687e5487bd44332c78e712d2f77520b27945f1a",
+      "validation": "78129bb728a03391e8fa8b25049ca27a0e532adb955d4765e54090ba5a54b632",
+      "checkpoint": "bab552128347408e19e1db47ae62388702070f62a26637aa113af17636172885"
+    },
+    "r1_v3/2021/static/ettm2_720": {
+      "code": "62eb6abf273eaa44baabadc3a687e5487bd44332c78e712d2f77520b27945f1a",
+      "validation": "58b3ebbeb3fc5983706d311f0c32d23bafd22a7895e47f9462d10bbc1bc9d391",
+      "checkpoint": "7bbf21ba58618ef774d74e55343749e6f58f99669f1d41bce16652667c1eaf65"
+    },
+    "r1_v3/2021/static/exchange_rate_720": {
+      "code": "62eb6abf273eaa44baabadc3a687e5487bd44332c78e712d2f77520b27945f1a",
+      "validation": "39f9bdd74e07ccc7b12f5d27929d344282b22f5819c69192f42f2bca292bdc93",
+      "checkpoint": "986314aaf1225ae2e115314fc66bcd88fb42438b69c38cf5818b78251f6b5226"
+    },
+    "r1_v3/2021/static/ili_60": {
+      "code": "62eb6abf273eaa44baabadc3a687e5487bd44332c78e712d2f77520b27945f1a",
+      "validation": "82f026012c42b91e47ae75f1781d82cf55d43d088ad88591de52231a2795a6f3",
+      "checkpoint": "1b78c9af4f05f04818a8746105c45df77b82b5aaad3b6bad70b5796ddc87c480"
+    },
+    "r1_v3/2021/static/weather_96": {
+      "code": "62eb6abf273eaa44baabadc3a687e5487bd44332c78e712d2f77520b27945f1a",
+      "validation": "f8d4fefde2aa3b357b190918e0f9a9a92b8aad811915efb4d2c156514d3e4a9f",
+      "checkpoint": "667153b826c6180f29123c9d9f146682d41e63718d46709ce04a29cbcf374850"
+    },
+    "r1_v3/2021/single_scale/electricity_96": {
+      "code": "1360c06d9c80890b293044524057350fb9098f7f27ddc6244fa923ce5b32dd1a",
+      "validation": "8cc385fcf7d8a67b4bd6fb1196fc2236aa7eabf7fd0dd49b5e3d2cc2b5b45e32",
+      "checkpoint": "e46688bdadc27f3ce10ea50dc1c7450bedf3d495fcea0793806fb5d150c4b332"
+    },
+    "r1_v3/2021/single_scale/ettm2_720": {
+      "code": "1360c06d9c80890b293044524057350fb9098f7f27ddc6244fa923ce5b32dd1a",
+      "validation": "088da6994151217824686915bb7a79f636e759a8f65b4f367828a07c8adb6d9e",
+      "checkpoint": "0d99cd432aaf0103b525e61092e4dc9ad2364e82b004f883d1d534fff7a16723"
+    },
+    "r1_v3/2021/single_scale/exchange_rate_720": {
+      "code": "1360c06d9c80890b293044524057350fb9098f7f27ddc6244fa923ce5b32dd1a",
+      "validation": "3eb4a8cdff4eacfc9198c0f815130fd04aa2ac43d7040c87eea95b767543129a",
+      "checkpoint": "67a38ed7ced8ddb723ce4764f7731859720b05fcfb86cb10e4f98e27c87da47c"
+    },
+    "r1_v3/2021/single_scale/ili_60": {
+      "code": "1360c06d9c80890b293044524057350fb9098f7f27ddc6244fa923ce5b32dd1a",
+      "validation": "f9d3ce6245e2d9a34fb2d544dc5d57ccc88244b43f32da919c631016e0f98018",
+      "checkpoint": "838077cf7cea68e5bfc42305e9a197b81e7530a0c85bce4eff02f43aa3f94e09"
+    },
+    "r1_v3/2021/single_scale/weather_96": {
+      "code": "1360c06d9c80890b293044524057350fb9098f7f27ddc6244fa923ce5b32dd1a",
+      "validation": "9b8833a9e5c5eb87d6f169d1bbed07cf2cb8113ba7a7e587920fb0b4aa4bbe03",
+      "checkpoint": "745796b34c6fbf08523575dcc97741c77c1cab1a95f10b7a0604214c67815e89"
+    },
+    "r2_v3/2021/zero_shift/electricity_96": {
+      "code": "0620a2084df6bc8b344d4b4902b6f630259bfedb97c46f332c6328e48f2cf240",
+      "validation": "bf21903d238dc7d33acd89ecec3c6f61e869dd40e427407fcf6261f64365018d",
+      "checkpoint": "f2c8a8c4dfbacbccf987aa660d375d62937a497033d963a365c1b59585b605e0"
+    },
+    "r2_v3/2021/zero_shift/etth2_96": {
+      "code": "0620a2084df6bc8b344d4b4902b6f630259bfedb97c46f332c6328e48f2cf240",
+      "validation": "5c70bd06b8c6ccce5dd4e110aa6a536a4293c5010a8b101362db57bab4c2cbb6",
+      "checkpoint": "d2615696bbbb6c07ccc1f29eb71ab9a53874e90be60a62600b9fe9747c602ef9"
+    },
+    "r2_v3/2021/zero_shift/exchange_rate_336": {
+      "code": "0620a2084df6bc8b344d4b4902b6f630259bfedb97c46f332c6328e48f2cf240",
+      "validation": "daf76a62ce7be49f656791fdac818e678fd6485d90692f8d57d2f70254e7b854",
+      "checkpoint": "9e7fe1c5225a645af61d81a19c38f05f4487f6168088640754795720c4417b55"
+    },
+    "r2_v3/2021/zero_shift/ili_60": {
+      "code": "0620a2084df6bc8b344d4b4902b6f630259bfedb97c46f332c6328e48f2cf240",
+      "validation": "d8eedda7b9c80abad0bdb5f2961b5f9b808d38e20a27863634be2b97df3ba431",
+      "checkpoint": "cca57aa560ac199354c2c6bf8a1532701a825350d58a276baf7c531dad1c24f8"
+    },
+    "r2_v3/2021/zero_shift/traffic_336": {
+      "code": "0620a2084df6bc8b344d4b4902b6f630259bfedb97c46f332c6328e48f2cf240",
+      "validation": "74047adb1f175e58f18d48f8b56ce3e12714992857e8f27e1524d2e67e7fbada",
+      "checkpoint": "a69a5cbae37657e9bee2c31a53115d6390f1a87f6c8ed759fed5b57b646bd7ee"
+    },
+    "r2_v3/2021/self_only/electricity_96": {
+      "code": "00b0c3e9c3096df3beaaedbb279de404df37830bf368351bab710713445ca766",
+      "validation": "8e5c3fd64b17803c1800cbed841d9cd488da676a9d00e95099d6675846644132",
+      "checkpoint": "fa723ede68ccb931ef7ebd43e89a95bc1016b4aaf139514f62cd14fb98266a54"
+    },
+    "r2_v3/2021/self_only/etth2_96": {
+      "code": "00b0c3e9c3096df3beaaedbb279de404df37830bf368351bab710713445ca766",
+      "validation": "831744ac86bbe5eb85be7ce76314fee2deb65b03c306d07d8a9744f4ace2f41f",
+      "checkpoint": "06611b233ed07657a490f22dcf6794d91f82a2977ac638975ac37469e0592892"
+    },
+    "r2_v3/2021/self_only/exchange_rate_336": {
+      "code": "00b0c3e9c3096df3beaaedbb279de404df37830bf368351bab710713445ca766",
+      "validation": "71b10d9420499ec7bb1ef98da39aa71fbc6974418e243d99cb46c293280c0da6",
+      "checkpoint": "f60ec60caf228f960facb24df7d865b618e829abacc34cefb86d4f2166498781"
+    },
+    "r2_v3/2021/self_only/ili_60": {
+      "code": "00b0c3e9c3096df3beaaedbb279de404df37830bf368351bab710713445ca766",
+      "validation": "adeb7254d40051978c3466e9408002d2dd8d832525d1e2d7f0a937fa4263b38d",
+      "checkpoint": "0c573272f0aebcce47131dae1e47878c6bbddc02e956e169c9d0be987c8cdbf0"
+    },
+    "r2_v3/2021/self_only/traffic_336": {
+      "code": "00b0c3e9c3096df3beaaedbb279de404df37830bf368351bab710713445ca766",
+      "validation": "a26822ab7efa9f993407951fae0b14d362978e01fd8cbdda7c5c8e98b43909fa",
+      "checkpoint": "017432f6e176739880ef350209ae6d27c956a65296b94cf4bb341cfb9e1d72b1"
+    },
+    "r2_v3/2021/unprotected/electricity_96": {
+      "code": "1f58bf932a4b943834b48e3c425a904ac5abd781873b2891978a01c091b6ca62",
+      "validation": "3f24d169a970bf1fa7327174ceb8a6d0500b70a4486c341277ff50eea8e8cbda",
+      "checkpoint": "ce4b679db678cee7cc031776041e3e68d3a65a7dd7f9bd7c34acd72a7136f34f"
+    },
+    "r2_v3/2021/unprotected/etth2_96": {
+      "code": "1f58bf932a4b943834b48e3c425a904ac5abd781873b2891978a01c091b6ca62",
+      "validation": "3ba6da1335e94f772b51ffc0c38556a92136d5a1bdf1b7bef2e0cce2076b4883",
+      "checkpoint": "fd13b0248a8f5e367267b759e36b928cbe088572303813633efd7122b31a6b39"
+    },
+    "r2_v3/2021/unprotected/exchange_rate_336": {
+      "code": "1f58bf932a4b943834b48e3c425a904ac5abd781873b2891978a01c091b6ca62",
+      "validation": "517f18edb597864490f1d3d90ce2bed4b24567527feb5b4b5d80835137fd58b0",
+      "checkpoint": "6bea52f7480240c45961aa7f0a90a1d215532fd6324ce5b4f316d1811263dc50"
+    },
+    "r2_v3/2021/unprotected/ili_60": {
+      "code": "1f58bf932a4b943834b48e3c425a904ac5abd781873b2891978a01c091b6ca62",
+      "validation": "cc444dabb19e8f2fc2c8602a996da3453830eee2f6f7a1b7515204988fc67b6f",
+      "checkpoint": "20f36984772bc18ce5e623d831a4739021856fbe5d321955f7236bdd5ba09f5f"
+    },
+    "r2_v3/2021/unprotected/traffic_336": {
+      "code": "1f58bf932a4b943834b48e3c425a904ac5abd781873b2891978a01c091b6ca62",
+      "validation": "a25cea8ab938db9eaee8d7e89a1664b83390a656541078f85c44987c0378ba19",
+      "checkpoint": "abe5e842b2a4e9b9daa8408564d01828f6f9e5b96c2fd2a15274eb4f91bf2180"
+    },
+    "dlinear_freqonly/2021/full/etth2_96": {
+      "code": "0c4f38dfe8e227de560fea435aedfcbdf94128a4e2e89ea638290782536ad277",
+      "validation": "c15ab33006213ced3a581889c9c978c39c8315f580e0ce3bc527ac319bd5d350",
+      "checkpoint": "c4d1ff44280141718dc0a0aae999e255e3b13125fe641a07dd66e3a8bdbf2b0e"
+    },
+    "dlinear_freqonly/2021/full/ettm2_192": {
+      "code": "0c4f38dfe8e227de560fea435aedfcbdf94128a4e2e89ea638290782536ad277",
+      "validation": "51d4199aa110d1326e859af49b5eeb7906831320aad79e546996b5e118329d04",
+      "checkpoint": "2ff3e07444f79a814d81cfa97751e88dfe4bb0888e68331b4ae0ea3507290a5e"
+    },
+    "dlinear_freqonly/2021/full/exchange_rate_720": {
+      "code": "0c4f38dfe8e227de560fea435aedfcbdf94128a4e2e89ea638290782536ad277",
+      "validation": "9d366b0d24bdfb33a9060e2691e05675feb189316aa4c614d5258c87e6c2b605",
+      "checkpoint": "355e289fc96b79ec86cd213eb395d2965fdb8116c8098ebf754c667759ca9b3b"
+    },
+    "dlinear_freqonly/2021/full/ili_48": {
+      "code": "0c4f38dfe8e227de560fea435aedfcbdf94128a4e2e89ea638290782536ad277",
+      "validation": "67f03c230f63bb601e7cc38134a34d355e068ebb5944285a08551ec7fc28cc2e",
+      "checkpoint": "ad1e184df166253c59db548965b981ffe0b215f21d2b511f06d558b4d83f2604"
+    },
+    "dlinear_freqonly/2021/full/weather_96": {
+      "code": "0c4f38dfe8e227de560fea435aedfcbdf94128a4e2e89ea638290782536ad277",
+      "validation": "c519ddc4db388f96d3b5fbf198051d4c8ea582dffd309f7354809ff2929609cc",
+      "checkpoint": "40d9bd8229cea597294c5cea11c0148bdb488f0ec49a130e26b52a595ae06487"
+    },
+    "dlinear_diffonly/2021/full/etth2_96": {
+      "code": "b7ea5f6fe68f13593287855593a72fca6fc5cc24756f43b9edca151d1c6bec24",
+      "validation": "bf2baef85d7a59bb38fec2aa5e2afe30ee0902fa39790ff399a1e3fd2a6899b3",
+      "checkpoint": "4a163f4102fa3f2c1916138690491af15fba1983385cab60357ee52c0563edac"
+    },
+    "dlinear_diffonly/2021/full/ettm2_192": {
+      "code": "b7ea5f6fe68f13593287855593a72fca6fc5cc24756f43b9edca151d1c6bec24",
+      "validation": "a26e1a27e59340c87cbb336a24b01d5102fd606124ea99a7693bc7f5eaf8330f",
+      "checkpoint": "03c0b6abebe1a0a5a20c6628644efbd062934e717f531d6f16517ede486a7c7d"
+    },
+    "dlinear_diffonly/2021/full/exchange_rate_720": {
+      "code": "b7ea5f6fe68f13593287855593a72fca6fc5cc24756f43b9edca151d1c6bec24",
+      "validation": "fb08a8775dc6b62dc8cda36d42be489cf1970bffae9e75d76c93b14ca0fc9e8d",
+      "checkpoint": "397baf2f7ce11246d48af72aa4b0a60c0cc0bd51feab2fff1942e42e40c8c4c7"
+    },
+    "dlinear_diffonly/2021/full/ili_48": {
+      "code": "b7ea5f6fe68f13593287855593a72fca6fc5cc24756f43b9edca151d1c6bec24",
+      "validation": "cc47b066b14511e0998f67ffedda4be71cc77e11d57880de00240c9c130c595e",
+      "checkpoint": "c0a0c97617693d81c4147352309d4aa865f8074620273b28cc27f64e254718bd"
+    },
+    "dlinear_diffonly/2021/full/weather_96": {
+      "code": "b7ea5f6fe68f13593287855593a72fca6fc5cc24756f43b9edca151d1c6bec24",
+      "validation": "b4c93345b46c7b0f913f2f9a6498b6f15cf03f7f39cc338d9a6d267422a6751c",
+      "checkpoint": "f0764a6707bd7c807e22244b4f8dcac1084404914c8835f13d0a5fe6367673ee"
+    },
+    "r3_freqonly/2021/full/etth2_96": {
+      "code": "bf40869e81d6eb7ed7918e46a8fe774cadc08fd0336f5807efff827f22bb25cd",
+      "validation": "b9825568976ce29d040236adb7cad788cbb7743aa9bfc36c8a6b18fbbbbd20de",
+      "checkpoint": "154bf6b9c652bed10525eb72f1eff341027a2074558a8945aba8757a80336340"
+    },
+    "r3_freqonly/2021/full/ettm2_192": {
+      "code": "bf40869e81d6eb7ed7918e46a8fe774cadc08fd0336f5807efff827f22bb25cd",
+      "validation": "58cebf042db759db6c202b4c1f781ef0cc0ba665316f71d12e8e72bf83ef8404",
+      "checkpoint": "1ab785b36ff28d70eca2560bd56e4ba799f7059f614bd0cdd26a912d8a38340f"
+    },
+    "r3_freqonly/2021/full/exchange_rate_720": {
+      "code": "bf40869e81d6eb7ed7918e46a8fe774cadc08fd0336f5807efff827f22bb25cd",
+      "validation": "ad61592fa81d98a100545e4228b8b467316039357c4de8a10b5816b95a03cd97",
+      "checkpoint": "2ecbcf6f56132d3d1918dcc409b192aed575ee9df26ea326e8ecf804e6863cf5"
+    },
+    "r3_freqonly/2021/full/ili_48": {
+      "code": "bf40869e81d6eb7ed7918e46a8fe774cadc08fd0336f5807efff827f22bb25cd",
+      "validation": "b0bb3a7cf544a11154c1262370420d7411344673799a95c995474e2cbc61ecf4",
+      "checkpoint": "a287b09296feeb2758ae5873e9456ced57315fc4a07d6f5dc7865bc3b5d6dd5b"
+    },
+    "r3_freqonly/2021/full/weather_96": {
+      "code": "bf40869e81d6eb7ed7918e46a8fe774cadc08fd0336f5807efff827f22bb25cd",
+      "validation": "21f160774abc886454a323077d2e3ec261eb10b9e684ea2500b320ec53309936",
+      "checkpoint": "f853a04200e6d322b5190a86c744b16c49d2d6a359012662dcb2befc695904e2"
+    },
+    "r3_diffonly/2021/full/etth2_96": {
+      "code": "82e4235a404728762c0de612e84ae50fb33cb00041b075af71a6210b82f4b54e",
+      "validation": "201d6779dde8898fc3a726f4d6a8d57524a163a18771a554958c54a1644b7749",
+      "checkpoint": "bfbcfa32093989c39b51fa697d46a05d6b233863959d52ca1247678b05b56250"
+    },
+    "r3_diffonly/2021/full/ettm2_192": {
+      "code": "82e4235a404728762c0de612e84ae50fb33cb00041b075af71a6210b82f4b54e",
+      "validation": "b85b11ec64be96909a17786772302acb98b2f3a2b37f4334360331874041df30",
+      "checkpoint": "7d3e7215eb43350b70c0173f9403874297e93ab84be45cdc937c853f8db1933e"
+    },
+    "r3_diffonly/2021/full/exchange_rate_720": {
+      "code": "82e4235a404728762c0de612e84ae50fb33cb00041b075af71a6210b82f4b54e",
+      "validation": "6cb96418542f0bb35717205d880e42fdac40ea6e9c7633e2e02dad61dc88573c",
+      "checkpoint": "44f78bfae13689ad1b81c702e418ad5924d577d80cf68ce768be4542093f4b66"
+    },
+    "r3_diffonly/2021/full/ili_48": {
+      "code": "82e4235a404728762c0de612e84ae50fb33cb00041b075af71a6210b82f4b54e",
+      "validation": "93aeed111a03feaa936f89de9419f99c0317ee79463cd71546abed29ddf579fa",
+      "checkpoint": "fc8c09eab94d432e2fd713d48109287d08d9e5bd5c8927e7a36f3e610c6b0c05"
+    },
+    "r3_diffonly/2021/full/weather_96": {
+      "code": "82e4235a404728762c0de612e84ae50fb33cb00041b075af71a6210b82f4b54e",
+      "validation": "409fbde2eb14effb2abe7768cce0d61c4824a67a132f002c63d4adb09559b327",
+      "checkpoint": "2e06fef3e9d8dbd8583724c16e09a5bceee5b40010fc6ff57f4d0dec8987a2ea"
+    },
+    "r3_s11/2021/uniform/etth2_96": {
+      "code": "2ce7622da31de424a4ed8bbd8f9870895e7b6334ecf10646da93c91c3301c08b",
+      "validation": "3fd3f069fdde7b790dc3c913ec523cc82e10ff0075b0c42c9f10f80d4390a057",
+      "checkpoint": "d02ce440a1ac9c2ec33b24422a731ebee36e456eb9a8311851f7f0f329d154c9"
+    },
+    "r3_s11/2021/uniform/ettm2_192": {
+      "code": "2ce7622da31de424a4ed8bbd8f9870895e7b6334ecf10646da93c91c3301c08b",
+      "validation": "fc9e461dc5216d2de611febf4ef3c31b62ae562a798a89d316a1d24d006f2aea",
+      "checkpoint": "4d0c2273be81a12722da0d07ba94a5c70192bd9793b5431fb66317b07505c502"
+    },
+    "r3_s11/2021/uniform/exchange_rate_720": {
+      "code": "2ce7622da31de424a4ed8bbd8f9870895e7b6334ecf10646da93c91c3301c08b",
+      "validation": "b5b816907f9bc439addd9c8f5e185328800c9c7fb44e01a68fc4f385d9710a14",
+      "checkpoint": "42a87aa2e2ad4af043d153288a55d19b11c6df7d987fd6b7a77f8ea5b7b3ae42"
+    },
+    "r3_s11/2021/uniform/ili_48": {
+      "code": "2ce7622da31de424a4ed8bbd8f9870895e7b6334ecf10646da93c91c3301c08b",
+      "validation": "dec05fc7aa50474157613e1f79e59fb17688e8dd8a4c3cbf65f85909a0b670e1",
+      "checkpoint": "36320c25d330f693c26834106b14c7d802d5b4ccc18d376dd4ece53d9900be75"
+    },
+    "r3_s11/2021/uniform/weather_96": {
+      "code": "2ce7622da31de424a4ed8bbd8f9870895e7b6334ecf10646da93c91c3301c08b",
+      "validation": "9255185a76453d890207e5ab2b91b931f0f79f4fce488864a80d56ff44c3d60f",
+      "checkpoint": "21d141e8a61ff88a1a41c01fb98c101b906f296a57dc0824788857530923b796"
+    },
+    "r3_s11/2021/constant/etth2_96": {
+      "code": "9012a11e007a397a1d07ea83a8cc25b55d0bf516c3ba84e97c8b28300f6d0a7e",
+      "validation": "ec4cc0fa93d8d5534e91ee9192a997dfa23a693f3e35cc7f93af8bbffbfb65f4",
+      "checkpoint": "6bea5c2d34bbd287f0613598af57945d5f173a2eb14186b46c461ad515296dd3"
+    },
+    "r3_s11/2021/constant/ettm2_192": {
+      "code": "9012a11e007a397a1d07ea83a8cc25b55d0bf516c3ba84e97c8b28300f6d0a7e",
+      "validation": "bab1abed09d1aef65d6e7d32f706620f6323be1000b2b59c9863def45a716c0a",
+      "checkpoint": "e9626b2abea2fbaf9f50ee00041d5ab366a783b5fadd327407cd8731dd64c1c7"
+    },
+    "r3_s11/2021/constant/exchange_rate_720": {
+      "code": "9012a11e007a397a1d07ea83a8cc25b55d0bf516c3ba84e97c8b28300f6d0a7e",
+      "validation": "fbd82226e8f4599067c67591af6b79f2fb1467eae1e911726add1ca49cc7d11b",
+      "checkpoint": "c67818f71136f1aecef8aa2002868f1177ac8fc84b78e67f9fe73e03de25a32a"
+    },
+    "r3_s11/2021/constant/ili_48": {
+      "code": "9012a11e007a397a1d07ea83a8cc25b55d0bf516c3ba84e97c8b28300f6d0a7e",
+      "validation": "0843023866c417e5450b18ed968ee8c704007cc08314037dfd152645c2842866",
+      "checkpoint": "03fbc06b54570c2d2cafd8a1a5dc09bd9b8a1c8ddff4f7686bc4b5d39188a39b"
+    },
+    "r3_s11/2021/constant/weather_96": {
+      "code": "9012a11e007a397a1d07ea83a8cc25b55d0bf516c3ba84e97c8b28300f6d0a7e",
+      "validation": "9fe967c241c22bcddf16200d3ee85756f3028b2ec26b1c12fb8acd1267be23b1",
+      "checkpoint": "fe18bc4130a835730a628f8a64d36364734d7d7cfca427090975281df7f8b113"
+    },
+    "r3_s11/2021/shuffled_stats/etth2_96": {
+      "code": "881d6881a52dae130a48c6c59925c2c65499bf02574febc50a383ad2ab5b023a",
+      "validation": "9100092d4dbebf1ca0104c60e0a8aedab1c22f73b049a1747bd937b08dbc9a09",
+      "checkpoint": "25d1476426d126f33b2833a0908b1d0e75820cfa78165d6e2ecda1c1e5e66c9f"
+    },
+    "r3_s11/2021/shuffled_stats/ettm2_192": {
+      "code": "881d6881a52dae130a48c6c59925c2c65499bf02574febc50a383ad2ab5b023a",
+      "validation": "4132605eb7adaa3fa1cf960784bcdb3d07ba6ed048b3f5691824aebc5f98a60f",
+      "checkpoint": "b63b7f52ccbcbfdb736d3233bef6b5eff575ba16be2c09417169d04b26637848"
+    },
+    "r3_s11/2021/shuffled_stats/exchange_rate_720": {
+      "code": "881d6881a52dae130a48c6c59925c2c65499bf02574febc50a383ad2ab5b023a",
+      "validation": "285d81587f5ce4e5602feb294d08d0293f21a2674a332f1e231e91eb17b847b9",
+      "checkpoint": "9355531fed8e208b554c278f1764ddff54afc06246aa5274edf4e650270ff4bb"
+    },
+    "r3_s11/2021/shuffled_stats/ili_48": {
+      "code": "881d6881a52dae130a48c6c59925c2c65499bf02574febc50a383ad2ab5b023a",
+      "validation": "17f9fef6db11bbda926a68c704aa7fe02dfc2f5d5e31615cca908d1d6a450ad4",
+      "checkpoint": "8b9e41347f66e9f0e5b24ee5b7beb6d71450641d2a6ee810f41b2e3f638fb343"
+    },
+    "r3_s11/2021/shuffled_stats/weather_96": {
+      "code": "881d6881a52dae130a48c6c59925c2c65499bf02574febc50a383ad2ab5b023a",
+      "validation": "14cd518a407cf1d198090b08c22a7639f1eee8ec1491f18b01d45c042bbf1687",
+      "checkpoint": "2d4ac928155efb222c77bb0ce1ebabc5f4ad895649ebe85c965e9dc73c1744f1"
+    },
+    "r3_mse/2022/full/etth2_720": {
+      "code": "e8806aa05fdb430b6d2d259ce09b22cf65961fc58d01408393495de6ee032c01",
+      "validation": "0bfc64bee911ed65329e9b17bbb205e775381a3d357e7816bddb96b563e14de8",
+      "checkpoint": "30fd7074d4585623bfa9396a3953d77886812ce0fc5d4ef0e9d25eda746291b5"
+    },
+    "r3_mse/2022/full/etth2_96": {
+      "code": "e8806aa05fdb430b6d2d259ce09b22cf65961fc58d01408393495de6ee032c01",
+      "validation": "f507d4d3a32a911551ed4f8b8a47b81ff598acc869e57462fed17ec2f5f80676",
+      "checkpoint": "ee8d079a75830653f887129ceb3c1b487f40f1378d43569fa41f875939898279"
+    },
+    "r3_mse/2022/full/ettm2_720": {
+      "code": "e8806aa05fdb430b6d2d259ce09b22cf65961fc58d01408393495de6ee032c01",
+      "validation": "e40d2c6b531c62f3b21866332d0606a1ce4400eeae58e42ee0b9bb1d8c2b9ec7",
+      "checkpoint": "d2d5a3e518d2c338dd9b58029b964c68fae4a599b44ad169cab973cff757f9f6"
+    },
+    "r3_mse/2022/full/ettm2_96": {
+      "code": "e8806aa05fdb430b6d2d259ce09b22cf65961fc58d01408393495de6ee032c01",
+      "validation": "0bda42dc9cbf9f453c006ce30b64558caba653ae6613ef34e5823ba3a046bc11",
+      "checkpoint": "9b58b56ec964ad37fafab9cf6f51fbb8afa249e6589656019f3ff2456481b0b5"
+    },
+    "r3_mse/2022/full/exchange_rate_720": {
+      "code": "e8806aa05fdb430b6d2d259ce09b22cf65961fc58d01408393495de6ee032c01",
+      "validation": "699ac449683ae3698638c6a84e7fe3e863f195a4eab8f4b1719f4fd00b524499",
+      "checkpoint": "bf9e497c32e82fa94691ecbe8b8211bc08baa80c324748a725a581fc06e008d0"
+    },
+    "r3_mse/2022/full/exchange_rate_96": {
+      "code": "e8806aa05fdb430b6d2d259ce09b22cf65961fc58d01408393495de6ee032c01",
+      "validation": "93ed46859ca6f0c1b01a5751a3804e84371f35bdf358f11280745355a8d97987",
+      "checkpoint": "e693e2019934e0199f0779b796f663147f1f1e2569f1abe703ac91f385d2f457"
+    },
+    "r3_mse/2022/full/weather_720": {
+      "code": "e8806aa05fdb430b6d2d259ce09b22cf65961fc58d01408393495de6ee032c01",
+      "validation": "3ee6553ee519ce26856965ac0ab1733ad8c1d31cf0f56a40904bc813a92fcf51",
+      "checkpoint": "d15431de07434e90f93735bc75bd98a0ee395f0810bf3aea9b4ffb56ad238a0a"
+    },
+    "r3_mse/2022/full/weather_96": {
+      "code": "e8806aa05fdb430b6d2d259ce09b22cf65961fc58d01408393495de6ee032c01",
+      "validation": "504636c0a21b62995ad9e70aade453b1610bda67d367ab5d0b875e1a344a6cc0",
+      "checkpoint": "7ce7b2e19b62d4d60ffb6f970dacf8ad08abd3b0f2c703ecfa8768940864d100"
+    },
+    "r3_mse/2023/full/etth2_720": {
+      "code": "e07ec1259fcc3686fa09e894403c16324086fc7ac62756cf63012053f7b279ef",
+      "validation": "ecc41fd1ef4e20b7f71c569b011fd455cfdebd2962cb6b818158c3f8d7eef791",
+      "checkpoint": "40c54527c9a638f1386b46069e7f23a463db1debb65c114555cb4d6a429231be"
+    },
+    "r3_mse/2023/full/etth2_96": {
+      "code": "e07ec1259fcc3686fa09e894403c16324086fc7ac62756cf63012053f7b279ef",
+      "validation": "846045291638699648e41bc72ac9b88321abd87aab699e73170812093435d0a7",
+      "checkpoint": "07f278e10500e47a6406063f07179577f0c5f5e9e7652d8b676949fd70a8f0f6"
+    },
+    "r3_mse/2023/full/ettm2_720": {
+      "code": "e07ec1259fcc3686fa09e894403c16324086fc7ac62756cf63012053f7b279ef",
+      "validation": "b8457535c282c58a8edd110dfdb777db58bb12b13f27548cac4ed686138e0456",
+      "checkpoint": "f8db53ca3fd932a8afcee0d1d5814a3505f46469420bd9424be3119ed42be9b8"
+    },
+    "r3_mse/2023/full/ettm2_96": {
+      "code": "e07ec1259fcc3686fa09e894403c16324086fc7ac62756cf63012053f7b279ef",
+      "validation": "1acad2936c55f0444c9d3e2d4c193435eb40f71b44d7c8a241cd1f0ba69b56ab",
+      "checkpoint": "dc91491bce166866e28ad127be1efb33923de0f0bf5941fd6a494d0999b81111"
+    },
+    "r3_mse/2023/full/exchange_rate_720": {
+      "code": "e07ec1259fcc3686fa09e894403c16324086fc7ac62756cf63012053f7b279ef",
+      "validation": "a5a85a03f018037821cd9ec329d8f8662f7e913959d58eb0f9b73edbe87b6ff0",
+      "checkpoint": "b33176d4ec686478ac336ac7fa36106a1c212f67ea21f17aae91f0d1defa86e7"
+    },
+    "r3_mse/2023/full/exchange_rate_96": {
+      "code": "e07ec1259fcc3686fa09e894403c16324086fc7ac62756cf63012053f7b279ef",
+      "validation": "53826af64b62a27c817bbd09d3273576a01a6c8f4522b41081176805b9963941",
+      "checkpoint": "81a9dda7a401a5431d36f40ca9e06f16d07ebcaa078124270c05ebb16f0ce703"
+    },
+    "r3_mse/2023/full/weather_720": {
+      "code": "e07ec1259fcc3686fa09e894403c16324086fc7ac62756cf63012053f7b279ef",
+      "validation": "9d309c33c48dd4906bc049c159d27c46440666d68b6fe400761f23a40a50e6fb",
+      "checkpoint": "be349d5fab7fb889c07011f1e0baadba368b653163c81cde6ac37b5f11c85dab"
+    },
+    "r3_mse/2023/full/weather_96": {
+      "code": "e07ec1259fcc3686fa09e894403c16324086fc7ac62756cf63012053f7b279ef",
+      "validation": "3e4aa654d502ca4f3433f2cf3e12a76a27092e9b73f81deff56646d9edac78ba",
+      "checkpoint": "483d650f96110a41a9b9ef38459a00fb42c3c2f7117c6fbc05eec99d35041fa2"
+    },
+    "dlinear_s11/2022/full/etth2_720": {
+      "code": "18350c3977ee6d75393c9f9a2d22d4d743063804e8f71921136b27f806193215",
+      "validation": "074282bda7b597b5bb6b1a5e893cacec2ddbc92f2ebd07279a9ac26aa4ec4b93",
+      "checkpoint": "c068564c13f36a7443f242961da5290a8298cd4787a623cdc6eeb0cb293ec411"
+    },
+    "dlinear_s11/2022/full/etth2_96": {
+      "code": "18350c3977ee6d75393c9f9a2d22d4d743063804e8f71921136b27f806193215",
+      "validation": "0c8a17b945bff205e30ed4bcb792baf34cfd0ef1d67af551c91c26a80bfc1bd9",
+      "checkpoint": "061cadbdbf7816d686f1e5d67a7ec42ad50a5fb82b7b1481c1fe218af0bce665"
+    },
+    "dlinear_s11/2022/full/ettm2_720": {
+      "code": "18350c3977ee6d75393c9f9a2d22d4d743063804e8f71921136b27f806193215",
+      "validation": "703555d25a78998f27753bca8c8871eb203e50a374fb74b9132c5612d0c88bf6",
+      "checkpoint": "435307f5aab7b21c675d652978bd4cb7ea74b142f893b38c097b822168d6bb24"
+    },
+    "dlinear_s11/2022/full/ettm2_96": {
+      "code": "18350c3977ee6d75393c9f9a2d22d4d743063804e8f71921136b27f806193215",
+      "validation": "fbab38955039c65da2203c6b34c193bbd07d1c0bdd15ece2f36fc5164afd83b8",
+      "checkpoint": "b1e75bf8aa159d1d6d85c5edd303195411eb6fdb466a7cee6072dbac05285f9d"
+    },
+    "dlinear_s11/2022/full/exchange_rate_720": {
+      "code": "18350c3977ee6d75393c9f9a2d22d4d743063804e8f71921136b27f806193215",
+      "validation": "451e31151bc5030d81835219431df3150113df71d9a3e7744167551d271717d3",
+      "checkpoint": "4097effb199eeaf7a61da73bc3e9821fd9a916d7b11994b2f447f349a10f4c52"
+    },
+    "dlinear_s11/2022/full/exchange_rate_96": {
+      "code": "18350c3977ee6d75393c9f9a2d22d4d743063804e8f71921136b27f806193215",
+      "validation": "c316dcfb6eec46cf555517c697a8447bfdd3e053f6c97bbb6ceefb7778b0cf42",
+      "checkpoint": "4173d127b8e31112b33a7a5ecfd05c8ae25206b249cd14393764b372e915274c"
+    },
+    "dlinear_s11/2022/full/weather_720": {
+      "code": "18350c3977ee6d75393c9f9a2d22d4d743063804e8f71921136b27f806193215",
+      "validation": "0fd1ab5b7f32fd500837e2d7ec1296968efbd90742e51dbcb4a5a7691cc78a89",
+      "checkpoint": "77fb02d8115b72e663cc181d77e9d02a56898c2ef6952a6e34c533792d615b96"
+    },
+    "dlinear_s11/2022/full/weather_96": {
+      "code": "18350c3977ee6d75393c9f9a2d22d4d743063804e8f71921136b27f806193215",
+      "validation": "a76d190288d43461cd5dc7bb6a5be8f59bc20e73e9ab6328710ba68f4db81cf8",
+      "checkpoint": "20ae5f86f9d216adf85401f5dc269408721955faafc55c27a8271becae49411e"
+    },
+    "dlinear_s11/2023/full/etth2_720": {
+      "code": "e834f3b522990746ab961d0c993680a5700dbc6282afd58d4058bbf4cc2a143c",
+      "validation": "e5667d65bd41c4faffa56b817f1ac398ffa39144d201a5330961dbc4cf516f45",
+      "checkpoint": "beb7a4a7bc6e3bc65e1b372fb757b2f2e2035ec854ca184145967b40a1b2493d"
+    },
+    "dlinear_s11/2023/full/etth2_96": {
+      "code": "e834f3b522990746ab961d0c993680a5700dbc6282afd58d4058bbf4cc2a143c",
+      "validation": "f52d649a61c1d8ec7edaf9df542afc7945094201ee27340aa352a0c528e7bae8",
+      "checkpoint": "fd1420b70a3c9d0defc4fa08a0448fdba5df8bccad968ef0a6d85250ebead10f"
+    },
+    "dlinear_s11/2023/full/ettm2_720": {
+      "code": "e834f3b522990746ab961d0c993680a5700dbc6282afd58d4058bbf4cc2a143c",
+      "validation": "e32e110096169662efb2866b58498eaee28cf118baec5916e2ca123ed0d4060b",
+      "checkpoint": "5b015abf1c4d545ae157f8be9f35ddc41f2eea5d36c712a958ad96ebcbdc17d6"
+    },
+    "dlinear_s11/2023/full/ettm2_96": {
+      "code": "e834f3b522990746ab961d0c993680a5700dbc6282afd58d4058bbf4cc2a143c",
+      "validation": "6addcaf60856ee5b403fba3641890e429d5319a008e94d94e9f6cab65f80a658",
+      "checkpoint": "e67dd0ed345c50568f3e93ef157ecc9a0a34f308236c5cb969e8c3f29a4f4ea9"
+    },
+    "dlinear_s11/2023/full/exchange_rate_720": {
+      "code": "e834f3b522990746ab961d0c993680a5700dbc6282afd58d4058bbf4cc2a143c",
+      "validation": "b459109572ae82ebdca76db9d2abb428ca40acf18251f9ef9ae0529c1693e9b8",
+      "checkpoint": "e7ab2c086c9e2b632a9271599a2e23e777a810866a9052a472b43e8eedca0876"
+    },
+    "dlinear_s11/2023/full/exchange_rate_96": {
+      "code": "e834f3b522990746ab961d0c993680a5700dbc6282afd58d4058bbf4cc2a143c",
+      "validation": "1f3ebad59d4d4d0a74e8fb3447a3089840f263c63c8f5f61b3632459ff7cab75",
+      "checkpoint": "b09ea90d6610c548044133236e7f4384e4d908e5ff6db5bc53be392a860d0211"
+    },
+    "dlinear_s11/2023/full/weather_720": {
+      "code": "e834f3b522990746ab961d0c993680a5700dbc6282afd58d4058bbf4cc2a143c",
+      "validation": "c17154c1f64a1ab91617239b595ede6be6033b5000e8d4c9e7b70875ae1fadc7",
+      "checkpoint": "2affb7fb54cd1f405ffba1befb321d3c05965c983301fd49439e66992e4c0dbf"
+    },
+    "dlinear_s11/2023/full/weather_96": {
+      "code": "e834f3b522990746ab961d0c993680a5700dbc6282afd58d4058bbf4cc2a143c",
+      "validation": "4f4ae0a7c1823cee3ea17a79b7232fb2f516a91f1be1de3e3c137ef9479494af",
+      "checkpoint": "c30a40f7256a876ce9e1c77d1a98924a8f41a7b4786ba662240d11f883d94ffd"
+    }
+  },
+  "test_specs": [
+    {
+      "label": "v0_mse",
+      "seed": 2021,
+      "variant": "full",
+      "method": "dlinear",
+      "freq": 0.0,
+      "diff": 0.0,
+      "cases": [
+        "electricity:192",
+        "electricity:336",
+        "electricity:720",
+        "electricity:96",
+        "etth1:192",
+        "etth1:336",
+        "etth1:720",
+        "etth1:96",
+        "etth2:192",
+        "etth2:336",
+        "etth2:720",
+        "etth2:96",
+        "ettm1:192",
+        "ettm1:336",
+        "ettm1:720",
+        "ettm1:96",
+        "ettm2:192",
+        "ettm2:336",
+        "ettm2:720",
+        "ettm2:96",
+        "exchange_rate:192",
+        "exchange_rate:336",
+        "exchange_rate:720",
+        "exchange_rate:96",
+        "ili:24",
+        "ili:36",
+        "ili:48",
+        "ili:60",
+        "traffic:192",
+        "traffic:336",
+        "traffic:720",
+        "traffic:96",
+        "weather:192",
+        "weather:336",
+        "weather:720",
+        "weather:96"
+      ]
+    },
+    {
+      "label": "r1_v3",
+      "seed": 2021,
+      "variant": "full",
+      "method": "r1",
+      "freq": 0.0,
+      "diff": 0.0,
+      "cases": [
+        "electricity:192",
+        "electricity:336",
+        "electricity:720",
+        "electricity:96",
+        "etth1:192",
+        "etth1:336",
+        "etth1:720",
+        "etth1:96",
+        "etth2:192",
+        "etth2:336",
+        "etth2:720",
+        "etth2:96",
+        "ettm1:192",
+        "ettm1:336",
+        "ettm1:720",
+        "ettm1:96",
+        "ettm2:192",
+        "ettm2:336",
+        "ettm2:720",
+        "ettm2:96",
+        "exchange_rate:192",
+        "exchange_rate:336",
+        "exchange_rate:720",
+        "exchange_rate:96",
+        "ili:24",
+        "ili:36",
+        "ili:48",
+        "ili:60",
+        "traffic:192",
+        "traffic:336",
+        "traffic:720",
+        "traffic:96",
+        "weather:192",
+        "weather:336",
+        "weather:720",
+        "weather:96"
+      ]
+    },
+    {
+      "label": "r2_v3",
+      "seed": 2021,
+      "variant": "full",
+      "method": "r2",
+      "freq": 0.0,
+      "diff": 0.0,
+      "cases": [
+        "electricity:192",
+        "electricity:336",
+        "electricity:720",
+        "electricity:96",
+        "etth1:192",
+        "etth1:336",
+        "etth1:720",
+        "etth1:96",
+        "etth2:192",
+        "etth2:336",
+        "etth2:720",
+        "etth2:96",
+        "ettm1:192",
+        "ettm1:336",
+        "ettm1:720",
+        "ettm1:96",
+        "ettm2:192",
+        "ettm2:336",
+        "ettm2:720",
+        "ettm2:96",
+        "exchange_rate:192",
+        "exchange_rate:336",
+        "exchange_rate:720",
+        "exchange_rate:96",
+        "ili:24",
+        "ili:36",
+        "ili:48",
+        "ili:60",
+        "traffic:192",
+        "traffic:336",
+        "traffic:720",
+        "traffic:96",
+        "weather:192",
+        "weather:336",
+        "weather:720",
+        "weather:96"
+      ]
+    },
+    {
+      "label": "r3_mse",
+      "seed": 2021,
+      "variant": "full",
+      "method": "r3",
+      "freq": 0.0,
+      "diff": 0.0,
+      "cases": [
+        "electricity:192",
+        "electricity:336",
+        "electricity:720",
+        "electricity:96",
+        "etth1:192",
+        "etth1:336",
+        "etth1:720",
+        "etth1:96",
+        "etth2:192",
+        "etth2:336",
+        "etth2:720",
+        "etth2:96",
+        "ettm1:192",
+        "ettm1:336",
+        "ettm1:720",
+        "ettm1:96",
+        "ettm2:192",
+        "ettm2:336",
+        "ettm2:720",
+        "ettm2:96",
+        "exchange_rate:192",
+        "exchange_rate:336",
+        "exchange_rate:720",
+        "exchange_rate:96",
+        "ili:24",
+        "ili:36",
+        "ili:48",
+        "ili:60",
+        "traffic:192",
+        "traffic:336",
+        "traffic:720",
+        "traffic:96",
+        "weather:192",
+        "weather:336",
+        "weather:720",
+        "weather:96"
+      ]
+    },
+    {
+      "label": "dlinear_s11",
+      "seed": 2021,
+      "variant": "full",
+      "method": "dlinear",
+      "freq": 0.01,
+      "diff": 0.01,
+      "cases": [
+        "electricity:192",
+        "electricity:336",
+        "electricity:720",
+        "electricity:96",
+        "etth1:192",
+        "etth1:336",
+        "etth1:720",
+        "etth1:96",
+        "etth2:192",
+        "etth2:336",
+        "etth2:720",
+        "etth2:96",
+        "ettm1:192",
+        "ettm1:336",
+        "ettm1:720",
+        "ettm1:96",
+        "ettm2:192",
+        "ettm2:336",
+        "ettm2:720",
+        "ettm2:96",
+        "exchange_rate:192",
+        "exchange_rate:336",
+        "exchange_rate:720",
+        "exchange_rate:96",
+        "ili:24",
+        "ili:36",
+        "ili:48",
+        "ili:60",
+        "traffic:192",
+        "traffic:336",
+        "traffic:720",
+        "traffic:96",
+        "weather:192",
+        "weather:336",
+        "weather:720",
+        "weather:96"
+      ]
+    },
+    {
+      "label": "r3_s11",
+      "seed": 2021,
+      "variant": "full",
+      "method": "r3",
+      "freq": 0.01,
+      "diff": 0.01,
+      "cases": [
+        "electricity:192",
+        "electricity:336",
+        "electricity:720",
+        "electricity:96",
+        "etth1:192",
+        "etth1:336",
+        "etth1:720",
+        "etth1:96",
+        "etth2:192",
+        "etth2:336",
+        "etth2:720",
+        "etth2:96",
+        "ettm1:192",
+        "ettm1:336",
+        "ettm1:720",
+        "ettm1:96",
+        "ettm2:192",
+        "ettm2:336",
+        "ettm2:720",
+        "ettm2:96",
+        "exchange_rate:192",
+        "exchange_rate:336",
+        "exchange_rate:720",
+        "exchange_rate:96",
+        "ili:24",
+        "ili:36",
+        "ili:48",
+        "ili:60",
+        "traffic:192",
+        "traffic:336",
+        "traffic:720",
+        "traffic:96",
+        "weather:192",
+        "weather:336",
+        "weather:720",
+        "weather:96"
+      ]
+    },
+    {
+      "label": "v0_mse",
+      "seed": 2022,
+      "variant": "full",
+      "method": "dlinear",
+      "freq": 0.0,
+      "diff": 0.0,
+      "cases": [
+        "electricity:192",
+        "electricity:336",
+        "electricity:720",
+        "electricity:96",
+        "etth1:192",
+        "etth1:336",
+        "etth1:720",
+        "etth1:96",
+        "etth2:192",
+        "etth2:336",
+        "etth2:720",
+        "etth2:96",
+        "ettm2:192",
+        "ettm2:336",
+        "ettm2:720",
+        "ettm2:96",
+        "exchange_rate:192",
+        "exchange_rate:336",
+        "exchange_rate:720",
+        "exchange_rate:96",
+        "weather:192",
+        "weather:336",
+        "weather:720",
+        "weather:96"
+      ]
+    },
+    {
+      "label": "v0_mse",
+      "seed": 2023,
+      "variant": "full",
+      "method": "dlinear",
+      "freq": 0.0,
+      "diff": 0.0,
+      "cases": [
+        "electricity:192",
+        "electricity:336",
+        "electricity:720",
+        "electricity:96",
+        "etth1:192",
+        "etth1:336",
+        "etth1:720",
+        "etth1:96",
+        "etth2:192",
+        "etth2:336",
+        "etth2:720",
+        "etth2:96",
+        "ettm2:192",
+        "ettm2:336",
+        "ettm2:720",
+        "ettm2:96",
+        "exchange_rate:192",
+        "exchange_rate:336",
+        "exchange_rate:720",
+        "exchange_rate:96",
+        "weather:192",
+        "weather:336",
+        "weather:720",
+        "weather:96"
+      ]
+    },
+    {
+      "label": "r1_v3",
+      "seed": 2022,
+      "variant": "full",
+      "method": "r1",
+      "freq": 0.0,
+      "diff": 0.0,
+      "cases": [
+        "electricity:192",
+        "electricity:336",
+        "electricity:720",
+        "electricity:96",
+        "etth1:192",
+        "etth1:336",
+        "etth1:720",
+        "etth1:96",
+        "etth2:192",
+        "etth2:336",
+        "etth2:720",
+        "etth2:96",
+        "ettm2:192",
+        "ettm2:336",
+        "ettm2:720",
+        "ettm2:96",
+        "exchange_rate:192",
+        "exchange_rate:336",
+        "exchange_rate:720",
+        "exchange_rate:96",
+        "weather:192",
+        "weather:336",
+        "weather:720",
+        "weather:96"
+      ]
+    },
+    {
+      "label": "r1_v3",
+      "seed": 2023,
+      "variant": "full",
+      "method": "r1",
+      "freq": 0.0,
+      "diff": 0.0,
+      "cases": [
+        "electricity:192",
+        "electricity:336",
+        "electricity:720",
+        "electricity:96",
+        "etth1:192",
+        "etth1:336",
+        "etth1:720",
+        "etth1:96",
+        "etth2:192",
+        "etth2:336",
+        "etth2:720",
+        "etth2:96",
+        "ettm2:192",
+        "ettm2:336",
+        "ettm2:720",
+        "ettm2:96",
+        "exchange_rate:192",
+        "exchange_rate:336",
+        "exchange_rate:720",
+        "exchange_rate:96",
+        "weather:192",
+        "weather:336",
+        "weather:720",
+        "weather:96"
+      ]
+    },
+    {
+      "label": "r2_v3",
+      "seed": 2022,
+      "variant": "full",
+      "method": "r2",
+      "freq": 0.0,
+      "diff": 0.0,
+      "cases": [
+        "electricity:192",
+        "electricity:336",
+        "electricity:720",
+        "electricity:96",
+        "etth1:192",
+        "etth1:336",
+        "etth1:720",
+        "etth1:96",
+        "etth2:192",
+        "etth2:336",
+        "etth2:720",
+        "etth2:96",
+        "ettm2:192",
+        "ettm2:336",
+        "ettm2:720",
+        "ettm2:96",
+        "exchange_rate:192",
+        "exchange_rate:336",
+        "exchange_rate:720",
+        "exchange_rate:96",
+        "weather:192",
+        "weather:336",
+        "weather:720",
+        "weather:96"
+      ]
+    },
+    {
+      "label": "r2_v3",
+      "seed": 2023,
+      "variant": "full",
+      "method": "r2",
+      "freq": 0.0,
+      "diff": 0.0,
+      "cases": [
+        "electricity:192",
+        "electricity:336",
+        "electricity:720",
+        "electricity:96",
+        "etth1:192",
+        "etth1:336",
+        "etth1:720",
+        "etth1:96",
+        "etth2:192",
+        "etth2:336",
+        "etth2:720",
+        "etth2:96",
+        "ettm2:192",
+        "ettm2:336",
+        "ettm2:720",
+        "ettm2:96",
+        "exchange_rate:192",
+        "exchange_rate:336",
+        "exchange_rate:720",
+        "exchange_rate:96",
+        "weather:192",
+        "weather:336",
+        "weather:720",
+        "weather:96"
+      ]
+    },
+    {
+      "label": "r3_s11",
+      "seed": 2022,
+      "variant": "full",
+      "method": "r3",
+      "freq": 0.01,
+      "diff": 0.01,
+      "cases": [
+        "electricity:192",
+        "electricity:336",
+        "electricity:720",
+        "electricity:96",
+        "etth1:192",
+        "etth1:336",
+        "etth1:720",
+        "etth1:96",
+        "etth2:192",
+        "etth2:336",
+        "etth2:720",
+        "etth2:96",
+        "ettm2:192",
+        "ettm2:336",
+        "ettm2:720",
+        "ettm2:96",
+        "exchange_rate:192",
+        "exchange_rate:336",
+        "exchange_rate:720",
+        "exchange_rate:96",
+        "weather:192",
+        "weather:336",
+        "weather:720",
+        "weather:96"
+      ]
+    },
+    {
+      "label": "r3_s11",
+      "seed": 2023,
+      "variant": "full",
+      "method": "r3",
+      "freq": 0.01,
+      "diff": 0.01,
+      "cases": [
+        "electricity:192",
+        "electricity:336",
+        "electricity:720",
+        "electricity:96",
+        "etth1:192",
+        "etth1:336",
+        "etth1:720",
+        "etth1:96",
+        "etth2:192",
+        "etth2:336",
+        "etth2:720",
+        "etth2:96",
+        "ettm2:192",
+        "ettm2:336",
+        "ettm2:720",
+        "ettm2:96",
+        "exchange_rate:192",
+        "exchange_rate:336",
+        "exchange_rate:720",
+        "exchange_rate:96",
+        "weather:192",
+        "weather:336",
+        "weather:720",
+        "weather:96"
+      ]
+    },
+    {
+      "label": "r1_v3",
+      "seed": 2021,
+      "variant": "k32",
+      "method": "r1",
+      "freq": 0.0,
+      "diff": 0.0,
+      "cases": [
+        "electricity:96",
+        "ettm2:720",
+        "exchange_rate:720",
+        "ili:60",
+        "weather:96"
+      ]
+    },
+    {
+      "label": "r1_v3",
+      "seed": 2021,
+      "variant": "energy",
+      "method": "r1",
+      "freq": 0.0,
+      "diff": 0.0,
+      "cases": [
+        "electricity:96",
+        "ettm2:720",
+        "exchange_rate:720",
+        "ili:60",
+        "weather:96"
+      ]
+    },
+    {
+      "label": "r1_v3",
+      "seed": 2021,
+      "variant": "static",
+      "method": "r1",
+      "freq": 0.0,
+      "diff": 0.0,
+      "cases": [
+        "electricity:96",
+        "ettm2:720",
+        "exchange_rate:720",
+        "ili:60",
+        "weather:96"
+      ]
+    },
+    {
+      "label": "r1_v3",
+      "seed": 2021,
+      "variant": "single_scale",
+      "method": "r1",
+      "freq": 0.0,
+      "diff": 0.0,
+      "cases": [
+        "electricity:96",
+        "ettm2:720",
+        "exchange_rate:720",
+        "ili:60",
+        "weather:96"
+      ]
+    },
+    {
+      "label": "r2_v3",
+      "seed": 2021,
+      "variant": "zero_shift",
+      "method": "r2",
+      "freq": 0.0,
+      "diff": 0.0,
+      "cases": [
+        "electricity:96",
+        "etth2:96",
+        "exchange_rate:336",
+        "ili:60",
+        "traffic:336"
+      ]
+    },
+    {
+      "label": "r2_v3",
+      "seed": 2021,
+      "variant": "self_only",
+      "method": "r2",
+      "freq": 0.0,
+      "diff": 0.0,
+      "cases": [
+        "electricity:96",
+        "etth2:96",
+        "exchange_rate:336",
+        "ili:60",
+        "traffic:336"
+      ]
+    },
+    {
+      "label": "r2_v3",
+      "seed": 2021,
+      "variant": "unprotected",
+      "method": "r2",
+      "freq": 0.0,
+      "diff": 0.0,
+      "cases": [
+        "electricity:96",
+        "etth2:96",
+        "exchange_rate:336",
+        "ili:60",
+        "traffic:336"
+      ]
+    },
+    {
+      "label": "dlinear_freqonly",
+      "seed": 2021,
+      "variant": "full",
+      "method": "dlinear",
+      "freq": 0.01,
+      "diff": 0.0,
+      "cases": [
+        "etth2:96",
+        "ettm2:192",
+        "exchange_rate:720",
+        "ili:48",
+        "weather:96"
+      ]
+    },
+    {
+      "label": "dlinear_diffonly",
+      "seed": 2021,
+      "variant": "full",
+      "method": "dlinear",
+      "freq": 0.0,
+      "diff": 0.01,
+      "cases": [
+        "etth2:96",
+        "ettm2:192",
+        "exchange_rate:720",
+        "ili:48",
+        "weather:96"
+      ]
+    },
+    {
+      "label": "r3_freqonly",
+      "seed": 2021,
+      "variant": "full",
+      "method": "r3",
+      "freq": 0.01,
+      "diff": 0.0,
+      "cases": [
+        "etth2:96",
+        "ettm2:192",
+        "exchange_rate:720",
+        "ili:48",
+        "weather:96"
+      ]
+    },
+    {
+      "label": "r3_diffonly",
+      "seed": 2021,
+      "variant": "full",
+      "method": "r3",
+      "freq": 0.0,
+      "diff": 0.01,
+      "cases": [
+        "etth2:96",
+        "ettm2:192",
+        "exchange_rate:720",
+        "ili:48",
+        "weather:96"
+      ]
+    },
+    {
+      "label": "r3_s11",
+      "seed": 2021,
+      "variant": "uniform",
+      "method": "r3",
+      "freq": 0.01,
+      "diff": 0.01,
+      "cases": [
+        "etth2:96",
+        "ettm2:192",
+        "exchange_rate:720",
+        "ili:48",
+        "weather:96"
+      ]
+    },
+    {
+      "label": "r3_s11",
+      "seed": 2021,
+      "variant": "constant",
+      "method": "r3",
+      "freq": 0.01,
+      "diff": 0.01,
+      "cases": [
+        "etth2:96",
+        "ettm2:192",
+        "exchange_rate:720",
+        "ili:48",
+        "weather:96"
+      ]
+    },
+    {
+      "label": "r3_s11",
+      "seed": 2021,
+      "variant": "shuffled_stats",
+      "method": "r3",
+      "freq": 0.01,
+      "diff": 0.01,
+      "cases": [
+        "etth2:96",
+        "ettm2:192",
+        "exchange_rate:720",
+        "ili:48",
+        "weather:96"
+      ]
+    },
+    {
+      "label": "r3_mse",
+      "seed": 2022,
+      "variant": "full",
+      "method": "r3",
+      "freq": 0.0,
+      "diff": 0.0,
+      "cases": [
+        "etth2:720",
+        "etth2:96",
+        "ettm2:720",
+        "ettm2:96",
+        "exchange_rate:720",
+        "exchange_rate:96",
+        "weather:720",
+        "weather:96"
+      ]
+    },
+    {
+      "label": "r3_mse",
+      "seed": 2023,
+      "variant": "full",
+      "method": "r3",
+      "freq": 0.0,
+      "diff": 0.0,
+      "cases": [
+        "etth2:720",
+        "etth2:96",
+        "ettm2:720",
+        "ettm2:96",
+        "exchange_rate:720",
+        "exchange_rate:96",
+        "weather:720",
+        "weather:96"
+      ]
+    },
+    {
+      "label": "dlinear_s11",
+      "seed": 2022,
+      "variant": "full",
+      "method": "dlinear",
+      "freq": 0.01,
+      "diff": 0.01,
+      "cases": [
+        "etth2:720",
+        "etth2:96",
+        "ettm2:720",
+        "ettm2:96",
+        "exchange_rate:720",
+        "exchange_rate:96",
+        "weather:720",
+        "weather:96"
+      ]
+    },
+    {
+      "label": "dlinear_s11",
+      "seed": 2023,
+      "variant": "full",
+      "method": "dlinear",
+      "freq": 0.01,
+      "diff": 0.01,
+      "cases": [
+        "etth2:720",
+        "etth2:96",
+        "ettm2:720",
+        "ettm2:96",
+        "exchange_rate:720",
+        "exchange_rate:96",
+        "weather:720",
+        "weather:96"
+      ]
+    }
+  ],
+  "validation_reports_sha256": {
+    "01_路线一_频域感知与自适应多尺度分解": "2ea4060d14e807b5ad3d520c41af6ffd55401e86e3e6e8c6aa727610e017e43b",
+    "03_路线三_动态工况路由线性专家与去相关训练": "7ba9e4cbe01ef9358909aab7984e964b097514e99289e65ba098f30ab5e155b9",
+    "02_路线二_变量交互与低秩门控跨通道耦合": "9cfee7163fc9e59a2d0d7cb6c77391a96ef7595003d819a0a9a66b023df6e73d"
+  },
+  "stage3_objective_choice": {
+    "seed": 2021,
+    "selection_split": "validation",
+    "candidates": [
+      {
+        "tag": "s11",
+        "freq": 0.01,
+        "diff": 0.01,
+        "ratio": 0.9957643598359176,
+        "matched_settings": 5
+      },
+      {
+        "tag": "s15",
+        "freq": 0.01,
+        "diff": 0.05,
+        "ratio": 1.0118423749980208,
+        "matched_settings": 5
+      }
+    ],
+    "selected": {
+      "tag": "s11",
+      "freq": 0.01,
+      "diff": 0.01,
+      "ratio": 0.9957643598359176,
+      "matched_settings": 5
+    },
+    "validation_sha256": {
+      "dlinear_s11/ettm2_192": "6bbfd4faebd321cb2e73b7f87c96c8213028e4e88db77caab780af65e087e258",
+      "dlinear_s11/exchange_rate_192": "49d49fc71946f99b20f905d1cb261095bc241606f9adcb52df77c47d3edb690f",
+      "dlinear_s11/ili_48": "cfb2efc10bcbcc1ae4b6320e2b8e63879036f9ffd6aefe422558873287ebb11d",
+      "dlinear_s11/etth2_96": "ab32cf605a3ee8215c3104e6696ffb8f74e2bcbdc516fa7e478d79833c8e89a2",
+      "dlinear_s11/weather_96": "59f8171a44345ff2d3b3bad8f61eae9843bc1428aeb94e716adb1c314b65e6c1",
+      "r3_s11/ettm2_192": "7098f826032be7060a5cccc54f04d8633f124e9fe3c598b7d1ddfacaee02f656",
+      "r3_s11/exchange_rate_192": "b6f17eefae0f20ca40db8ec86ca0f1fc59327a72508a00f221adad362a43f1d9",
+      "r3_s11/ili_48": "e36380631eb80aad07f346795d84d4408b39bb261fb6c4d34e966f666a9d4f91",
+      "r3_s11/etth2_96": "7fff03fd0abefc6940cfc8c58dba25f03fef9e190ea8585717cdfb61d9c07db8",
+      "r3_s11/weather_96": "272adb80de19c3d69c0a3609701cf16b6a9af116162d453c9c40f11cf0e5c418",
+      "dlinear_s15/ettm2_192": "1dfb71224111896a29e15458ddf36f68bd99eebd1316ffa5954e10e5680893fd",
+      "dlinear_s15/exchange_rate_192": "8f4cbb1310d48fc900359d0a50465d167478872dc7689cc9ab467904fe1c20d1",
+      "dlinear_s15/ili_48": "3e0dc41cf4c97b1e3c7276ba844877d2fc38e2554da9b822f04871668d19eaf5",
+      "dlinear_s15/etth2_96": "7d66a7129a362e814533c40de512adb9bc7543bcba0ddb1fb4c556b08d086493",
+      "dlinear_s15/weather_96": "84a9eb510158022b9484b91f0a07d783c27463e756c7a523400afc24f7130d51",
+      "r3_s15/ettm2_192": "ad2cd0b27212680deb5299f1a2d63d6579d11d36bee5a6a14937fa9dbd59eb47",
+      "r3_s15/exchange_rate_192": "2355820f2364d403e0c20a68de733898f49cdf6cfcb1d1ecf28d1ca26bf7bac0",
+      "r3_s15/ili_48": "34206395ab0aa7bbd2cd8fe039fba5f54a26fb8c48aa8e2836307a1126ba1f95",
+      "r3_s15/etth2_96": "bfd8291df9d806483bbd125c1d34fd9748fd72ac1355c0e1c9108fde47ca89e1",
+      "r3_s15/weather_96": "469450516725711d9f69a175b7967d8e89ed649bae282be8ff53ce037347efeb"
+    }
+  },
+  "adaptive_policy": {
+    "dlinear": {
+      "traffic_720": "dlinear_s11",
+      "exchange_rate_336": "v0_mse",
+      "etth1_720": "v0_mse",
+      "weather_96": "dlinear_s11",
+      "ettm2_336": "dlinear_s11",
+      "electricity_720": "dlinear_s11",
+      "etth1_336": "dlinear_s11",
+      "ettm1_720": "dlinear_s11",
+      "ili_48": "dlinear_s11",
+      "etth2_192": "dlinear_s11",
+      "ili_24": "dlinear_s11",
+      "traffic_336": "dlinear_s11",
+      "electricity_192": "dlinear_s11",
+      "etth2_96": "dlinear_s11",
+      "traffic_192": "dlinear_s11",
+      "etth2_336": "dlinear_s11",
+      "ili_36": "dlinear_s11",
+      "electricity_96": "dlinear_s11",
+      "traffic_96": "dlinear_s11",
+      "ettm2_96": "dlinear_s11",
+      "etth1_192": "v0_mse",
+      "ili_60": "dlinear_s11",
+      "electricity_336": "dlinear_s11",
+      "ettm2_720": "v0_mse",
+      "weather_336": "dlinear_s11",
+      "exchange_rate_96": "v0_mse",
+      "ettm1_192": "dlinear_s11",
+      "etth2_720": "dlinear_s11",
+      "weather_720": "dlinear_s11",
+      "exchange_rate_720": "dlinear_s11",
+      "exchange_rate_192": "dlinear_s11",
+      "etth1_96": "v0_mse",
+      "weather_192": "dlinear_s11",
+      "ettm1_96": "dlinear_s11",
+      "ettm1_336": "dlinear_s11",
+      "ettm2_192": "dlinear_s11"
+    },
+    "r3": {
+      "traffic_720": "r3_s11",
+      "exchange_rate_336": "r3_mse",
+      "etth1_720": "r3_s11",
+      "weather_96": "r3_s11",
+      "ettm2_336": "r3_s11",
+      "electricity_720": "r3_s11",
+      "etth1_336": "r3_s11",
+      "ettm1_720": "r3_s11",
+      "ili_48": "r3_mse",
+      "etth2_192": "r3_s11",
+      "ili_24": "r3_s11",
+      "traffic_336": "r3_mse",
+      "electricity_192": "r3_s11",
+      "etth2_96": "r3_mse",
+      "traffic_192": "r3_s11",
+      "etth2_336": "r3_s11",
+      "ili_36": "r3_mse",
+      "electricity_96": "r3_s11",
+      "traffic_96": "r3_mse",
+      "ettm2_96": "r3_s11",
+      "etth1_192": "r3_mse",
+      "ili_60": "r3_s11",
+      "electricity_336": "r3_s11",
+      "ettm2_720": "r3_mse",
+      "weather_336": "r3_s11",
+      "exchange_rate_96": "r3_mse",
+      "ettm1_192": "r3_mse",
+      "etth2_720": "r3_s11",
+      "weather_720": "r3_s11",
+      "exchange_rate_720": "r3_s11",
+      "exchange_rate_192": "r3_mse",
+      "etth1_96": "r3_mse",
+      "weather_192": "r3_s11",
+      "ettm1_96": "r3_s11",
+      "ettm1_336": "r3_s11",
+      "ettm2_192": "r3_s11"
+    }
+  },
+  "design_sha256": "3774e5bac5778653da32ef2741d980f90097d46eb5448b4ef88b9a58e9fb34bd",
+  "evaluation_protocol_sha256": "80d10cb9f84293bcdd29aa5584a75b708f36c7d1ee0b1fd32358e9ae85f29ba6"
+}

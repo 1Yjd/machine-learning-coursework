@@ -1,0 +1,70 @@
+{
+  "label": "r2_v4",
+  "dataset": "weather",
+  "horizon": 336,
+  "lookback": 336,
+  "channels": 21,
+  "seed": 2021,
+  "params": 237971,
+  "trainable_params": 0,
+  "train_seconds": 0.0,
+  "calibration_seconds": 2.9625196270644665,
+  "batch": 16,
+  "microbatch": 16,
+  "train_peak_mib": 0.0,
+  "best_epoch": null,
+  "monitoring_mse": [],
+  "gate": {
+    "reason": "accepted",
+    "ridge": 2.0362890063539703e-05,
+    "candidate": 1.0,
+    "beta": 1.0,
+    "minimum_relative_gain": 0.0001,
+    "blocks": {
+      "early": {
+        "windows": 2300,
+        "elements": 16228800,
+        "raw_v3_relative_gain": 0.0010614031527824551,
+        "candidate_relative_gain": 0.0010614031527824551,
+        "applied_relative_gain": 0.0010614031527824551
+      },
+      "late": {
+        "windows": 2300,
+        "elements": 16228800,
+        "raw_v3_relative_gain": 0.0001045362346152517,
+        "candidate_relative_gain": 0.0001045362346152517,
+        "applied_relative_gain": 0.0001045362346152517
+      },
+      "full": {
+        "windows": 4935,
+        "elements": 34821360,
+        "raw_v3_relative_gain": 0.0007023238632726829,
+        "candidate_relative_gain": 0.0007023238632726829,
+        "applied_relative_gain": 0.0007023238632726829
+      }
+    }
+  },
+  "weights": 1.0,
+  "source_checkpoint_sha256": {
+    "anchor": "f65d7178fcf3cd1f89919ef8e5a8cfdb27536b580d0f1568824dbb50a0f5c859",
+    "lag": "e95c80bd8c489b41018d77a1efea2c8a8142e69fc03d85876cb0f8cc5c9a81a4"
+  },
+  "checkpoint_sha256": null,
+  "code_sha256": "e362bc466a05af19df37ef094cf11934ded11517f8b2555db7a3b5307d87ece3",
+  "freq": 0.0,
+  "diff": 0.0,
+  "loss_scales": [
+    1.0,
+    1.0
+  ],
+  "MSE": 0.262514683637688,
+  "MAE": 0.3137738153720253,
+  "windows": 10204,
+  "arm": "r2_v4",
+  "gpu": 3,
+  "gpu_free_at_start_mib": 20917,
+  "physical_peak_mib": 334,
+  "eval_peak_mib": 17.67236328125,
+  "inference_ms_per_microbatch": 1.2607039610544841,
+  "sealed_validation_sha256": "20280a0e461bee1749489049b718c3fa83ed43734c90c101f65c1396179688bf"
+}

@@ -1,0 +1,42 @@
+{
+  "label": "r2_v3",
+  "method": "r2",
+  "variant": "full",
+  "dataset": "electricity",
+  "horizon": 336,
+  "lookback": 336,
+  "seed": 2023,
+  "channels": 321,
+  "batch": 16,
+  "microbatch": 4,
+  "params": 240371,
+  "trainable_params": 13907,
+  "anchor_sha256": "4c8cea4fa3ad2ec52fc5d2975d28ea5e7132459560ca9566c91916a97b9bd6be",
+  "code_sha256": "9ff89fd975ee3a50465c55b6f8a02093c8dcc00b72b29913baaeb06279bee74d",
+  "checkpoint_sha256": "eaa8bbb942e1f70e40a1b15d00cfde37c565cc5f9bea8dcb5ccac41a865e4977",
+  "freq": 0.0,
+  "diff": 0.0,
+  "loss_scales": [
+    1.0,
+    1.0
+  ],
+  "monitoring_mse": [
+    0.14507250138721267,
+    0.14496504999957718,
+    0.14499160991265223,
+    0.14496943099307014,
+    0.14498149827643708
+  ],
+  "best_epoch": 2,
+  "train_seconds": 35.6735013006255,
+  "train_peak_mib": 121.25341796875,
+  "physical_peak_mib": 674,
+  "inference_ms_per_microbatch": 1.2539733250935872,
+  "grad_objective": "cuda_graph",
+  "eval_peak_mib": 58.36474609375,
+  "gpu": 2,
+  "gpu_free_at_start_mib": 20538,
+  "MSE": 0.16883233723045174,
+  "MAE": 0.2674096615433867,
+  "windows": 4925
+}

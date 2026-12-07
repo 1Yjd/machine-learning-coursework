@@ -1,0 +1,70 @@
+{
+  "label": "r2_v4",
+  "dataset": "weather",
+  "horizon": 720,
+  "lookback": 336,
+  "channels": 21,
+  "seed": 2021,
+  "params": 502931,
+  "trainable_params": 0,
+  "train_seconds": 0.0,
+  "calibration_seconds": 2.668582074344158,
+  "batch": 16,
+  "microbatch": 16,
+  "train_peak_mib": 0.0,
+  "best_epoch": null,
+  "monitoring_mse": [],
+  "gate": {
+    "reason": "insufficient_late_gain",
+    "ridge": 3.0989817057346996e-05,
+    "candidate": 0.5507704249244999,
+    "beta": 0.0,
+    "minimum_relative_gain": 0.0001,
+    "blocks": {
+      "early": {
+        "windows": 1916,
+        "elements": 28969920,
+        "raw_v3_relative_gain": 7.995218769148934e-05,
+        "candidate_relative_gain": 0.0001374808960394269,
+        "applied_relative_gain": -0.0
+      },
+      "late": {
+        "windows": 1916,
+        "elements": 28969920,
+        "raw_v3_relative_gain": -0.00035676058381190184,
+        "candidate_relative_gain": -0.0001886123766556424,
+        "applied_relative_gain": -0.0
+      },
+      "full": {
+        "windows": 4551,
+        "elements": 68811120,
+        "raw_v3_relative_gain": 0.00012053948862237061,
+        "candidate_relative_gain": 0.0001261755107924119,
+        "applied_relative_gain": -0.0
+      }
+    }
+  },
+  "weights": 0.0,
+  "source_checkpoint_sha256": {
+    "anchor": "9e6522056a569f72f7e4ec8d0e68b4624924417d14faea9634196a93b1b85524",
+    "lag": "a75de84b11814c679f5b563b4ec9c044ecdd689cf17f398f5419ecaf289eff4b"
+  },
+  "checkpoint_sha256": null,
+  "code_sha256": "e362bc466a05af19df37ef094cf11934ded11517f8b2555db7a3b5307d87ece3",
+  "freq": 0.0,
+  "diff": 0.0,
+  "loss_scales": [
+    1.0,
+    1.0
+  ],
+  "MSE": 0.33208385977567784,
+  "MAE": 0.3740021745020991,
+  "windows": 9820,
+  "arm": "r2_v4",
+  "gpu": 3,
+  "gpu_free_at_start_mib": 20917,
+  "physical_peak_mib": 338,
+  "eval_peak_mib": 22.064453125,
+  "inference_ms_per_microbatch": 0.3757226864496867,
+  "sealed_validation_sha256": "430403f12765ecbd58f70b5d34e6eb087922e2bb17f8e59f2f12d2f6ac1fba01"
+}

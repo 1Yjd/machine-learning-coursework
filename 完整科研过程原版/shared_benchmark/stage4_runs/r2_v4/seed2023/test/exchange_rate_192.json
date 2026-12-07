@@ -1,0 +1,70 @@
+{
+  "label": "r2_v4",
+  "dataset": "exchange_rate",
+  "horizon": 192,
+  "lookback": 336,
+  "channels": 8,
+  "seed": 2023,
+  "params": 138507,
+  "trainable_params": 0,
+  "train_seconds": 0.0,
+  "calibration_seconds": 0.6711894152686,
+  "batch": 8,
+  "microbatch": 8,
+  "train_peak_mib": 0.0,
+  "best_epoch": null,
+  "monitoring_mse": [],
+  "gate": {
+    "reason": "insufficient_late_gain",
+    "ridge": 5.5296592633032775e-06,
+    "candidate": 1.0,
+    "beta": 0.0,
+    "minimum_relative_gain": 0.0001,
+    "blocks": {
+      "early": {
+        "windows": 189,
+        "elements": 290304,
+        "raw_v3_relative_gain": 0.00837844283427774,
+        "candidate_relative_gain": 0.00837844283427774,
+        "applied_relative_gain": -0.0
+      },
+      "late": {
+        "windows": 189,
+        "elements": 290304,
+        "raw_v3_relative_gain": -0.001786554830172823,
+        "candidate_relative_gain": -0.001786554830172823,
+        "applied_relative_gain": -0.0
+      },
+      "full": {
+        "windows": 569,
+        "elements": 873984,
+        "raw_v3_relative_gain": 0.0031215843251399993,
+        "candidate_relative_gain": 0.0031215843251399993,
+        "applied_relative_gain": -0.0
+      }
+    }
+  },
+  "weights": 0.0,
+  "source_checkpoint_sha256": {
+    "anchor": "c09a5ac1f8270c6220308dfb684c1ac00f871f13cd4d5ae208be147e249687cb",
+    "lag": "65c386fdf7f1927c78e0fd5b449bbc9b45e892748d18d8c9b9cedf92acafbb86"
+  },
+  "checkpoint_sha256": null,
+  "code_sha256": "e362bc466a05af19df37ef094cf11934ded11517f8b2555db7a3b5307d87ece3",
+  "freq": 0.0,
+  "diff": 0.0,
+  "loss_scales": [
+    1.0,
+    1.0
+  ],
+  "MSE": 0.1598066120587761,
+  "MAE": 0.29579875441998665,
+  "windows": 1326,
+  "arm": "r2_v4",
+  "gpu": 2,
+  "gpu_free_at_start_mib": 20658,
+  "physical_peak_mib": 330,
+  "eval_peak_mib": 9.47802734375,
+  "inference_ms_per_microbatch": 0.21718132495880127,
+  "sealed_validation_sha256": "91c8aae1e493d4973b9b9fa506c88d6cb7b91297d6458cf40c15b48f082b8968"
+}

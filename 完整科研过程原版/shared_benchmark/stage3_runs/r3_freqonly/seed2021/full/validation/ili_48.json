@@ -1,0 +1,101 @@
+{
+  "label": "r3_freqonly",
+  "method": "r3",
+  "variant": "full",
+  "dataset": "ili",
+  "horizon": 48,
+  "lookback": 104,
+  "seed": 2021,
+  "channels": 7,
+  "batch": 32,
+  "microbatch": 32,
+  "params": 10358,
+  "trainable_params": 10358,
+  "anchor_sha256": null,
+  "code_sha256": "bf40869e81d6eb7ed7918e46a8fe774cadc08fd0336f5807efff827f22bb25cd",
+  "checkpoint_sha256": "a287b09296feeb2758ae5873e9456ced57315fc4a07d6f5dc7865bc3b5d6dd5b",
+  "freq": 0.01,
+  "diff": 0.0,
+  "loss_scales": [
+    0.4427814483642578,
+    0.14115992188453674
+  ],
+  "monitoring_mse": [
+    0.2712022364139557,
+    0.20987242460250854,
+    0.22367814183235168,
+    0.22294802963733673,
+    0.21265925467014313
+  ],
+  "best_epoch": 2,
+  "train_seconds": 1.3104880303144455,
+  "train_peak_mib": 74.82421875,
+  "physical_peak_mib": 502,
+  "inference_ms_per_microbatch": 1.5033173561096191,
+  "grad_objective": "cuda_graph",
+  "eval_peak_mib": 74.82421875,
+  "gpu": 2,
+  "gpu_free_at_start_mib": 19912,
+  "MSE": 0.20719733421087025,
+  "MAE": 0.2784578182916933,
+  "windows": 50,
+  "first_mse": 0.13571032032370567,
+  "late_mse": 0.24639242842793466,
+  "diff_power_ratio": 0.41739683444112824,
+  "last_value_mse": 1.141518212556839,
+  "spectral_high_error_fraction": 0.07027901354731433,
+  "diff_mse": 0.0379719449365917,
+  "high_complex_l1": 0.11082547383977928,
+  "channel_mse": [
+    0.2552117250994377,
+    0.24482839204916443,
+    0.12780410883879673,
+    0.39292012015573546,
+    0.36132034569540605,
+    0.011825448099537093,
+    0.05647119953801456
+  ],
+  "model_diagnostics": {
+    "gate_entropy": 0.8814011168479919,
+    "gate_max_mass": 0.5907745325565338,
+    "channel_gate_max": 0.602629520893097,
+    "gate_mass_channel_std": 0.09272153906524182,
+    "gate_mass_0": 0.14780440419912338,
+    "gate_mass_1": 0.5907745325565338,
+    "gate_mass_2": 0.2614211094379425,
+    "expert_utilization_0": 0.0,
+    "expert_utilization_1": 0.862857152223587,
+    "expert_utilization_2": 0.13714286476373672,
+    "expert_pair_rms": 0.9852160549163819,
+    "phase_dlinear_correlation": 0.8373399710655213,
+    "phase_dlinear_correlation_valid_fraction": 1.0
+  },
+  "high_J_low": {
+    "n": 8,
+    "mse": 0.25631576031446457,
+    "first_mse": 0.021689970279112458,
+    "bias": -0.04853691393509507,
+    "last_mse": 1.411577247083187
+  },
+  "high_J_high": {
+    "n": 0,
+    "mse": null,
+    "first_mse": null,
+    "bias": null,
+    "last_mse": null
+  },
+  "volatility_low": {
+    "n": 8,
+    "mse": 0.25631576031446457,
+    "first_mse": 0.021689970279112458,
+    "bias": -0.04853691393509507,
+    "last_mse": 1.411577247083187
+  },
+  "volatility_high": {
+    "n": 1,
+    "mse": 0.11168362945318222,
+    "first_mse": 0.271687775850296,
+    "bias": 0.017866037786006927,
+    "last_mse": 0.7084915041923523
+  }
+}

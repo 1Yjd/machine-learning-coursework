@@ -1,0 +1,70 @@
+{
+  "label": "r2_v4",
+  "dataset": "exchange_rate",
+  "horizon": 192,
+  "lookback": 336,
+  "channels": 8,
+  "seed": 2021,
+  "params": 138507,
+  "trainable_params": 0,
+  "train_seconds": 0.0,
+  "calibration_seconds": 0.6903288019821048,
+  "batch": 8,
+  "microbatch": 8,
+  "train_peak_mib": 0.0,
+  "best_epoch": null,
+  "monitoring_mse": [],
+  "gate": {
+    "reason": "insufficient_late_gain",
+    "ridge": 7.587201183658299e-06,
+    "candidate": 1.0,
+    "beta": 0.0,
+    "minimum_relative_gain": 0.0001,
+    "blocks": {
+      "early": {
+        "windows": 189,
+        "elements": 290304,
+        "raw_v3_relative_gain": 0.012440461780284589,
+        "candidate_relative_gain": 0.012440461780284589,
+        "applied_relative_gain": -0.0
+      },
+      "late": {
+        "windows": 189,
+        "elements": 290304,
+        "raw_v3_relative_gain": -0.002349854871230943,
+        "candidate_relative_gain": -0.002349854871230943,
+        "applied_relative_gain": -0.0
+      },
+      "full": {
+        "windows": 569,
+        "elements": 873984,
+        "raw_v3_relative_gain": 0.0035140026726617995,
+        "candidate_relative_gain": 0.0035140026726617995,
+        "applied_relative_gain": -0.0
+      }
+    }
+  },
+  "weights": 0.0,
+  "source_checkpoint_sha256": {
+    "anchor": "58a7c5096eb157d1c94e5f3ce388b40dd136ee63a410d403862eeee587a2a847",
+    "lag": "fb4908d4e09cc5518e37b935acaf37edbc0c2fbe8eb7f51f4a6d8c87d29a754e"
+  },
+  "checkpoint_sha256": null,
+  "code_sha256": "e362bc466a05af19df37ef094cf11934ded11517f8b2555db7a3b5307d87ece3",
+  "freq": 0.0,
+  "diff": 0.0,
+  "loss_scales": [
+    1.0,
+    1.0
+  ],
+  "MSE": 0.16205416747752532,
+  "MAE": 0.29578039706672155,
+  "windows": 1326,
+  "arm": "r2_v4",
+  "gpu": 2,
+  "gpu_free_at_start_mib": 20488,
+  "physical_peak_mib": 330,
+  "eval_peak_mib": 9.47802734375,
+  "inference_ms_per_microbatch": 0.23965332905451456,
+  "sealed_validation_sha256": "722be9408b43e1c6952e37c2365cf5fc795091c432371ca5d3fc1011c849288e"
+}

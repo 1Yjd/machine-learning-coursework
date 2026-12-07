@@ -1,0 +1,70 @@
+{
+  "label": "r2_v4",
+  "dataset": "exchange_rate",
+  "horizon": 336,
+  "lookback": 336,
+  "channels": 8,
+  "seed": 2021,
+  "params": 237867,
+  "trainable_params": 0,
+  "train_seconds": 0.0,
+  "calibration_seconds": 0.16680728923529387,
+  "batch": 32,
+  "microbatch": 32,
+  "train_peak_mib": 0.0,
+  "best_epoch": null,
+  "monitoring_mse": [],
+  "gate": {
+    "reason": "insufficient_late_gain",
+    "ridge": 0.00012455843845858856,
+    "candidate": 1.0,
+    "beta": 0.0,
+    "minimum_relative_gain": 0.0001,
+    "blocks": {
+      "early": {
+        "windows": 45,
+        "elements": 120960,
+        "raw_v3_relative_gain": 0.04438138836477167,
+        "candidate_relative_gain": 0.04438138836477167,
+        "applied_relative_gain": -0.0
+      },
+      "late": {
+        "windows": 45,
+        "elements": 120960,
+        "raw_v3_relative_gain": -0.007522702127348194,
+        "candidate_relative_gain": -0.007522702127348194,
+        "applied_relative_gain": -0.0
+      },
+      "full": {
+        "windows": 425,
+        "elements": 1142400,
+        "raw_v3_relative_gain": 0.006146935894940705,
+        "candidate_relative_gain": 0.006146935894940705,
+        "applied_relative_gain": -0.0
+      }
+    }
+  },
+  "weights": 0.0,
+  "source_checkpoint_sha256": {
+    "anchor": "ba5e1fcfa8fede074c64c26ef134c69c68843dd5dc1f3deb3042a92dff307858",
+    "lag": "d3045cf7470c1e94f754f2c77ca664fe6f89222a057d07dda7a027d43f547b36"
+  },
+  "checkpoint_sha256": null,
+  "code_sha256": "e362bc466a05af19df37ef094cf11934ded11517f8b2555db7a3b5307d87ece3",
+  "freq": 0.0,
+  "diff": 0.0,
+  "loss_scales": [
+    1.0,
+    1.0
+  ],
+  "MSE": 0.3332494391923506,
+  "MAE": 0.44139612210355833,
+  "windows": 1182,
+  "arm": "r2_v4",
+  "gpu": 2,
+  "gpu_free_at_start_mib": 20488,
+  "physical_peak_mib": 334,
+  "eval_peak_mib": 12.5830078125,
+  "inference_ms_per_microbatch": 0.21913599967956543,
+  "sealed_validation_sha256": "1d3bcf42a5bdd17bed9b55ac06bd82ce8074d58f40d68f7e7a441f973677fb17"
+}

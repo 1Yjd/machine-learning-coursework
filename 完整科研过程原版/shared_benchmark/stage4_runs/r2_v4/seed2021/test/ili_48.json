@@ -1,0 +1,70 @@
+{
+  "label": "r2_v4",
+  "dataset": "ili",
+  "horizon": 48,
+  "lookback": 104,
+  "channels": 7,
+  "seed": 2021,
+  "params": 13155,
+  "trainable_params": 0,
+  "train_seconds": 0.0,
+  "calibration_seconds": 0.04827292310073972,
+  "batch": 32,
+  "microbatch": 32,
+  "train_peak_mib": 0.0,
+  "best_epoch": null,
+  "monitoring_mse": [],
+  "gate": {
+    "reason": "zero_ridge_candidate",
+    "ridge": 2.2791897675844552e-05,
+    "candidate": 0.0,
+    "beta": 0.0,
+    "minimum_relative_gain": 0.0001,
+    "blocks": {
+      "early": {
+        "windows": 1,
+        "elements": 336,
+        "raw_v3_relative_gain": -0.031287305550664245,
+        "candidate_relative_gain": -0.0,
+        "applied_relative_gain": -0.0
+      },
+      "late": {
+        "windows": 2,
+        "elements": 672,
+        "raw_v3_relative_gain": -0.031066989626244122,
+        "candidate_relative_gain": -0.0,
+        "applied_relative_gain": -0.0
+      },
+      "full": {
+        "windows": 50,
+        "elements": 16800,
+        "raw_v3_relative_gain": -0.0034028410444544165,
+        "candidate_relative_gain": -0.0,
+        "applied_relative_gain": -0.0
+      }
+    }
+  },
+  "weights": 0.0,
+  "source_checkpoint_sha256": {
+    "anchor": "33f5648a53589f39f2221e052657659f296a996bcea15a7d86aa1ae5c5d22da1",
+    "lag": "96baba0169fb6cc0bef7d19cde327c93f05de0c1014a7e0aac9358e02788c718"
+  },
+  "checkpoint_sha256": null,
+  "code_sha256": "e362bc466a05af19df37ef094cf11934ded11517f8b2555db7a3b5307d87ece3",
+  "freq": 0.0,
+  "diff": 0.0,
+  "loss_scales": [
+    1.0,
+    1.0
+  ],
+  "MSE": 2.2983142243902828,
+  "MAE": 1.0788033007189544,
+  "windows": 146,
+  "arm": "r2_v4",
+  "gpu": 2,
+  "gpu_free_at_start_mib": 20498,
+  "physical_peak_mib": 328,
+  "eval_peak_mib": 8.7919921875,
+  "inference_ms_per_microbatch": 0.5300906499226888,
+  "sealed_validation_sha256": "2ad2c3bf774bc0cfb62d69b4a6f5799d4292266df52ea232214485c90164cd2b"
+}

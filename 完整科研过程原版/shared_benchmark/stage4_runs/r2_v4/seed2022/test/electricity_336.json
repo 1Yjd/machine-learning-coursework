@@ -1,0 +1,70 @@
+{
+  "label": "r2_v4",
+  "dataset": "electricity",
+  "horizon": 336,
+  "lookback": 336,
+  "channels": 321,
+  "seed": 2022,
+  "params": 240371,
+  "trainable_params": 0,
+  "train_seconds": 0.0,
+  "calibration_seconds": 2.0033024149015546,
+  "batch": 16,
+  "microbatch": 4,
+  "train_peak_mib": 0.0,
+  "best_epoch": null,
+  "monitoring_mse": [],
+  "gate": {
+    "reason": "accepted",
+    "ridge": 7.098867878209906e-05,
+    "candidate": 0.8352652487752775,
+    "beta": 0.8352652487752775,
+    "minimum_relative_gain": 0.0001,
+    "blocks": {
+      "early": {
+        "windows": 981,
+        "elements": 105806736,
+        "raw_v3_relative_gain": 0.00425264722041432,
+        "candidate_relative_gain": 0.004250708184720844,
+        "applied_relative_gain": 0.004250708184720844
+      },
+      "late": {
+        "windows": 981,
+        "elements": 105806736,
+        "raw_v3_relative_gain": 0.004907666653205886,
+        "candidate_relative_gain": 0.004606934037714775,
+        "applied_relative_gain": 0.004606934037714775
+      },
+      "full": {
+        "windows": 2297,
+        "elements": 247745232,
+        "raw_v3_relative_gain": 0.004655334003262921,
+        "candidate_relative_gain": 0.004471417416534809,
+        "applied_relative_gain": 0.004471417416534809
+      }
+    }
+  },
+  "weights": 0.8352652487752775,
+  "source_checkpoint_sha256": {
+    "anchor": "a3ce4c1677e362d9b9fbccc589daa50613ca76c04ed90c2acc8e87db3aba5f4e",
+    "lag": "f5e3ec995663b52e0c7650e335930004db51a84fd1130a6053aec99885ff982f"
+  },
+  "checkpoint_sha256": null,
+  "code_sha256": "e362bc466a05af19df37ef094cf11934ded11517f8b2555db7a3b5307d87ece3",
+  "freq": 0.0,
+  "diff": 0.0,
+  "loss_scales": [
+    1.0,
+    1.0
+  ],
+  "MSE": 0.16854582905536022,
+  "MAE": 0.26756455634537424,
+  "windows": 4925,
+  "arm": "r2_v4",
+  "gpu": 2,
+  "gpu_free_at_start_mib": 20552,
+  "physical_peak_mib": 386,
+  "eval_peak_mib": 58.48193359375,
+  "inference_ms_per_microbatch": 1.3961386680603027,
+  "sealed_validation_sha256": "a36c09693dd36f7d1d7d5f5c31b49db003a36e4cdbd8b6dc9a1d2e6bdfdbcc82"
+}

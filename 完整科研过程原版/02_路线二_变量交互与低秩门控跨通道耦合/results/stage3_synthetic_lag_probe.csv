@@ -1,0 +1,17 @@
+seed,signal,view,ridge,fit_windows,evaluation_windows,mse
+37,known_source_lag_6,full,1.0,1000,600,0.015088095264415683
+37,shared_cycle_independent_noise,full,1.0,1000,600,0.2760798032193083
+37,known_source_lag_6,zero_shift,1.0,1000,600,0.1613832427703257
+37,shared_cycle_independent_noise,zero_shift,1.0,1000,600,0.2592389268474502
+71,known_source_lag_6,full,1.0,1000,600,0.01619618450436755
+71,shared_cycle_independent_noise,full,1.0,1000,600,0.2862107480024995
+71,known_source_lag_6,zero_shift,1.0,1000,600,0.13548330533647315
+71,shared_cycle_independent_noise,zero_shift,1.0,1000,600,0.26811955371977036
+109,known_source_lag_6,full,1.0,1000,600,0.01482884126525806
+109,shared_cycle_independent_noise,full,1.0,1000,600,0.2745200755974211
+109,known_source_lag_6,zero_shift,1.0,1000,600,0.14738422141719912
+109,shared_cycle_independent_noise,zero_shift,1.0,1000,600,0.2593948680975786
+163,known_source_lag_6,full,1.0,1000,600,0.014845316015109326
+163,shared_cycle_independent_noise,full,1.0,1000,600,0.27478892613216266
+163,known_source_lag_6,zero_shift,1.0,1000,600,0.13768577661759976
+163,shared_cycle_independent_noise,zero_shift,1.0,1000,600,0.26527525601390634

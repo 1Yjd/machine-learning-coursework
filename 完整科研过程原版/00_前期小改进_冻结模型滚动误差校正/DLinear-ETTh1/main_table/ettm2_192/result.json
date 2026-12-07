@@ -1,0 +1,29 @@
+{
+  "dataset": "ettm2",
+  "horizon": 192,
+  "mse": 0.23747283330438365,
+  "mae": 0.31393459163513926,
+  "test_windows": 11329,
+  "best_epoch": 2,
+  "validation": [
+    0.25329494884627013,
+    0.16328510223219625,
+    0.1837802583214927,
+    0.16733183844362276,
+    0.1633312838351996
+  ],
+  "seconds": 15.45,
+  "peak_mib": 22.15,
+  "config": {
+    "seq_len": 336,
+    "pred_len": 192,
+    "enc_in": 7,
+    "individual": false,
+    "data": "ETTm2",
+    "file": "ETTm2.csv",
+    "batch": 32,
+    "learning_rate": 0.001,
+    "lradj": "type1"
+  },
+  "seed": 2021
+}

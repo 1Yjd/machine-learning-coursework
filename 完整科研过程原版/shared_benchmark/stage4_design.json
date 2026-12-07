@@ -1,0 +1,43 @@
+{
+  "main_seed": 2021,
+  "seeds": [
+    2021,
+    2022,
+    2023
+  ],
+  "rep_datasets": [
+    "etth1",
+    "etth2",
+    "ettm2",
+    "electricity",
+    "weather",
+    "exchange_rate"
+  ],
+  "per_route": 84,
+  "phase_count": {
+    "fresh_fit": 252,
+    "analytic_route2": 84,
+    "validation_arms": 336,
+    "locked_final_policies": 252
+  },
+  "protocol": {
+    "split": "unchanged Stage 3 contract; StandardScaler train only",
+    "holdout": "validation targets disjoint about floor((train_end+val_end)/2); overlapping gap only included in full metrics",
+    "minimum_block_gain": 0.0001,
+    "r1_ridge_fraction": 0.05,
+    "r2_ridge_fraction": 0.1,
+    "r3_fixed_loss": [
+      0.01,
+      0.01
+    ],
+    "r3_full_point_tolerance": 0,
+    "r3_block_point_tolerance": 0.005,
+    "r3_max_structure_deterioration": 0.01,
+    "r3_structure": [
+      "first_difference_MSE",
+      "full_complex_orthonormal_FFT_L1"
+    ],
+    "r3_missing_purged_blocks": "available block guards plus full validation metrics; explicit missing-block caveat",
+    "model_early_stop": "Stage 3 original, validation certification independent of gain fitting only"
+  }
+}

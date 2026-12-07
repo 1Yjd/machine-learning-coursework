@@ -1,0 +1,234 @@
+{
+  "name": "03_路线三_动态工况路由线性专家与去相关训练",
+  "versions": [
+    "v1_router",
+    "v2_heterogeneous"
+  ],
+  "memory_peak_mib": {
+    "v1_router": 1498,
+    "v2_heterogeneous": 1386
+  },
+  "diagnostic_retrains": {},
+  "paired": {
+    "validation": {
+      "v1_vs_v0": {
+        "MSE": {
+          "mean_gain_pct": 3.072345419162949,
+          "median_gain_pct": 0.5284796727224816,
+          "improved": 21,
+          "degraded": 15,
+          "ties": 0,
+          "best": [
+            "exchange_rate_720",
+            61.08271433669741
+          ],
+          "worst": [
+            "etth1_720",
+            -26.70709440606027
+          ],
+          "mean_absolute_value_before": 0.5195095491524807,
+          "mean_absolute_value_after": 0.45826184132105235
+        },
+        "MAE": {
+          "mean_gain_pct": 2.9202223519896977,
+          "median_gain_pct": 1.7752977376815082,
+          "improved": 26,
+          "degraded": 10,
+          "ties": 0,
+          "best": [
+            "exchange_rate_336",
+            41.646963365645625
+          ],
+          "worst": [
+            "etth1_720",
+            -13.121965448773821
+          ],
+          "mean_absolute_value_before": 0.42923107909206437,
+          "mean_absolute_value_after": 0.40404540919705145
+        }
+      },
+      "v2_vs_v0": {
+        "MSE": {
+          "mean_gain_pct": 2.2004279164879534,
+          "median_gain_pct": -1.0413667920709524,
+          "improved": 13,
+          "degraded": 23,
+          "ties": 0,
+          "best": [
+            "exchange_rate_720",
+            66.93680389607401
+          ],
+          "worst": [
+            "etth1_720",
+            -19.125902140796768
+          ],
+          "mean_absolute_value_before": 0.5195095491524807,
+          "mean_absolute_value_after": 0.45082144374230926
+        },
+        "MAE": {
+          "mean_gain_pct": 2.0910394386983993,
+          "median_gain_pct": 0.16352131866634867,
+          "improved": 20,
+          "degraded": 16,
+          "ties": 0,
+          "best": [
+            "exchange_rate_720",
+            45.0590102174105
+          ],
+          "worst": [
+            "ili_48",
+            -12.996669979706166
+          ],
+          "mean_absolute_value_before": 0.42923107909206437,
+          "mean_absolute_value_after": 0.4034255900806724
+        }
+      },
+      "v2_vs_v1": {
+        "MSE": {
+          "mean_gain_pct": -0.8197397931894528,
+          "median_gain_pct": -0.2767933941651757,
+          "improved": 17,
+          "degraded": 19,
+          "ties": 0,
+          "best": [
+            "exchange_rate_720",
+            15.042389158442182
+          ],
+          "worst": [
+            "ili_48",
+            -26.56518343625511
+          ],
+          "mean_absolute_value_before": 0.45826184132105235,
+          "mean_absolute_value_after": 0.45082144374230926
+        },
+        "MAE": {
+          "mean_gain_pct": -0.7564711609549049,
+          "median_gain_pct": -0.11066721941662139,
+          "improved": 18,
+          "degraded": 18,
+          "ties": 0,
+          "best": [
+            "exchange_rate_720",
+            9.97534637487888
+          ],
+          "worst": [
+            "ili_60",
+            -15.282379524918621
+          ],
+          "mean_absolute_value_before": 0.40404540919705145,
+          "mean_absolute_value_after": 0.4034255900806724
+        }
+      }
+    },
+    "test": {
+      "v1_vs_v0": {
+        "MSE": {
+          "mean_gain_pct": 4.207441259977518,
+          "median_gain_pct": 1.606761267045237,
+          "improved": 27,
+          "degraded": 9,
+          "ties": 0,
+          "best": [
+            "etth2_720",
+            46.314740900191985
+          ],
+          "worst": [
+            "exchange_rate_192",
+            -13.925515857460159
+          ],
+          "mean_absolute_value_before": 0.5688314318827142,
+          "mean_absolute_value_after": 0.5212487725790974
+        },
+        "MAE": {
+          "mean_gain_pct": 4.845237063187994,
+          "median_gain_pct": 2.1598078816948085,
+          "improved": 33,
+          "degraded": 3,
+          "ties": 0,
+          "best": [
+            "etth2_720",
+            28.55872801149033
+          ],
+          "worst": [
+            "exchange_rate_192",
+            -3.592044219127777
+          ],
+          "mean_absolute_value_before": 0.44570636983805295,
+          "mean_absolute_value_after": 0.4190677448789249
+        }
+      },
+      "v2_vs_v0": {
+        "MSE": {
+          "mean_gain_pct": 2.3776493497015236,
+          "median_gain_pct": 0.3313484588715887,
+          "improved": 21,
+          "degraded": 15,
+          "ties": 0,
+          "best": [
+            "etth2_720",
+            31.141613846301663
+          ],
+          "worst": [
+            "exchange_rate_192",
+            -21.409543934762198
+          ],
+          "mean_absolute_value_before": 0.5688314318827142,
+          "mean_absolute_value_after": 0.523519009682372
+        },
+        "MAE": {
+          "mean_gain_pct": 4.34908143585887,
+          "median_gain_pct": 2.2654535361920916,
+          "improved": 27,
+          "degraded": 9,
+          "ties": 0,
+          "best": [
+            "etth2_720",
+            20.674824321171858
+          ],
+          "worst": [
+            "exchange_rate_192",
+            -5.948996537720053
+          ],
+          "mean_absolute_value_before": 0.44570636983805295,
+          "mean_absolute_value_after": 0.4173780508431793
+        }
+      },
+      "v2_vs_v1": {
+        "MSE": {
+          "mean_gain_pct": -2.4109279823586953,
+          "median_gain_pct": -0.9653842306990845,
+          "improved": 8,
+          "degraded": 28,
+          "ties": 0,
+          "best": [
+            "ili_24",
+            11.28958482210276
+          ],
+          "worst": [
+            "etth2_720",
+            -28.263115999275467
+          ],
+          "mean_absolute_value_before": 0.5212487725790974,
+          "mean_absolute_value_after": 0.523519009682372
+        },
+        "MAE": {
+          "mean_gain_pct": -0.6006200895296321,
+          "median_gain_pct": -0.3977223540899466,
+          "improved": 11,
+          "degraded": 25,
+          "ties": 0,
+          "best": [
+            "ili_24",
+            10.248515063766861
+          ],
+          "worst": [
+            "etth2_720",
+            -11.035502967509437
+          ],
+          "mean_absolute_value_before": 0.4190677448789249,
+          "mean_absolute_value_after": 0.4173780508431793
+        }
+      }
+    }
+  }
+}

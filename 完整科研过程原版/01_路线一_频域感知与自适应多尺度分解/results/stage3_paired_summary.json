@@ -1,0 +1,494 @@
+{
+  "label": "r1_v3",
+  "name": "01_路线一_频域感知与自适应多尺度分解",
+  "paired": {
+    "validation": {
+      "v1": {
+        "MSE": {
+          "mean_gain_pct": -4.839148629679554,
+          "median_gain_pct": -7.007064695692611,
+          "better": 14,
+          "tie": 0,
+          "worse": 22,
+          "best": [
+            "exchange_rate_720",
+            69.59399997579949
+          ],
+          "worst": [
+            "electricity_96",
+            -40.917800139002594
+          ],
+          "mean_error": 0.4707744696307244
+        },
+        "MAE": {
+          "mean_gain_pct": -5.36657190329084,
+          "median_gain_pct": -3.7028492226116483,
+          "better": 13,
+          "tie": 0,
+          "worse": 23,
+          "best": [
+            "exchange_rate_720",
+            45.69908224063959
+          ],
+          "worst": [
+            "traffic_192",
+            -42.72712859682504
+          ],
+          "mean_error": 0.423793121871499
+        }
+      },
+      "v2": {
+        "MSE": {
+          "mean_gain_pct": -9.834528785285272,
+          "median_gain_pct": -11.81318257737326,
+          "better": 6,
+          "tie": 0,
+          "worse": 30,
+          "best": [
+            "exchange_rate_720",
+            69.01318183930766
+          ],
+          "worst": [
+            "electricity_192",
+            -42.64931953593369
+          ],
+          "mean_error": 0.4916545297920166
+        },
+        "MAE": {
+          "mean_gain_pct": -8.175696960650159,
+          "median_gain_pct": -6.37163328458874,
+          "better": 11,
+          "tie": 0,
+          "worse": 25,
+          "best": [
+            "exchange_rate_720",
+            45.88827600821988
+          ],
+          "worst": [
+            "traffic_192",
+            -42.87478114827672
+          ],
+          "mean_error": 0.4355315013246998
+        }
+      },
+      "v3": {
+        "MSE": {
+          "mean_gain_pct": -10.998664544058027,
+          "median_gain_pct": -10.973688102558999,
+          "better": 7,
+          "tie": 0,
+          "worse": 29,
+          "best": [
+            "exchange_rate_720",
+            63.99410893145239
+          ],
+          "worst": [
+            "ettm1_192",
+            -56.70157345979305
+          ],
+          "mean_error": 0.5172140319279596
+        },
+        "MAE": {
+          "mean_gain_pct": -7.475549350311629,
+          "median_gain_pct": -7.270632982922576,
+          "better": 8,
+          "tie": 0,
+          "worse": 28,
+          "best": [
+            "exchange_rate_720",
+            40.26340708294362
+          ],
+          "worst": [
+            "ettm1_192",
+            -29.763821429442892
+          ],
+          "mean_error": 0.44267731120358467
+        }
+      },
+      "v3_vs_v2": {
+        "MSE": {
+          "mean_gain_pct": -1.9983379680694806,
+          "median_gain_pct": -1.560194264585224,
+          "better": 16,
+          "tie": 0,
+          "worse": 20,
+          "best": [
+            "electricity_192",
+            21.56806501696473
+          ],
+          "worst": [
+            "ettm1_192",
+            -34.82709528939769
+          ],
+          "mean_error": 0.5172140319279596
+        },
+        "MAE": {
+          "mean_gain_pct": -0.5692803897282396,
+          "median_gain_pct": -1.5132288983972564,
+          "better": 17,
+          "tie": 0,
+          "worse": 19,
+          "best": [
+            "traffic_192",
+            20.43037307274449
+          ],
+          "worst": [
+            "ili_36",
+            -22.29521683389852
+          ],
+          "mean_error": 0.44267731120358467
+        }
+      }
+    },
+    "test": {
+      "v1": {
+        "MSE": {
+          "mean_gain_pct": -5.157009951015435,
+          "median_gain_pct": -2.3372026192074014,
+          "better": 12,
+          "tie": 0,
+          "worse": 24,
+          "best": [
+            "etth2_720",
+            47.07055372751905
+          ],
+          "worst": [
+            "electricity_96",
+            -36.42594113923061
+          ],
+          "mean_error": 0.569938902081759
+        },
+        "MAE": {
+          "mean_gain_pct": -3.984536166310231,
+          "median_gain_pct": -0.28528067635497645,
+          "better": 18,
+          "tie": 0,
+          "worse": 18,
+          "best": [
+            "etth2_720",
+            30.035297964277518
+          ],
+          "worst": [
+            "traffic_192",
+            -40.79026481813053
+          ],
+          "mean_error": 0.45011398269508424
+        }
+      },
+      "v2": {
+        "MSE": {
+          "mean_gain_pct": -9.909149176181053,
+          "median_gain_pct": -4.747214996672556,
+          "better": 12,
+          "tie": 0,
+          "worse": 24,
+          "best": [
+            "etth2_720",
+            45.499014939562
+          ],
+          "worst": [
+            "exchange_rate_192",
+            -57.48482893455753
+          ],
+          "mean_error": 0.5751828899761663
+        },
+        "MAE": {
+          "mean_gain_pct": -6.161768362086457,
+          "median_gain_pct": -0.6090085218483421,
+          "better": 15,
+          "tie": 0,
+          "worse": 21,
+          "best": [
+            "etth2_720",
+            28.129466019271742
+          ],
+          "worst": [
+            "traffic_192",
+            -40.666618188753986
+          ],
+          "mean_error": 0.4553640332793931
+        }
+      },
+      "v3": {
+        "MSE": {
+          "mean_gain_pct": -9.966713629564696,
+          "median_gain_pct": -7.073947763997101,
+          "better": 11,
+          "tie": 0,
+          "worse": 25,
+          "best": [
+            "etth2_720",
+            43.5126168288147
+          ],
+          "worst": [
+            "ettm1_336",
+            -71.4097911837797
+          ],
+          "mean_error": 0.5780497448425125
+        },
+        "MAE": {
+          "mean_gain_pct": -3.8848281043408193,
+          "median_gain_pct": -2.3847323615517,
+          "better": 16,
+          "tie": 0,
+          "worse": 20,
+          "best": [
+            "etth2_720",
+            28.07737722924942
+          ],
+          "worst": [
+            "ettm1_192",
+            -35.55057930406438
+          ],
+          "mean_error": 0.44978431844317107
+        }
+      },
+      "v3_vs_v2": {
+        "MSE": {
+          "mean_gain_pct": -2.2676557407592273,
+          "median_gain_pct": -0.5270289815209495,
+          "better": 16,
+          "tie": 0,
+          "worse": 20,
+          "best": [
+            "exchange_rate_192",
+            21.50128290278741
+          ],
+          "worst": [
+            "ettm1_336",
+            -67.95524670194895
+          ],
+          "mean_error": 0.5780497448425125
+        },
+        "MAE": {
+          "mean_gain_pct": 0.8419615103052519,
+          "median_gain_pct": 0.616852877342472,
+          "better": 20,
+          "tie": 0,
+          "worse": 16,
+          "best": [
+            "traffic_192",
+            20.267910446559302
+          ],
+          "worst": [
+            "ettm1_336",
+            -34.68096819465589
+          ],
+          "mean_error": 0.44978431844317107
+        }
+      }
+    }
+  },
+  "multiseed": {
+    "2021": {
+      "validation": {
+        "MSE": {
+          "mean_gain_pct": -4.082453862270103,
+          "median_gain_pct": -10.333629447469995,
+          "better": 7,
+          "tie": 0,
+          "worse": 17,
+          "best": [
+            "exchange_rate_720",
+            63.99407751796944
+          ],
+          "worst": [
+            "weather_720",
+            -37.525781453554075
+          ],
+          "mean_error": 0.5132652289328201
+        },
+        "MAE": {
+          "mean_gain_pct": -2.264368859158483,
+          "median_gain_pct": -5.719881310373998,
+          "better": 8,
+          "tie": 0,
+          "worse": 16,
+          "best": [
+            "exchange_rate_720",
+            40.26338199321552
+          ],
+          "worst": [
+            "weather_720",
+            -26.451114078582272
+          ],
+          "mean_error": 0.4440317504009199
+        }
+      },
+      "test": {
+        "MSE": {
+          "mean_gain_pct": -4.450963343386047,
+          "median_gain_pct": -8.461956902470401,
+          "better": 7,
+          "tie": 0,
+          "worse": 17,
+          "best": [
+            "etth2_720",
+            43.512610051733745
+          ],
+          "worst": [
+            "exchange_rate_192",
+            -23.62356018282503
+          ],
+          "mean_error": 0.3261132898606976
+        },
+        "MAE": {
+          "mean_gain_pct": 0.3614305054521949,
+          "median_gain_pct": -0.8828607164010738,
+          "better": 12,
+          "tie": 0,
+          "worse": 12,
+          "best": [
+            "etth2_720",
+            28.07737220710804
+          ],
+          "worst": [
+            "electricity_192",
+            -7.643837764270667
+          ],
+          "mean_error": 0.36569512257235653
+        }
+      }
+    },
+    "2022": {
+      "validation": {
+        "MSE": {
+          "mean_gain_pct": -5.068239571839754,
+          "median_gain_pct": -11.218037261359282,
+          "better": 7,
+          "tie": 0,
+          "worse": 17,
+          "best": [
+            "exchange_rate_720",
+            65.64928418926121
+          ],
+          "worst": [
+            "weather_720",
+            -37.55441427883925
+          ],
+          "mean_error": 0.513112199028661
+        },
+        "MAE": {
+          "mean_gain_pct": -2.90110458447212,
+          "median_gain_pct": -6.128901752174776,
+          "better": 7,
+          "tie": 0,
+          "worse": 17,
+          "best": [
+            "exchange_rate_720",
+            41.30475848502799
+          ],
+          "worst": [
+            "weather_720",
+            -26.541548092711366
+          ],
+          "mean_error": 0.4439998977035065
+        }
+      },
+      "test": {
+        "MSE": {
+          "mean_gain_pct": -3.6684834363958467,
+          "median_gain_pct": -8.484365658447624,
+          "better": 7,
+          "tie": 0,
+          "worse": 17,
+          "best": [
+            "etth2_720",
+            42.19854848429551
+          ],
+          "worst": [
+            "exchange_rate_336",
+            -17.992348192510498
+          ],
+          "mean_error": 0.3263516248698306
+        },
+        "MAE": {
+          "mean_gain_pct": 0.11176905007929494,
+          "median_gain_pct": -2.3352803091786334,
+          "better": 8,
+          "tie": 0,
+          "worse": 16,
+          "best": [
+            "etth2_720",
+            27.2235602532361
+          ],
+          "worst": [
+            "electricity_192",
+            -7.774039490973927
+          ],
+          "mean_error": 0.36586827205828304
+        }
+      }
+    },
+    "2023": {
+      "validation": {
+        "MSE": {
+          "mean_gain_pct": -5.295500356121508,
+          "median_gain_pct": -11.245286073169147,
+          "better": 8,
+          "tie": 0,
+          "worse": 16,
+          "best": [
+            "exchange_rate_720",
+            64.56280824549377
+          ],
+          "worst": [
+            "weather_720",
+            -37.18536148897083
+          ],
+          "mean_error": 0.5131818444942134
+        },
+        "MAE": {
+          "mean_gain_pct": -2.7721322329244726,
+          "median_gain_pct": -5.854549092573047,
+          "better": 8,
+          "tie": 0,
+          "worse": 16,
+          "best": [
+            "exchange_rate_720",
+            40.628326122992284
+          ],
+          "worst": [
+            "weather_720",
+            -25.757228791900587
+          ],
+          "mean_error": 0.4439784061453405
+        }
+      },
+      "test": {
+        "MSE": {
+          "mean_gain_pct": -5.29712378501467,
+          "median_gain_pct": -9.590466005615848,
+          "better": 7,
+          "tie": 0,
+          "worse": 17,
+          "best": [
+            "etth2_720",
+            27.993714307450922
+          ],
+          "worst": [
+            "exchange_rate_192",
+            -25.255793836255158
+          ],
+          "mean_error": 0.3263946971772867
+        },
+        "MAE": {
+          "mean_gain_pct": -0.18527259571620389,
+          "median_gain_pct": -2.857309735728286,
+          "better": 8,
+          "tie": 0,
+          "worse": 16,
+          "best": [
+            "etth2_720",
+            19.380537051635326
+          ],
+          "worst": [
+            "exchange_rate_96",
+            -9.399729184347327
+          ],
+          "mean_error": 0.3658722375533945
+        }
+      }
+    }
+  }
+}

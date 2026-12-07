@@ -1,0 +1,84 @@
+{
+  "seed_main": 2021,
+  "seeds": [
+    2021,
+    2022,
+    2023
+  ],
+  "rep_datasets": [
+    "etth1",
+    "etth2",
+    "ettm2",
+    "electricity",
+    "weather",
+    "exchange_rate"
+  ],
+  "r1": {
+    "variants": [
+      "k32",
+      "energy",
+      "static",
+      "single_scale"
+    ],
+    "cases": [
+      "electricity:96",
+      "ettm2:720",
+      "weather:96",
+      "exchange_rate:720",
+      "ili:60"
+    ]
+  },
+  "r2": {
+    "variants": [
+      "zero_shift",
+      "self_only",
+      "unprotected"
+    ],
+    "cases": [
+      "etth2:96",
+      "traffic:336",
+      "exchange_rate:336",
+      "ili:60",
+      "electricity:96"
+    ]
+  },
+  "r3": {
+    "screen_cases": [
+      "ettm2:192",
+      "exchange_rate:192",
+      "ili:48",
+      "etth2:96",
+      "weather:96"
+    ],
+    "structured_candidates": [
+      {
+        "tag": "s11",
+        "freq": 0.01,
+        "diff": 0.01
+      },
+      {
+        "tag": "s15",
+        "freq": 0.01,
+        "diff": 0.05
+      }
+    ],
+    "single_objective_and_routing_cases": [
+      "etth2:96",
+      "ettm2:192",
+      "exchange_rate:720",
+      "ili:48",
+      "weather:96"
+    ],
+    "extra_matrix_seed_cases": [
+      "etth2:96",
+      "etth2:720",
+      "ettm2:96",
+      "ettm2:720",
+      "exchange_rate:96",
+      "exchange_rate:720",
+      "weather:96",
+      "weather:720"
+    ],
+    "tolerance_mse": 0.005
+  }
+}

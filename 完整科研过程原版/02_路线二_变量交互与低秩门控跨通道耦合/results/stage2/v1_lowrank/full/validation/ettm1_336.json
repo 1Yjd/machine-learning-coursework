@@ -1,0 +1,79 @@
+{
+  "dataset": "ettm1",
+  "lookback": 336,
+  "horizon": 336,
+  "seed": 2021,
+  "gpu": 3,
+  "channels": 7,
+  "batch": 8,
+  "microbatch": 8,
+  "learning_rate": 0.0001,
+  "params": 237400,
+  "version": "v1_lowrank",
+  "variant": "full",
+  "code_sha256": "e50950147471d10b0814b3b40aafa70df3e27ab23eb2816c11daec49e378b107",
+  "checkpoint_sha256": "fe2383d709d80db167b1ff78a5dc1654ecde6fe5ba4039698ade9cb603c9101b",
+  "best_epoch": 1,
+  "train_seconds": 127.11687324009836,
+  "train_peak_mib": 22.61865234375,
+  "physical_peak_mib": 362,
+  "eval_peak_mib": 24.93701171875,
+  "inference_ms_per_microbatch": 0.8674026330312093,
+  "gpu_free_at_start_mib": 20881,
+  "MSE": 0.6310550864608926,
+  "MAE": 0.5308637615398445,
+  "windows": 11185,
+  "first_mse": 0.24032395177362192,
+  "late_mse": 0.8860857070767965,
+  "diff_power_ratio": 0.2164136157590787,
+  "last_value_mse": 1.5101738643449067,
+  "spectral_high_error_fraction": null,
+  "channel_mse": [
+    0.6624116917176801,
+    0.7581992500892972,
+    0.6728088733301071,
+    0.7141354141186099,
+    0.7528129784199588,
+    0.7547703794154049,
+    0.10224701813519126
+  ],
+  "model_diagnostics": {
+    "correction_rms": 0.10342652208147221,
+    "correction_relative": 0.14557943332700535,
+    "affinity": 0.2684076924065645
+  },
+  "high_J_low": {
+    "n": 2365,
+    "mse": 0.5877636198954653,
+    "first_mse": 0.21914637692382927,
+    "bias": -0.026427272694376367,
+    "last_mse": 1.2085312096563505
+  },
+  "high_J_high": {
+    "n": 2554,
+    "mse": 0.6419021137898895,
+    "first_mse": 0.27822651413758703,
+    "bias": -0.005543988129176715,
+    "last_mse": 1.8482433317948246
+  },
+  "volatility_low": {
+    "n": 1430,
+    "mse": 0.5677506764556145,
+    "first_mse": 0.20285401421279967,
+    "bias": 0.021245226177889234,
+    "last_mse": 1.064441754080199
+  },
+  "volatility_high": {
+    "n": 3752,
+    "mse": 0.6765409998123103,
+    "first_mse": 0.28077006898770757,
+    "bias": 0.0012942326050323124,
+    "last_mse": 1.8917952787432908
+  },
+  "monitoring_mse": [
+    0.6310544570585518,
+    0.6340771187123482,
+    0.6478039234642137,
+    0.6502258653015708
+  ]
+}

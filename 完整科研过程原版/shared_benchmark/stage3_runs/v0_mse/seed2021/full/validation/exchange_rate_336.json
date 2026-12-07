@@ -1,0 +1,87 @@
+{
+  "label": "v0_mse",
+  "method": "dlinear",
+  "variant": "full",
+  "dataset": "exchange_rate",
+  "horizon": 336,
+  "lookback": 336,
+  "seed": 2021,
+  "channels": 8,
+  "batch": 32,
+  "microbatch": 32,
+  "params": 226464,
+  "trainable_params": 226464,
+  "anchor_sha256": null,
+  "code_sha256": "c2ce01ab2f0331722acad3aa837f7983ad954db5ca92e74488d9cb9ffd03fbff",
+  "checkpoint_sha256": "2903f2d89552996f642417b056f723aa0b3b32988d07b08bf204a13a97aa2aff",
+  "freq": 0.0,
+  "diff": 0.0,
+  "loss_scales": [
+    1.0,
+    1.0
+  ],
+  "monitoring_mse": [
+    1.1595598917741041,
+    0.980050843495589,
+    1.1686185598373413,
+    1.0648005742293138,
+    1.0145199665656457
+  ],
+  "best_epoch": 2,
+  "train_seconds": 1.4098554318770766,
+  "train_peak_mib": 340.650390625,
+  "physical_peak_mib": 808,
+  "inference_ms_per_microbatch": 0.4312746524810791,
+  "grad_objective": "cuda_graph",
+  "eval_peak_mib": 340.650390625,
+  "gpu": 2,
+  "gpu_free_at_start_mib": 20016,
+  "MSE": 0.9785444181155116,
+  "MAE": 0.7636664317662994,
+  "windows": 425,
+  "first_mse": 0.08773098111371784,
+  "late_mse": 1.9655575143589692,
+  "diff_power_ratio": 1.511475270881325,
+  "last_value_mse": 0.3933177356860217,
+  "spectral_high_error_fraction": 0.0032837338620550576,
+  "diff_mse": 0.009535157175598098,
+  "high_complex_l1": 0.07211780929048425,
+  "channel_mse": [
+    1.3794384133231221,
+    0.10992762641097809,
+    0.47937015830669505,
+    2.430680070428638,
+    0.08397757355512164,
+    1.3817964026554563,
+    1.2458160047620583,
+    0.7173490954820229
+  ],
+  "high_J_low": {
+    "n": 5,
+    "mse": 1.1779284477233887,
+    "first_mse": 0.08725882768630981,
+    "bias": -0.8335002422332763,
+    "last_mse": 0.32812169194221497
+  },
+  "high_J_high": {
+    "n": 81,
+    "mse": 0.8441461854510837,
+    "first_mse": 0.07993489725768198,
+    "bias": -0.6025563031435013,
+    "last_mse": 0.37387392863079355
+  },
+  "volatility_low": {
+    "n": 4,
+    "mse": 1.1781295835971832,
+    "first_mse": 0.08970342017710209,
+    "bias": -0.8278040438890457,
+    "last_mse": 0.32377510517835617
+  },
+  "volatility_high": {
+    "n": 157,
+    "mse": 0.9531316390842389,
+    "first_mse": 0.08705138298237969,
+    "bias": -0.669436467301314,
+    "last_mse": 0.42295297885396677
+  }
+}

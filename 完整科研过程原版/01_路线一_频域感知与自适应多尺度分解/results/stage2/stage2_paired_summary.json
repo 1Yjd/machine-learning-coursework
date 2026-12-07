@@ -1,0 +1,287 @@
+{
+  "name": "01_路线一_频域感知与自适应多尺度分解",
+  "versions": [
+    "v1_spectral",
+    "v2_bridge"
+  ],
+  "memory_peak_mib": {
+    "v1_spectral": 834,
+    "v2_bridge": 1644
+  },
+  "diagnostic_retrains": {
+    "no_bridge": {
+      "weather_96": {
+        "MSE": 0.4469302819029788,
+        "first_MSE": 0.31856648588760034,
+        "full_MSE": 0.455807404506238,
+        "full_first_MSE": 0.339417083742106
+      },
+      "electricity_96": {
+        "MSE": 0.16832559855215615,
+        "first_MSE": 0.14956363362792818,
+        "full_MSE": 0.16865071078888522,
+        "full_first_MSE": 0.1487934400493064
+      },
+      "exchange_rate_720": {
+        "MSE": 1.0858416200658823,
+        "first_MSE": 0.1307634760330363,
+        "full_MSE": 1.1077423609344255,
+        "full_first_MSE": 0.10173779008228605
+      },
+      "ettm2_720": {
+        "MSE": 0.2710659150183588,
+        "first_MSE": 0.08954988298076931,
+        "full_MSE": 0.278415864727299,
+        "full_first_MSE": 0.08511994617706432
+      }
+    },
+    "no_tail": {
+      "weather_96": {
+        "MSE": 0.49849243874661786,
+        "first_MSE": 0.4498690145228796,
+        "full_MSE": 0.455807404506238,
+        "full_first_MSE": 0.339417083742106
+      },
+      "electricity_96": {
+        "MSE": 0.17505848547923777,
+        "first_MSE": 0.16444392387773937,
+        "full_MSE": 0.16865071078888522,
+        "full_first_MSE": 0.1487934400493064
+      },
+      "exchange_rate_720": {
+        "MSE": 1.1085770586512964,
+        "first_MSE": 0.11071998435186177,
+        "full_MSE": 1.1077423609344255,
+        "full_first_MSE": 0.10173779008228605
+      },
+      "ettm2_720": {
+        "MSE": 0.2804854996020587,
+        "first_MSE": 0.12253887888826012,
+        "full_MSE": 0.278415864727299,
+        "full_first_MSE": 0.08511994617706432
+      }
+    }
+  },
+  "paired": {
+    "validation": {
+      "v1_vs_v0": {
+        "MSE": {
+          "mean_gain_pct": -4.839148629679554,
+          "median_gain_pct": -7.007064695692611,
+          "improved": 14,
+          "degraded": 22,
+          "ties": 0,
+          "best": [
+            "exchange_rate_720",
+            69.59399997579949
+          ],
+          "worst": [
+            "electricity_96",
+            -40.917800139002594
+          ],
+          "mean_absolute_value_before": 0.5195095491524807,
+          "mean_absolute_value_after": 0.4707744696307244
+        },
+        "MAE": {
+          "mean_gain_pct": -5.36657190329084,
+          "median_gain_pct": -3.7028492226116483,
+          "improved": 13,
+          "degraded": 23,
+          "ties": 0,
+          "best": [
+            "exchange_rate_720",
+            45.69908224063959
+          ],
+          "worst": [
+            "traffic_192",
+            -42.72712859682504
+          ],
+          "mean_absolute_value_before": 0.42923107909206437,
+          "mean_absolute_value_after": 0.423793121871499
+        }
+      },
+      "v2_vs_v0": {
+        "MSE": {
+          "mean_gain_pct": -9.834528785285272,
+          "median_gain_pct": -11.81318257737326,
+          "improved": 6,
+          "degraded": 30,
+          "ties": 0,
+          "best": [
+            "exchange_rate_720",
+            69.01318183930766
+          ],
+          "worst": [
+            "electricity_192",
+            -42.64931953593369
+          ],
+          "mean_absolute_value_before": 0.5195095491524807,
+          "mean_absolute_value_after": 0.4916545297920166
+        },
+        "MAE": {
+          "mean_gain_pct": -8.175696960650159,
+          "median_gain_pct": -6.37163328458874,
+          "improved": 11,
+          "degraded": 25,
+          "ties": 0,
+          "best": [
+            "exchange_rate_720",
+            45.88827600821988
+          ],
+          "worst": [
+            "traffic_192",
+            -42.87478114827672
+          ],
+          "mean_absolute_value_before": 0.42923107909206437,
+          "mean_absolute_value_after": 0.4355315013246998
+        }
+      },
+      "v2_vs_v1": {
+        "MSE": {
+          "mean_gain_pct": -5.583498980223865,
+          "median_gain_pct": -3.109384396430559,
+          "improved": 4,
+          "degraded": 32,
+          "ties": 0,
+          "best": [
+            "ili_24",
+            2.3291164488427385
+          ],
+          "worst": [
+            "exchange_rate_192",
+            -30.020349657874124
+          ],
+          "mean_absolute_value_before": 0.4707744696307244,
+          "mean_absolute_value_after": 0.4916545297920166
+        },
+        "MAE": {
+          "mean_gain_pct": -2.9743230230244855,
+          "median_gain_pct": -1.9177811071181772,
+          "improved": 5,
+          "degraded": 31,
+          "ties": 0,
+          "best": [
+            "ili_24",
+            3.801391134918375
+          ],
+          "worst": [
+            "exchange_rate_192",
+            -16.642959100880073
+          ],
+          "mean_absolute_value_before": 0.423793121871499,
+          "mean_absolute_value_after": 0.4355315013246998
+        }
+      }
+    },
+    "test": {
+      "v1_vs_v0": {
+        "MSE": {
+          "mean_gain_pct": -5.157009951015435,
+          "median_gain_pct": -2.3372026192074014,
+          "improved": 12,
+          "degraded": 24,
+          "ties": 0,
+          "best": [
+            "etth2_720",
+            47.07055372751905
+          ],
+          "worst": [
+            "electricity_96",
+            -36.42594113923061
+          ],
+          "mean_absolute_value_before": 0.5688314318827142,
+          "mean_absolute_value_after": 0.569938902081759
+        },
+        "MAE": {
+          "mean_gain_pct": -3.984536166310231,
+          "median_gain_pct": -0.28528067635497645,
+          "improved": 18,
+          "degraded": 18,
+          "ties": 0,
+          "best": [
+            "etth2_720",
+            30.035297964277518
+          ],
+          "worst": [
+            "traffic_192",
+            -40.79026481813053
+          ],
+          "mean_absolute_value_before": 0.44570636983805295,
+          "mean_absolute_value_after": 0.45011398269508424
+        }
+      },
+      "v2_vs_v0": {
+        "MSE": {
+          "mean_gain_pct": -9.909149176181053,
+          "median_gain_pct": -4.747214996672556,
+          "improved": 12,
+          "degraded": 24,
+          "ties": 0,
+          "best": [
+            "etth2_720",
+            45.499014939562
+          ],
+          "worst": [
+            "exchange_rate_192",
+            -57.48482893455753
+          ],
+          "mean_absolute_value_before": 0.5688314318827142,
+          "mean_absolute_value_after": 0.5751828899761663
+        },
+        "MAE": {
+          "mean_gain_pct": -6.161768362086457,
+          "median_gain_pct": -0.6090085218483421,
+          "improved": 15,
+          "degraded": 21,
+          "ties": 0,
+          "best": [
+            "etth2_720",
+            28.129466019271742
+          ],
+          "worst": [
+            "traffic_192",
+            -40.666618188753986
+          ],
+          "mean_absolute_value_before": 0.44570636983805295,
+          "mean_absolute_value_after": 0.4553640332793931
+        }
+      },
+      "v2_vs_v1": {
+        "MSE": {
+          "mean_gain_pct": -4.4501711494711955,
+          "median_gain_pct": -1.47094099181172,
+          "improved": 9,
+          "degraded": 27,
+          "ties": 0,
+          "best": [
+            "ili_36",
+            8.945289539499225
+          ],
+          "worst": [
+            "exchange_rate_96",
+            -42.62880239096807
+          ],
+          "mean_absolute_value_before": 0.569938902081759,
+          "mean_absolute_value_after": 0.5751828899761663
+        },
+        "MAE": {
+          "mean_gain_pct": -2.1809952413882594,
+          "median_gain_pct": -0.9534083323049503,
+          "improved": 8,
+          "degraded": 28,
+          "ties": 0,
+          "best": [
+            "ili_36",
+            8.210084811170937
+          ],
+          "worst": [
+            "exchange_rate_96",
+            -19.336758366360797
+          ],
+          "mean_absolute_value_before": 0.45011398269508424,
+          "mean_absolute_value_after": 0.4553640332793931
+        }
+      }
+    }
+  }
+}

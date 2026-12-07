@@ -1,0 +1,70 @@
+{
+  "label": "r2_v4",
+  "dataset": "exchange_rate",
+  "horizon": 96,
+  "lookback": 336,
+  "channels": 8,
+  "seed": 2023,
+  "params": 72267,
+  "trainable_params": 0,
+  "train_seconds": 0.0,
+  "calibration_seconds": 0.7711623450741172,
+  "batch": 8,
+  "microbatch": 8,
+  "train_peak_mib": 0.0,
+  "best_epoch": null,
+  "monitoring_mse": [],
+  "gate": {
+    "reason": "insufficient_late_gain",
+    "ridge": 7.096837965257246e-08,
+    "candidate": 1.0,
+    "beta": 0.0,
+    "minimum_relative_gain": 0.0001,
+    "blocks": {
+      "early": {
+        "windows": 285,
+        "elements": 218880,
+        "raw_v3_relative_gain": 0.0021022823432827707,
+        "candidate_relative_gain": 0.0021022823432827707,
+        "applied_relative_gain": -0.0
+      },
+      "late": {
+        "windows": 285,
+        "elements": 218880,
+        "raw_v3_relative_gain": -0.002817414891184126,
+        "candidate_relative_gain": -0.002817414891184126,
+        "applied_relative_gain": -0.0
+      },
+      "full": {
+        "windows": 665,
+        "elements": 510720,
+        "raw_v3_relative_gain": -0.000558948211035674,
+        "candidate_relative_gain": -0.000558948211035674,
+        "applied_relative_gain": -0.0
+      }
+    }
+  },
+  "weights": 0.0,
+  "source_checkpoint_sha256": {
+    "anchor": "fd58ba1b0f1755b846180ceab9483c21b83397c717bcfbdef67badda147dc638",
+    "lag": "5b2acb630400288bd6f21289d17616db732081349a873bdefc050e1aed260892"
+  },
+  "checkpoint_sha256": null,
+  "code_sha256": "e362bc466a05af19df37ef094cf11934ded11517f8b2555db7a3b5307d87ece3",
+  "freq": 0.0,
+  "diff": 0.0,
+  "loss_scales": [
+    1.0,
+    1.0
+  ],
+  "MSE": 0.08521692749558687,
+  "MAE": 0.20489798206016246,
+  "windows": 1422,
+  "arm": "r2_v4",
+  "gpu": 2,
+  "gpu_free_at_start_mib": 20915,
+  "physical_peak_mib": 328,
+  "eval_peak_mib": 9.095703125,
+  "inference_ms_per_microbatch": 0.22016000747680664,
+  "sealed_validation_sha256": "ce65055c99931c780ec68fc9be86c3c73fe85daf1d9e8ef88d8a000fec66120d"
+}

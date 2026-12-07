@@ -1,0 +1,88 @@
+{
+  "dataset": "ettm2",
+  "lookback": 336,
+  "horizon": 96,
+  "seed": 2021,
+  "gpu": 3,
+  "channels": 7,
+  "batch": 32,
+  "microbatch": 32,
+  "learning_rate": 0.001,
+  "params": 71812,
+  "version": "v2_protected",
+  "variant": "full",
+  "code_sha256": "fd730899a42ea8ec6a4ff704c34a8927e3dfc8fb8af7a7c837cf9a59e37edd40",
+  "checkpoint_sha256": "ce358e7ce0b44910db886a1f25823ad5406681b96fecc420a77fd1775ae207f5",
+  "best_epoch": 3,
+  "train_seconds": 9.30070595163852,
+  "train_peak_mib": 305.37060546875,
+  "physical_peak_mib": 820,
+  "eval_peak_mib": 305.37060546875,
+  "inference_ms_per_microbatch": 0.9357653458913168,
+  "gpu_free_at_start_mib": 20459,
+  "MSE": 0.12811373251862437,
+  "MAE": 0.25331619100873776,
+  "windows": 11425,
+  "first_mse": 0.08410324986812126,
+  "late_mse": 0.16175177103189722,
+  "diff_power_ratio": 0.06976801731005138,
+  "last_value_mse": 0.2064172809977921,
+  "spectral_high_error_fraction": null,
+  "channel_mse": [
+    0.17168788499614385,
+    0.1562000563650738,
+    0.06354749847842418,
+    0.2556417511873895,
+    0.1298529454219391,
+    0.013305838523796281,
+    0.10656015265760414
+  ],
+  "model_diagnostics": {
+    "gate_mean": 0.5361570655960484,
+    "affinity_abs": 0.6415736652542257,
+    "relative_before_gate": 0.5421118196261399,
+    "relative_after_gate": 0.22405948711424675,
+    "gate_weak": 0.5140275797906537,
+    "gate_other": 0.5450088462631343,
+    "gate_near": 0.4594955401399725,
+    "gate_middle": 0.5545144043735655,
+    "gate_far": 0.5944612951560406
+  },
+  "high_J_low": {
+    "n": 2307,
+    "mse": 0.12436285185113737,
+    "first_mse": 0.07362774971874182,
+    "bias": 0.03222442372663913,
+    "last_mse": 0.19759813948454902
+  },
+  "high_J_high": {
+    "n": 3072,
+    "mse": 0.13475617447693367,
+    "first_mse": 0.09104826695693191,
+    "bias": 0.003167927812758838,
+    "last_mse": 0.22859350571525283
+  },
+  "volatility_low": {
+    "n": 1706,
+    "mse": 0.12734831098558824,
+    "first_mse": 0.07125399117811135,
+    "bias": 0.04519980737485621,
+    "last_mse": 0.189920623407067
+  },
+  "volatility_high": {
+    "n": 3757,
+    "mse": 0.13220701900518794,
+    "first_mse": 0.09065604061165927,
+    "bias": 0.010545912176590438,
+    "last_mse": 0.22512199736621935
+  },
+  "training_engine": "cuda_graph",
+  "monitoring_mse": [
+    0.13194423314987444,
+    0.1474751957825252,
+    0.12809962812675482,
+    0.13389364175018476,
+    0.12942504759679654,
+    0.12914706213551075
+  ]
+}

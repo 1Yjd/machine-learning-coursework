@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="922" viewBox="0 0 1560 922"><title>DLinear 多步预测优化架构</title><desc>从历史窗口得到误差校正预测与验证集锁定预测，逐元素等权平均。下方分别展开两个分支。</desc>
+<rect x="0" y="0" width="1560" height="922" rx="10" fill="#FFFFFF" stroke="none" stroke-width="1.4"/>
+<text x="46" y="62" text-anchor="start" font-family="Microsoft YaHei" font-size="43" font-weight="700" fill="#1B3044">DLinear 多步预测优化架构</text>
+<text x="48" y="101" text-anchor="start" font-family="Microsoft YaHei" font-size="23" font-weight="400" fill="#52687A">历史误差校正与结构化残差回归</text>
+<polyline points="47.00,126.00 1513.00,126.00" fill="none" stroke="#AEC0CC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="48" y="168" text-anchor="start" font-family="Arial" font-size="23" font-weight="700" fill="#226D9D">(a)</text>
+<text x="97" y="168" text-anchor="start" font-family="Microsoft YaHei" font-size="25" font-weight="700" fill="#1B3044">从历史窗口到多步预测</text>
+<rect x="53" y="194" width="241" height="160" rx="10" fill="#F5F8FA" stroke="#C9D5DD" stroke-width="1.4"/>
+<text x="74" y="227" text-anchor="start" font-family="Microsoft YaHei" font-size="22" font-weight="700" fill="#1B3044">多变量历史窗口</text>
+<polyline points="76.00,252.48 79.55,250.39 83.09,251.89 86.64,252.26 90.19,250.26 93.74,250.29 97.28,251.76 100.83,252.12 104.38,254.33 107.92,258.77 111.47,259.92 115.02,257.69 118.57,256.65 122.11,255.68 125.66,253.04 129.21,252.36 132.75,253.51 136.30,251.76 139.85,248.89 143.40,249.40 146.94,251.11 150.49,252.16 154.04,255.44 157.58,259.11 161.13,258.52 164.68,256.42 168.23,256.64 171.77,256.30 175.32,254.40 178.87,254.25 182.42,253.94 185.96,250.36 189.51,247.82 193.06,249.42 196.60,251.31 200.15,252.66 203.70,255.96 207.25,258.10 210.79,256.51 214.34,255.78 217.89,257.55 221.43,257.46 224.98,255.76 228.53,255.24 232.08,253.22 235.62,248.96 239.17,247.87 242.72,250.38 246.26,251.77 249.81,252.78 253.36,255.41 256.91,256.20 260.45,254.91 264.00,256.31" fill="none" stroke="#226D9D" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="76.00,268.73 79.55,267.35 83.09,269.96 86.64,271.61 90.19,270.83 93.74,271.77 97.28,273.69 100.83,273.93 104.38,275.50 107.92,278.87 111.47,278.75 115.02,275.28 118.57,273.27 122.11,271.78 125.66,269.18 129.21,269.08 132.75,271.24 136.30,270.75 139.85,269.13 143.40,270.67 146.94,272.97 150.49,274.07 154.04,276.83 157.58,279.54 161.13,277.71 164.68,274.34 168.23,273.50 171.77,272.49 175.32,270.47 178.87,270.76 182.42,271.35 185.96,268.98 189.51,267.73 193.06,270.44 196.60,273.05 200.15,274.61 203.70,277.55 207.25,278.84 210.79,276.06 214.34,274.04 217.89,274.67 221.43,273.79 224.98,271.81 228.53,271.57 232.08,270.34 235.62,267.23 239.17,267.42 242.72,271.12 246.26,273.36 249.81,274.72 253.36,277.15 256.91,277.21 260.45,274.82 264.00,274.94" fill="none" stroke="#7994AA" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="76.00,286.42 79.55,286.29 83.09,290.16 86.64,292.84 90.19,292.67 93.74,293.68 97.28,295.11 100.83,294.40 104.38,294.74 107.92,296.84 111.47,295.64 115.02,291.49 118.57,289.33 122.11,288.26 125.66,286.55 129.21,287.66 132.75,291.10 136.30,291.73 139.85,290.86 143.40,292.62 146.94,294.58 150.49,294.84 154.04,296.43 157.58,297.86 161.13,294.87 164.68,290.69 168.23,289.55 171.77,288.80 175.32,287.56 178.87,288.98 182.42,290.86 185.96,289.68 189.51,289.29 193.06,292.38 196.60,294.81 200.15,295.66 203.70,297.50 207.25,297.51 210.79,293.52 214.34,290.57 217.89,290.75 221.43,289.98 224.98,288.63 228.53,289.45 232.08,289.49 235.62,287.61 239.17,288.79 242.72,293.01 246.26,295.23 249.81,296.02 253.36,297.44 256.91,296.25 260.45,292.60 264.00,291.69" fill="none" stroke="#087C70" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="75" y="335" text-anchor="start" font-family="Microsoft YaHei" font-size="17" font-weight="400" fill="#52687A">L 个采样点 × C 个变量</text>
+<polyline points="294.00,274.00 321.00,274.00 321.00,232.00 349.00,232.00" fill="none" stroke="#1B3044" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="321.00,232.00 349.00,232.00" fill="none" stroke="#1B3044" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<polygon points="349.0,232.0 341.2,236.5 341.2,227.5" fill="#1B3044"/>
+<polyline points="321.00,274.00 321.00,319.00 349.00,319.00" fill="none" stroke="#1B3044" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<polygon points="349.0,319.0 341.2,323.5 341.2,314.5" fill="#1B3044"/>
+<circle cx="321" cy="274" r="3.7" fill="#1B3044" stroke="none" stroke-width="2"/>
+<rect x="351" y="191" width="476" height="78" rx="10" fill="#EBF4FA" stroke="none" stroke-width="1.4"/>
+<rect x="351" y="203" width="5" height="54" rx="2" fill="#226D9D" stroke="none" stroke-width="1.4"/>
+<text x="374" y="224" text-anchor="start" font-family="Microsoft YaHei" font-size="23" font-weight="700" fill="#226D9D">误差校正预测</text>
+<text x="374" y="251" text-anchor="start" font-family="Microsoft YaHei" font-size="17" font-weight="400" fill="#1B3044">冻结的 DLinear + 已兑现的历史误差</text>
+<text x="795" y="225" text-anchor="middle" font-family="Arial" font-size="19" font-weight="700" fill="#226D9D">(b)</text>
+<rect x="351" y="280" width="476" height="78" rx="10" fill="#E9F5EF" stroke="none" stroke-width="1.4"/>
+<rect x="351" y="292" width="5" height="54" rx="2" fill="#087C70" stroke="none" stroke-width="1.4"/>
+<text x="374" y="313" text-anchor="start" font-family="Microsoft YaHei" font-size="23" font-weight="700" fill="#087C70">验证集锁定预测</text>
+<text x="374" y="340" text-anchor="start" font-family="Microsoft YaHei" font-size="17" font-weight="400" fill="#1B3044">按数据集与预测跨度固定一个候选</text>
+<text x="795" y="314" text-anchor="middle" font-family="Arial" font-size="19" font-weight="700" fill="#087C70">(c)</text>
+<polyline points="827.00,231.00 898.00,231.00 946.00,260.00" fill="none" stroke="#226D9D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<polygon points="946.0,260.0 937.0,259.8 941.6,252.1" fill="#226D9D"/>
+<polyline points="827.00,319.00 898.00,319.00 946.00,290.00" fill="none" stroke="#087C70" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<polygon points="946.0,290.0 941.6,297.9 937.0,290.2" fill="#087C70"/>
+<text x="863" y="218" text-anchor="middle" font-family="Arial" font-size="18" font-weight="700" fill="#226D9D">× 0.5</text>
+<text x="863" y="345" text-anchor="middle" font-family="Arial" font-size="18" font-weight="700" fill="#087C70">× 0.5</text>
+<circle cx="971" cy="275" r="29" fill="#FAEEE4" stroke="#D29C74" stroke-width="2"/>
+<polyline points="960.00,275.00 982.00,275.00" fill="none" stroke="#BD622B" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="971.00,264.00 971.00,286.00" fill="none" stroke="#BD622B" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="971" y="337" text-anchor="middle" font-family="Microsoft YaHei" font-size="19" font-weight="700" fill="#BD622B">等权融合</text>
+<polyline points="1000.00,275.00 1060.00,275.00" fill="none" stroke="#1B3044" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<polygon points="1060.0,275.0 1052.2,279.5 1052.2,270.5" fill="#1B3044"/>
+<rect x="1065" y="194" width="437" height="160" rx="10" fill="#FFF9F3" stroke="#E7CBB7" stroke-width="1.4"/>
+<text x="1087" y="229" text-anchor="start" font-family="Microsoft YaHei" font-size="24" font-weight="700" fill="#1B3044">未来 H 步预测</text>
+<text x="1477" y="229" text-anchor="end" font-family="Arial" font-size="21" font-weight="700" fill="#BD622B">H × C</text>
+<polyline points="1091.00,314.00 1475.00,314.00" fill="none" stroke="#DCCEC3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="1181.00,244.00 1181.00,315.00" fill="none" stroke="#AB9C90" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 4"/>
+<polyline points="1092.00,278.00 1094.54,273.14 1097.09,269.50 1099.63,267.87 1102.17,268.37 1104.71,270.43 1107.26,273.08 1109.80,275.34 1112.34,276.62 1114.89,276.92 1117.43,276.81 1119.97,277.07 1122.51,278.38 1125.06,280.90 1127.60,284.18 1130.14,287.26 1132.69,289.07 1135.23,288.78 1137.77,286.22 1140.31,281.92 1142.86,276.98 1145.40,272.67 1147.94,269.96 1150.49,269.26 1153.03,270.24 1155.57,272.11 1158.11,273.89 1160.66,274.90 1163.20,275.00 1165.74,274.63 1168.29,274.58 1170.83,275.62 1173.37,278.09 1175.91,281.71 1178.46,285.62 1181.00,288.67" fill="none" stroke="#84929A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="1181.00,288.67 1185.55,292.27 1190.09,295.55 1194.64,298.27 1199.19,300.25 1203.73,301.43 1208.28,301.83 1212.83,301.57 1217.38,300.85 1221.92,299.91 1226.47,298.99 1231.02,298.28 1235.56,297.91 1240.11,297.93 1244.66,298.29 1249.20,298.84 1253.75,299.39 1258.30,299.72 1262.84,299.63 1267.39,298.97 1271.94,297.65 1276.48,295.71 1281.03,293.26 1285.58,290.51 1290.12,287.71 1294.67,285.14 1299.22,283.06 1303.77,281.65 1308.31,281.03 1312.86,281.21 1317.41,282.07 1321.95,283.44 1326.50,285.06 1331.05,286.68 1335.59,288.04 1340.14,288.95 1344.69,289.30 1349.23,289.07 1353.78,288.35 1358.33,287.29 1362.88,286.12 1367.42,285.04 1371.97,284.26 1376.52,283.91 1381.06,284.04 1385.61,284.62 1390.16,285.50 1394.70,286.49 1399.25,287.34 1403.80,287.83 1408.34,287.74 1412.89,286.95 1417.44,285.44 1421.98,283.26 1426.53,280.60 1431.08,277.69 1435.62,274.80 1440.17,272.23 1444.72,270.20 1449.27,268.88 1453.81,268.34 1458.36,268.55 1462.91,269.37 1467.45,270.61 1472.00,272.02" fill="none" stroke="#226D9D" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"/>
+<polyline points="1181.00,288.67 1185.55,290.02 1190.09,291.13 1194.64,291.76 1199.19,291.76 1203.73,291.04 1208.28,289.66 1212.83,287.73 1217.38,285.46 1221.92,283.09 1226.47,280.87 1231.02,278.98 1235.56,277.56 1240.11,276.66 1244.66,276.22 1249.20,276.10 1253.75,276.11 1258.30,276.02 1262.84,275.63 1267.39,274.78 1271.94,273.39 1276.48,271.49 1281.03,269.18 1285.58,266.66 1290.12,264.19 1294.67,262.03 1299.22,260.44 1303.77,259.60 1308.31,259.61 1312.86,260.47 1317.41,262.07 1321.95,264.23 1326.50,266.67 1331.05,269.13 1335.59,271.36 1340.14,273.14 1344.69,274.37 1349.23,275.01 1353.78,275.15 1358.33,274.94 1362.88,274.58 1367.42,274.29 1371.97,274.24 1376.52,274.59 1381.06,275.36 1385.61,276.51 1390.16,277.92 1394.70,279.35 1399.25,280.59 1403.80,281.38 1408.34,281.52 1412.89,280.88 1417.44,279.43 1421.98,277.25 1426.53,274.49 1431.08,271.41 1435.62,268.27 1440.17,265.37 1444.72,262.94 1449.27,261.15 1453.81,260.07 1458.36,259.68 1462.91,259.84 1467.45,260.36 1472.00,261.01" fill="none" stroke="#087C70" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 5"/>
+<polyline points="1181.00,288.67 1185.55,291.14 1190.09,293.34 1194.64,295.02 1199.19,296.01 1203.73,296.24 1208.28,295.74 1212.83,294.65 1217.38,293.15 1221.92,291.50 1226.47,289.93 1231.02,288.63 1235.56,287.74 1240.11,287.30 1244.66,287.25 1249.20,287.47 1253.75,287.75 1258.30,287.87 1262.84,287.63 1267.39,286.87 1271.94,285.52 1276.48,283.60 1281.03,281.22 1285.58,278.58 1290.12,275.95 1294.67,273.59 1299.22,271.75 1303.77,270.62 1308.31,270.32 1312.86,270.84 1317.41,272.07 1321.95,273.83 1326.50,275.87 1331.05,277.91 1335.59,279.70 1340.14,281.04 1344.69,281.83 1349.23,282.04 1353.78,281.75 1358.33,281.12 1362.88,280.35 1367.42,279.66 1371.97,279.25 1376.52,279.25 1381.06,279.70 1385.61,280.57 1390.16,281.71 1394.70,282.92 1399.25,283.97 1403.80,284.60 1408.34,284.63 1412.89,283.92 1417.44,282.43 1421.98,280.26 1426.53,277.55 1431.08,274.55 1435.62,271.54 1440.17,268.80 1444.72,266.57 1449.27,265.02 1453.81,264.21 1458.36,264.11 1462.91,264.61 1467.45,265.49 1472.00,266.52" fill="none" stroke="#BD622B" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="1089" y="340" text-anchor="start" font-family="Microsoft YaHei" font-size="16" font-weight="400" fill="#52687A">历史</text>
+<text x="1193" y="340" text-anchor="start" font-family="Microsoft YaHei" font-size="16" font-weight="400" fill="#52687A">预测曲线示意</text>
+<rect x="45" y="397" width="710" height="440" rx="14" fill="#FAFCFE" stroke="#CADAE6" stroke-width="1.4"/>
+<rect x="776" y="397" width="738" height="440" rx="14" fill="#FAFDFB" stroke="#CADFD7" stroke-width="1.4"/>
+<text x="67" y="444" text-anchor="start" font-family="Arial" font-size="23" font-weight="700" fill="#226D9D">(b)</text>
+<text x="116" y="444" text-anchor="start" font-family="Microsoft YaHei" font-size="25" font-weight="700" fill="#1B3044">用已兑现的误差校正预测</text>
+<text x="798" y="444" text-anchor="start" font-family="Arial" font-size="23" font-weight="700" fill="#087C70">(c)</text>
+<text x="847" y="444" text-anchor="start" font-family="Microsoft YaHei" font-size="25" font-weight="700" fill="#1B3044">拟合残差，在验证集上选定候选</text>
+<text x="69" y="477" text-anchor="start" font-family="Microsoft YaHei" font-size="18" font-weight="400" fill="#52687A">固定预测步长 k，按观测到账时间对齐旧预测。</text>
+<text x="800" y="477" text-anchor="start" font-family="Microsoft YaHei" font-size="18" font-weight="400" fill="#52687A">同一个历史窗口生成初始预测和校正特征。</text>
+<rect x="69" y="505" width="656" height="106" rx="7" fill="#EEF4F9" stroke="none" stroke-width="1.4"/>
+<text x="86" y="533" text-anchor="start" font-family="Microsoft YaHei" font-size="17" font-weight="700" fill="#226D9D">目标时刻 q 的真实观测</text>
+<text x="86" y="591" text-anchor="start" font-family="Microsoft YaHei" font-size="17" font-weight="400" fill="#52687A">在 q−k 发出的第 k 步预测</text>
+<polyline points="316.00,549.00 344.00,543.00 372.00,548.00 400.00,536.00 428.00,539.00 456.00,529.00 484.00,536.00 512.00,525.00 540.00,530.00 568.00,521.00" fill="none" stroke="#226D9D" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="316.00,565.00 344.00,558.00 372.00,564.00 400.00,553.00 428.00,557.00 456.00,551.00 484.00,552.00 512.00,542.00 540.00,547.00 568.00,546.00" fill="none" stroke="#879BAD" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<polyline points="344.00,558.00 344.00,543.00" fill="none" stroke="#91AFC5" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<circle cx="344" cy="543" r="3.6" fill="#226D9D" stroke="none" stroke-width="2"/>
+<polyline points="428.00,557.00 428.00,539.00" fill="none" stroke="#91AFC5" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<circle cx="428" cy="539" r="3.6" fill="#226D9D" stroke="none" stroke-width="2"/>
+<polyline points="512.00,542.00 512.00,525.00" fill="none" stroke="#91AFC5" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<circle cx="512" cy="525" r="3.6" fill="#226D9D" stroke="none" stroke-width="2"/>
+<polyline points="568.00,546.00 568.00,521.00" fill="none" stroke="#91AFC5" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<circle cx="568" cy="521" r="3.6" fill="#226D9D" stroke="none" stroke-width="2"/>
+<polyline points="599.00,516.00 599.00,590.00" fill="none" stroke="#1B3044" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 4"/>
+<text x="600" y="599" text-anchor="middle" font-family="Arial" font-size="16" font-weight="700" fill="#1B3044">t</text>
+<text x="615" y="552" text-anchor="start" font-family="Microsoft YaHei" font-size="17" font-weight="700" fill="#1B3044">发报</text>
+<text x="615" y="578" text-anchor="start" font-family="Arial" font-size="16" font-weight="400" fill="#52687A">q &lt; t</text>
+<rect x="70" y="636" width="305" height="59" rx="10" fill="#EBF4FA" stroke="none" stroke-width="1.4"/>
+<text x="222.5" y="671.5" text-anchor="middle" font-family="Microsoft YaHei" font-size="18" font-weight="700" fill="#226D9D">近期 W 个同步长误差</text>
+<rect x="397" y="636" width="327" height="59" rx="10" fill="#EBF4FA" stroke="none" stroke-width="1.4"/>
+<text x="560.5" y="671.5" text-anchor="middle" font-family="Microsoft YaHei" font-size="18" font-weight="700" fill="#226D9D">同周期位置最近 3 个误差</text>
+<polyline points="222.00,696.00 222.00,713.00 360.00,713.00 360.00,725.00" fill="none" stroke="#226D9D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<polygon points="360.0,725.0 355.5,717.2 364.5,717.2" fill="#226D9D"/>
+<polyline points="561.00,696.00 561.00,713.00 421.00,713.00 421.00,725.00" fill="none" stroke="#226D9D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<polygon points="421.0,725.0 416.5,717.2 425.5,717.2" fill="#226D9D"/>
+<rect x="105" y="727" width="585" height="57" rx="8" fill="#DAECF7" stroke="none" stroke-width="1.4"/>
+<text x="397" y="763" text-anchor="middle" font-family="Microsoft YaHei" font-size="23" font-weight="700" fill="#226D9D">原版预测  +  加权误差校正</text>
+<text x="69" y="814" text-anchor="start" font-family="Microsoft YaHei" font-size="17" font-weight="400" fill="#52687A">验证集选择近期项、同周期项、联合项，或保留原版。</text>
+<rect x="800" y="506" width="309" height="119" rx="10" fill="#E9F5EF" stroke="none" stroke-width="1.4"/>
+<text x="818" y="536" text-anchor="start" font-family="Microsoft YaHei" font-size="20" font-weight="700" fill="#087C70">3 类初始预测</text>
+<text x="818" y="567" text-anchor="start" font-family="Microsoft YaHei" font-size="17" font-weight="400" fill="#1B3044">原版 DLinear · 最近 8 步均值</text>
+<text x="818" y="596" text-anchor="start" font-family="Microsoft YaHei" font-size="17" font-weight="400" fill="#1B3044">对齐近期水平的周期模板</text>
+<rect x="1128" y="506" width="362" height="119" rx="10" fill="#E9F5EF" stroke="none" stroke-width="1.4"/>
+<text x="1146" y="536" text-anchor="start" font-family="Microsoft YaHei" font-size="20" font-weight="700" fill="#087C70">35 维特征 → 岭回归残差</text>
+<text x="1146" y="567" text-anchor="start" font-family="Microsoft YaHei" font-size="16" font-weight="400" fill="#1B3044">24 个分段均值 + 10 个滞后值 + 常数</text>
+<text x="1146" y="596" text-anchor="start" font-family="Microsoft YaHei" font-size="17" font-weight="400" fill="#1B3044">系数完全共享 / 部分按变量拟合</text>
+<polyline points="956.00,625.00 956.00,650.00 1111.00,650.00" fill="none" stroke="#087C70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<polygon points="1111.0,650.0 1103.2,654.5 1103.2,645.5" fill="#087C70"/>
+<polyline points="1310.00,625.00 1310.00,650.00 1153.00,650.00" fill="none" stroke="#087C70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<polygon points="1153.0,650.0 1160.8,645.5 1160.8,654.5" fill="#087C70"/>
+<circle cx="1132" cy="650" r="17" fill="#DAEDE3" stroke="#88B9A6" stroke-width="2"/>
+<polyline points="1125.00,650.00 1139.00,650.00" fill="none" stroke="#087C70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="1132.00,643.00 1132.00,657.00" fill="none" stroke="#087C70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="1132.00,667.00 1132.00,685.00" fill="none" stroke="#087C70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<polygon points="1132.0,685.0 1127.5,677.2 1136.5,677.2" fill="#087C70"/>
+<rect x="800" y="687" width="690" height="98" rx="8" fill="#DFEFE6" stroke="none" stroke-width="1.4"/>
+<text x="820" y="718" text-anchor="start" font-family="Microsoft YaHei" font-size="21" font-weight="700" fill="#087C70">验证集按时间分为两段</text>
+<text x="820" y="746" text-anchor="start" font-family="Microsoft YaHei" font-size="17" font-weight="400" fill="#1B3044">6 个回归候选与原版、误差校正版同场比较。</text>
+<text x="820" y="771" text-anchor="start" font-family="Microsoft YaHei" font-size="17" font-weight="400" fill="#1B3044">两段 MSE 均降逾 0.5% 才入选，按较差一段择优。</text>
+<text x="799" y="814" text-anchor="start" font-family="Microsoft YaHei" font-size="17" font-weight="400" fill="#52687A">若无候选达标，锁定原版 DLinear。</text>
+<polyline points="48.00,865.00 1512.00,865.00" fill="none" stroke="#C7D2D8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="49" y="899" text-anchor="start" font-family="Microsoft YaHei" font-size="17" font-weight="700" fill="#1B3044">图注</text>
+<text x="103" y="899" text-anchor="start" font-family="Microsoft YaHei" font-size="17" font-weight="400" fill="#52687A">训练段拟合回归系数，验证段固定选择。每次发报只使用当时已知的观测；最终探索方案对两条分支的预测逐元素取平均。</text>
+</svg>

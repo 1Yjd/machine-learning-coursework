@@ -1,0 +1,9 @@
+{
+  "version": "v1_spectral",
+  "variants": ["full"],
+  "lookback_cutoff": 32,
+  "complex_rank": 8,
+  "fft_norm": "ortho",
+  "rin_eps": 0.00001,
+  "supervision": "future_only"
+}

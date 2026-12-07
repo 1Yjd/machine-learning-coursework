@@ -1,0 +1,70 @@
+{
+  "label": "r2_v4",
+  "dataset": "etth1",
+  "horizon": 720,
+  "lookback": 336,
+  "channels": 7,
+  "seed": 2023,
+  "params": 502819,
+  "trainable_params": 0,
+  "train_seconds": 0.0,
+  "calibration_seconds": 0.23677945416420698,
+  "batch": 32,
+  "microbatch": 32,
+  "train_peak_mib": 0.0,
+  "best_epoch": null,
+  "monitoring_mse": [],
+  "gate": {
+    "reason": "insufficient_late_gain",
+    "ridge": 0.0015525164798302735,
+    "candidate": 0.15159136453331112,
+    "beta": 0.0,
+    "minimum_relative_gain": 0.0001,
+    "blocks": {
+      "early": {
+        "windows": 721,
+        "elements": 3633840,
+        "raw_v3_relative_gain": -0.0063955213437069305,
+        "candidate_relative_gain": 0.0002646102251334572,
+        "applied_relative_gain": -0.0
+      },
+      "late": {
+        "windows": 721,
+        "elements": 3633840,
+        "raw_v3_relative_gain": -0.016878797075270985,
+        "candidate_relative_gain": -0.0006607859541408366,
+        "applied_relative_gain": -0.0
+      },
+      "full": {
+        "windows": 2161,
+        "elements": 10891440,
+        "raw_v3_relative_gain": -0.008920285836312236,
+        "candidate_relative_gain": 0.00033281546272778277,
+        "applied_relative_gain": -0.0
+      }
+    }
+  },
+  "weights": 0.0,
+  "source_checkpoint_sha256": {
+    "anchor": "a06995a32555f24ea65bd25f5b015c1c21b243c52948b64aea4dba227badadf4",
+    "lag": "3d106365b6653fcf179a8598539def86818d18e0086e3a469c53dc6b98cd5a2e"
+  },
+  "checkpoint_sha256": null,
+  "code_sha256": "e362bc466a05af19df37ef094cf11934ded11517f8b2555db7a3b5307d87ece3",
+  "freq": 0.0,
+  "diff": 0.0,
+  "loss_scales": [
+    1.0,
+    1.0
+  ],
+  "MSE": 0.49190119855704323,
+  "MAE": 0.5041360190382828,
+  "windows": 2161,
+  "arm": "r2_v4",
+  "gpu": 2,
+  "gpu_free_at_start_mib": 20506,
+  "physical_peak_mib": 336,
+  "eval_peak_mib": 15.63330078125,
+  "inference_ms_per_microbatch": 0.4726613362630208,
+  "sealed_validation_sha256": "1968d0ac5703a6253a49169d3fddcaad76035a42a9e8645761a30f24353a0db4"
+}

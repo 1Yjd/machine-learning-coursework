@@ -1,0 +1,70 @@
+{
+  "label": "r2_v4",
+  "dataset": "exchange_rate",
+  "horizon": 336,
+  "lookback": 336,
+  "channels": 8,
+  "seed": 2023,
+  "params": 237867,
+  "trainable_params": 0,
+  "train_seconds": 0.0,
+  "calibration_seconds": 0.17645241832360625,
+  "batch": 32,
+  "microbatch": 32,
+  "train_peak_mib": 0.0,
+  "best_epoch": null,
+  "monitoring_mse": [],
+  "gate": {
+    "reason": "insufficient_late_gain",
+    "ridge": 0.0001027857078633781,
+    "candidate": 1.0,
+    "beta": 0.0,
+    "minimum_relative_gain": 0.0001,
+    "blocks": {
+      "early": {
+        "windows": 45,
+        "elements": 120960,
+        "raw_v3_relative_gain": 0.04560682161923864,
+        "candidate_relative_gain": 0.04560682161923864,
+        "applied_relative_gain": -0.0
+      },
+      "late": {
+        "windows": 45,
+        "elements": 120960,
+        "raw_v3_relative_gain": -0.008181510618701137,
+        "candidate_relative_gain": -0.008181510618701137,
+        "applied_relative_gain": -0.0
+      },
+      "full": {
+        "windows": 425,
+        "elements": 1142400,
+        "raw_v3_relative_gain": 0.005355399600107861,
+        "candidate_relative_gain": 0.005355399600107861,
+        "applied_relative_gain": -0.0
+      }
+    }
+  },
+  "weights": 0.0,
+  "source_checkpoint_sha256": {
+    "anchor": "02956e97a2884859b6986bc91d7691152036a237d137baef567fdbd59efad35e",
+    "lag": "1f611b1c87ce66426536f8ec82c60f774f17ae2538ba9b8dc69e8eeffc521a0f"
+  },
+  "checkpoint_sha256": null,
+  "code_sha256": "e362bc466a05af19df37ef094cf11934ded11517f8b2555db7a3b5307d87ece3",
+  "freq": 0.0,
+  "diff": 0.0,
+  "loss_scales": [
+    1.0,
+    1.0
+  ],
+  "MSE": 0.29470525386171514,
+  "MAE": 0.4154823055638867,
+  "windows": 1182,
+  "arm": "r2_v4",
+  "gpu": 2,
+  "gpu_free_at_start_mib": 20658,
+  "physical_peak_mib": 334,
+  "eval_peak_mib": 12.5830078125,
+  "inference_ms_per_microbatch": 0.3717120091120402,
+  "sealed_validation_sha256": "91c6015a6d4dffd8f53293fff5a18fc00c49af84c215d89d8741d2aa215d0971"
+}

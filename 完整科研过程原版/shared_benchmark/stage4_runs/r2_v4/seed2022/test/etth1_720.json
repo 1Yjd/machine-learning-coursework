@@ -1,0 +1,70 @@
+{
+  "label": "r2_v4",
+  "dataset": "etth1",
+  "horizon": 720,
+  "lookback": 336,
+  "channels": 7,
+  "seed": 2022,
+  "params": 502819,
+  "trainable_params": 0,
+  "train_seconds": 0.0,
+  "calibration_seconds": 0.4004981289617717,
+  "batch": 32,
+  "microbatch": 32,
+  "train_peak_mib": 0.0,
+  "best_epoch": null,
+  "monitoring_mse": [],
+  "gate": {
+    "reason": "insufficient_early_gain",
+    "ridge": 0.001322235828530665,
+    "candidate": 0.03211125688105835,
+    "beta": 0.0,
+    "minimum_relative_gain": 0.0001,
+    "blocks": {
+      "early": {
+        "windows": 721,
+        "elements": 3633840,
+        "raw_v3_relative_gain": -0.007688958152519851,
+        "candidate_relative_gain": 1.0237209790513883e-05,
+        "applied_relative_gain": -0.0
+      },
+      "late": {
+        "windows": 721,
+        "elements": 3633840,
+        "raw_v3_relative_gain": -0.005017033789903467,
+        "candidate_relative_gain": 0.0002661567282175857,
+        "applied_relative_gain": -0.0
+      },
+      "full": {
+        "windows": 2161,
+        "elements": 10891440,
+        "raw_v3_relative_gain": -0.004036581470059279,
+        "candidate_relative_gain": 0.0002261096399656844,
+        "applied_relative_gain": -0.0
+      }
+    }
+  },
+  "weights": 0.0,
+  "source_checkpoint_sha256": {
+    "anchor": "bb700da3e935d26ddcae2d0334f72bfed17ee2bf4ce313e993aa0e196f180641",
+    "lag": "e0c3d6b24d252f64150f0b99813dcf98e239d8c705adb7336d6aa840e62ddf5b"
+  },
+  "checkpoint_sha256": null,
+  "code_sha256": "e362bc466a05af19df37ef094cf11934ded11517f8b2555db7a3b5307d87ece3",
+  "freq": 0.0,
+  "diff": 0.0,
+  "loss_scales": [
+    1.0,
+    1.0
+  ],
+  "MSE": 0.5093616119082097,
+  "MAE": 0.5161577936441013,
+  "windows": 2161,
+  "arm": "r2_v4",
+  "gpu": 2,
+  "gpu_free_at_start_mib": 20540,
+  "physical_peak_mib": 336,
+  "eval_peak_mib": 15.63330078125,
+  "inference_ms_per_microbatch": 0.44364798069000244,
+  "sealed_validation_sha256": "ca9242f608a6d08fd68246b97abe48a028022b89d623db026bf1a092013347ad"
+}

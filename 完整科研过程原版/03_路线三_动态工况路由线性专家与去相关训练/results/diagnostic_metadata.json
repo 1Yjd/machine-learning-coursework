@@ -1,0 +1,142 @@
+{
+  "split": "validation only",
+  "training": false,
+  "gpu": false,
+  "cache_cases": 36,
+  "limitations": [
+    "uniform <=48 origins per case; descriptive sample",
+    "overlapping targets induce dependence",
+    "HF attenuation can be optimal conditional-mean behavior",
+    "adjacent-horizon residual correlation is unconditional and descriptive, not partial correlation given X"
+  ],
+  "issues": [
+    {
+      "case": "etth1_96",
+      "issue": "input-vol tail has fewer than 8 origins; ratio unstable"
+    },
+    {
+      "case": "etth1_192",
+      "issue": "input-vol tail has fewer than 8 origins; ratio unstable"
+    },
+    {
+      "case": "etth1_336",
+      "issue": "input-vol tail has fewer than 8 origins; ratio unstable"
+    },
+    {
+      "case": "etth1_720",
+      "issue": "input-vol tail has fewer than 8 origins; ratio unstable"
+    },
+    {
+      "case": "etth2_96",
+      "issue": "input-vol tail has fewer than 8 origins; ratio unstable"
+    },
+    {
+      "case": "etth2_192",
+      "issue": "input-vol tail has fewer than 8 origins; ratio unstable"
+    },
+    {
+      "case": "etth2_336",
+      "issue": "input-vol tail has fewer than 8 origins; ratio unstable"
+    },
+    {
+      "case": "etth2_720",
+      "issue": "input-vol tail has fewer than 8 origins; ratio unstable"
+    },
+    {
+      "case": "ettm1_96",
+      "issue": "input-vol tail has fewer than 8 origins; ratio unstable"
+    },
+    {
+      "case": "ettm1_192",
+      "issue": "input-vol tail has fewer than 8 origins; ratio unstable"
+    },
+    {
+      "case": "ettm1_336",
+      "issue": "input-vol tail has fewer than 8 origins; ratio unstable"
+    },
+    {
+      "case": "ettm1_720",
+      "issue": "input-vol tail has fewer than 8 origins; ratio unstable"
+    },
+    {
+      "case": "ettm2_96",
+      "issue": "input-vol tail has fewer than 8 origins; ratio unstable"
+    },
+    {
+      "case": "ettm2_192",
+      "issue": "input-vol tail has fewer than 8 origins; ratio unstable"
+    },
+    {
+      "case": "ettm2_336",
+      "issue": "input-vol tail has fewer than 8 origins; ratio unstable"
+    },
+    {
+      "case": "ettm2_720",
+      "issue": "input-vol tail has fewer than 8 origins; ratio unstable"
+    },
+    {
+      "case": "exchange_rate_96",
+      "issue": "input-vol tail has fewer than 8 origins; ratio unstable"
+    },
+    {
+      "case": "exchange_rate_192",
+      "issue": "input-vol tail has fewer than 8 origins; ratio unstable"
+    },
+    {
+      "case": "exchange_rate_336",
+      "issue": "input-vol tail has fewer than 8 origins; ratio unstable"
+    },
+    {
+      "case": "exchange_rate_720",
+      "issue": "input-vol tail has fewer than 8 origins; ratio unstable"
+    },
+    {
+      "case": "ili_24",
+      "issue": "input-vol tail has fewer than 8 origins; ratio unstable"
+    },
+    {
+      "case": "ili_36",
+      "issue": "input-vol tail has fewer than 8 origins; ratio unstable"
+    },
+    {
+      "case": "ili_48",
+      "issue": "input-vol tail has fewer than 8 origins; ratio unstable"
+    },
+    {
+      "case": "ili_60",
+      "issue": "input-vol tail has fewer than 8 origins; ratio unstable"
+    },
+    {
+      "case": "traffic_96",
+      "issue": "input-vol tail has fewer than 8 origins; ratio unstable"
+    },
+    {
+      "case": "traffic_192",
+      "issue": "input-vol tail has fewer than 8 origins; ratio unstable"
+    },
+    {
+      "case": "traffic_336",
+      "issue": "input-vol tail has fewer than 8 origins; ratio unstable"
+    },
+    {
+      "case": "traffic_720",
+      "issue": "input-vol tail has fewer than 8 origins; ratio unstable"
+    },
+    {
+      "case": "weather_96",
+      "issue": "input-vol tail has fewer than 8 origins; ratio unstable"
+    },
+    {
+      "case": "weather_192",
+      "issue": "input-vol tail has fewer than 8 origins; ratio unstable"
+    },
+    {
+      "case": "weather_336",
+      "issue": "input-vol tail has fewer than 8 origins; ratio unstable"
+    },
+    {
+      "case": "weather_720",
+      "issue": "input-vol tail has fewer than 8 origins; ratio unstable"
+    }
+  ]
+}

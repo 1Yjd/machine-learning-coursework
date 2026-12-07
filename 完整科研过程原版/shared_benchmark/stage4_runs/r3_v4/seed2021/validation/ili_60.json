@@ -1,0 +1,84 @@
+{
+  "label": "r3_v4",
+  "dataset": "ili",
+  "horizon": 60,
+  "lookback": 104,
+  "channels": 7,
+  "seed": 2021,
+  "gpu": 2,
+  "gpu_free_at_start_mib": 19726,
+  "params": 37730,
+  "trainable_params": 37730,
+  "train_seconds": 2.240016029216349,
+  "calibration_seconds": 0.07768614776432514,
+  "batch": 32,
+  "microbatch": 32,
+  "train_peak_mib": 286.58984375,
+  "physical_peak_mib": 774,
+  "eval_peak_mib": 286.58984375,
+  "inference_ms_per_microbatch": 2.407423973083496,
+  "best_epoch": 8,
+  "monitoring_mse": [
+    0.32900363206863403,
+    0.2746160924434662,
+    0.27583879232406616,
+    0.2550237476825714,
+    0.2550971210002899,
+    0.2547585666179657,
+    0.2541531026363373,
+    0.24258510768413544,
+    0.2511635720729828,
+    0.24565793573856354
+  ],
+  "summary": {
+    "gap": {
+      "windows": 38,
+      "elements": 15960,
+      "first_origin": 676,
+      "last_origin": 713,
+      "stats": {
+        "ee": 0.2506801361962985,
+        "abs": 0.3048528119849618,
+        "diff_mse": 0.04263620189553722,
+        "complex_l1": 0.28651177310392106
+      }
+    },
+    "full": {
+      "windows": 38,
+      "elements": 15960,
+      "stats": {
+        "ee": 0.2506801361962985,
+        "abs": 0.3048528119849618,
+        "diff_mse": 0.04263620189553722,
+        "complex_l1": 0.28651177310392106
+      }
+    }
+  },
+  "gate": null,
+  "weights": null,
+  "source_checkpoint_sha256": {},
+  "checkpoint_sha256": "86d861c7b0ac5c6ceb71f2464f5182a5218d0f65f7a9011d23fe92743ba28a9f",
+  "code_sha256": "aa6dfa4b65fa43223b4f209910c0a0ee2efed797193ff8cbb868cce6fbb66cb7",
+  "freq": 0.01,
+  "diff": 0.01,
+  "loss_scales": [
+    0.43890243768692017,
+    0.1411857008934021
+  ],
+  "MSE": 0.2506801361962985,
+  "MAE": 0.3048528119849618,
+  "windows": 38,
+  "arm": "r3_s11",
+  "selection": {
+    "point_pass": true,
+    "block_pass": {},
+    "structure_ratios": {
+      "diff_mse": 0.9975325975329061,
+      "complex_l1": 0.9985654569672693
+    },
+    "missing_purged_blocks": [
+      "early",
+      "late"
+    ]
+  }
+}

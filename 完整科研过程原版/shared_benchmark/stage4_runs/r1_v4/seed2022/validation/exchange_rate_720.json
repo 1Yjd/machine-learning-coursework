@@ -1,0 +1,77 @@
+{
+  "label": "r1_v4",
+  "dataset": "exchange_rate",
+  "horizon": 720,
+  "lookback": 336,
+  "channels": 8,
+  "seed": 2022,
+  "gpu": 2,
+  "gpu_free_at_start_mib": 19900,
+  "params": 759754,
+  "trainable_params": 273741,
+  "train_seconds": 2.1589049729518592,
+  "calibration_seconds": 0.06342960195615888,
+  "batch": 32,
+  "microbatch": 32,
+  "train_peak_mib": 236.14111328125,
+  "physical_peak_mib": 680,
+  "eval_peak_mib": 236.14111328125,
+  "inference_ms_per_microbatch": 0.6504106521606445,
+  "best_epoch": 1,
+  "monitoring_mse": [
+    1.4154696464538574,
+    1.491187572479248,
+    1.6794337034225464,
+    1.717020869255066
+  ],
+  "summary": {
+    "gap": {
+      "windows": 41,
+      "elements": 236160,
+      "first_origin": 5311,
+      "last_origin": 5351,
+      "stats": {
+        "ee": 3.7428209335708917,
+        "et": -1.535071468111911,
+        "es": -1.6316458680765262,
+        "tt": 0.7272996662897353,
+        "ts": 0.7473539056461989,
+        "ss": 0.8061565851900063
+      }
+    },
+    "full": {
+      "windows": 41,
+      "elements": 236160,
+      "stats": {
+        "ee": 3.7428209335708917,
+        "et": -1.535071468111911,
+        "es": -1.6316458680765262,
+        "tt": 0.7272996662897353,
+        "ts": 0.7473539056461989,
+        "ss": 0.8061565851900063
+      }
+    }
+  },
+  "gate": {
+    "status": "unsupported_purged_split"
+  },
+  "weights": [
+    0.0,
+    0.0
+  ],
+  "source_checkpoint_sha256": {
+    "baseline": "d6ad0110e8ac3b19889e333d01f6495d7bb5cd14ef4b66bb480a0670494ade04",
+    "spectral": "d166db7f5667ae0c7a0298ddcf407c05a0834d715f441a45a7f24d3f0b5936e7"
+  },
+  "checkpoint_sha256": "43ddf7ff72ad0aa823bcc4efe082bd2b3774982726954def7b2ba27acabf4155",
+  "code_sha256": "e3f366322eeaed56c2bc5fce5f5117555a4cc3c81eb282df046bc5d937bac283",
+  "freq": 0.0,
+  "diff": 0.0,
+  "loss_scales": [
+    1.0,
+    1.0
+  ],
+  "MSE": 3.7428209335708917,
+  "MAE": 1.599289376540728,
+  "windows": 41
+}

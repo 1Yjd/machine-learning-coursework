@@ -1,0 +1,70 @@
+{
+  "label": "r2_v4",
+  "dataset": "weather",
+  "horizon": 192,
+  "lookback": 336,
+  "channels": 21,
+  "seed": 2021,
+  "params": 138611,
+  "trainable_params": 0,
+  "train_seconds": 0.0,
+  "calibration_seconds": 2.7560362867079675,
+  "batch": 16,
+  "microbatch": 16,
+  "train_peak_mib": 0.0,
+  "best_epoch": null,
+  "monitoring_mse": [],
+  "gate": {
+    "reason": "insufficient_late_gain",
+    "ridge": 7.634969475562735e-05,
+    "candidate": 0.4040191201063978,
+    "beta": 0.0,
+    "minimum_relative_gain": 0.0001,
+    "blocks": {
+      "early": {
+        "windows": 2444,
+        "elements": 9854208,
+        "raw_v3_relative_gain": -0.00014037884309907073,
+        "candidate_relative_gain": 0.00024736956692715273,
+        "applied_relative_gain": -0.0
+      },
+      "late": {
+        "windows": 2444,
+        "elements": 9854208,
+        "raw_v3_relative_gain": -0.0012304512788482377,
+        "candidate_relative_gain": -0.0003988236764718078,
+        "applied_relative_gain": -0.0
+      },
+      "full": {
+        "windows": 5079,
+        "elements": 20478528,
+        "raw_v3_relative_gain": -0.0005244438392480659,
+        "candidate_relative_gain": 9.714548256005506e-06,
+        "applied_relative_gain": -0.0
+      }
+    }
+  },
+  "weights": 0.0,
+  "source_checkpoint_sha256": {
+    "anchor": "27c220fa86af2630a833eb58f5fa4641740f39711cdb82457193b54782f8d82b",
+    "lag": "dccbbf91ece2999cba49a0659bd9ea74952acd8ffb317b87ece71a1d9eb3b5b1"
+  },
+  "checkpoint_sha256": null,
+  "code_sha256": "e362bc466a05af19df37ef094cf11934ded11517f8b2555db7a3b5307d87ece3",
+  "freq": 0.0,
+  "diff": 0.0,
+  "loss_scales": [
+    1.0,
+    1.0
+  ],
+  "MSE": 0.21768946145648238,
+  "MAE": 0.2777421548741031,
+  "windows": 10348,
+  "arm": "r2_v4",
+  "gpu": 3,
+  "gpu_free_at_start_mib": 20917,
+  "physical_peak_mib": 332,
+  "eval_peak_mib": 15.93310546875,
+  "inference_ms_per_microbatch": 0.2205866575241089,
+  "sealed_validation_sha256": "d3a9d9fa64facb81ebe48aa7c645180f7a9179c89188019648ef1bb1f147d945"
+}

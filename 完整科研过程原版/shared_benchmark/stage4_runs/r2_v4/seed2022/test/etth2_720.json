@@ -1,0 +1,70 @@
+{
+  "label": "r2_v4",
+  "dataset": "etth2",
+  "horizon": 720,
+  "lookback": 336,
+  "channels": 7,
+  "seed": 2022,
+  "params": 502819,
+  "trainable_params": 0,
+  "train_seconds": 0.0,
+  "calibration_seconds": 0.6841693008318543,
+  "batch": 32,
+  "microbatch": 32,
+  "train_peak_mib": 0.0,
+  "best_epoch": null,
+  "monitoring_mse": [],
+  "gate": {
+    "reason": "insufficient_late_gain",
+    "ridge": 0.00019624072250076956,
+    "candidate": 0.13554617064750094,
+    "beta": 0.0,
+    "minimum_relative_gain": 0.0001,
+    "blocks": {
+      "early": {
+        "windows": 721,
+        "elements": 3633840,
+        "raw_v3_relative_gain": -0.003746599309848598,
+        "candidate_relative_gain": 0.00011770112429751461,
+        "applied_relative_gain": -0.0
+      },
+      "late": {
+        "windows": 721,
+        "elements": 3633840,
+        "raw_v3_relative_gain": -0.008666467354295437,
+        "candidate_relative_gain": -0.0007439877121378578,
+        "applied_relative_gain": -0.0
+      },
+      "full": {
+        "windows": 2161,
+        "elements": 10891440,
+        "raw_v3_relative_gain": -0.008218877624955297,
+        "candidate_relative_gain": -0.0005507688091385778,
+        "applied_relative_gain": -0.0
+      }
+    }
+  },
+  "weights": 0.0,
+  "source_checkpoint_sha256": {
+    "anchor": "6e62ffa53200f8cd509be6c86c1748b48b913f95651eb1313376c0ac180d4657",
+    "lag": "486e383836ad81436c73aee016870f2166f8073f53e7e199026d42eb415ad7b9"
+  },
+  "checkpoint_sha256": null,
+  "code_sha256": "e362bc466a05af19df37ef094cf11934ded11517f8b2555db7a3b5307d87ece3",
+  "freq": 0.0,
+  "diff": 0.0,
+  "loss_scales": [
+    1.0,
+    1.0
+  ],
+  "MSE": 0.7161675557093605,
+  "MAE": 0.5986225481743032,
+  "windows": 2161,
+  "arm": "r2_v4",
+  "gpu": 3,
+  "gpu_free_at_start_mib": 20915,
+  "physical_peak_mib": 336,
+  "eval_peak_mib": 15.63330078125,
+  "inference_ms_per_microbatch": 0.44629331429799396,
+  "sealed_validation_sha256": "8617de0b9097d289895a58ebffa89dc4f5924f2386936129e327681d00fa03e6"
+}

@@ -1,0 +1,81 @@
+{
+  "dataset": "exchange_rate",
+  "lookback": 336,
+  "horizon": 192,
+  "seed": 2021,
+  "gpu": 3,
+  "channels": 8,
+  "batch": 8,
+  "microbatch": 8,
+  "learning_rate": 0.0005,
+  "params": 138048,
+  "version": "v1_lowrank",
+  "variant": "full",
+  "code_sha256": "e50950147471d10b0814b3b40aafa70df3e27ab23eb2816c11daec49e378b107",
+  "checkpoint_sha256": "3f594a0ba09c5c2893631f731bcfebe4e0e3381f7acaa2dc8f4666c6c5b0789f",
+  "best_epoch": 2,
+  "train_seconds": 22.89072439307347,
+  "train_peak_mib": 20.02294921875,
+  "physical_peak_mib": 358,
+  "eval_peak_mib": 20.02294921875,
+  "inference_ms_per_microbatch": 0.452181339263916,
+  "gpu_free_at_start_mib": 20885,
+  "MSE": 0.43330958699240346,
+  "MAE": 0.5146300047947189,
+  "windows": 569,
+  "first_mse": 0.07969052233096532,
+  "late_mse": 0.8695791951382307,
+  "diff_power_ratio": 0.6126601501348545,
+  "last_value_mse": 0.22632102835890697,
+  "spectral_high_error_fraction": null,
+  "channel_mse": [
+    0.5220249680831998,
+    0.2742779195865184,
+    0.11784646014923184,
+    0.9937929660783472,
+    0.29598716371335576,
+    0.5883061141752252,
+    0.4843068521263171,
+    0.18993425202703137
+  ],
+  "model_diagnostics": {
+    "correction_rms": 0.5623418520121247,
+    "correction_relative": 0.6981872836609088,
+    "affinity": 0.9561277644705479
+  },
+  "high_J_low": {
+    "n": 9,
+    "mse": 0.4246703220738305,
+    "first_mse": 0.05696478196316295,
+    "bias": -0.35533753368589616,
+    "last_mse": 0.15518724421660104
+  },
+  "high_J_high": {
+    "n": 144,
+    "mse": 0.35333895683288574,
+    "first_mse": 0.08802760349095075,
+    "bias": -0.20198741294572958,
+    "last_mse": 0.2425853338920408
+  },
+  "volatility_low": {
+    "n": 4,
+    "mse": 0.5682075247168541,
+    "first_mse": 0.06845556572079659,
+    "bias": -0.4443476051092148,
+    "last_mse": 0.20898359268903732
+  },
+  "volatility_high": {
+    "n": 280,
+    "mse": 0.38058773412236147,
+    "first_mse": 0.08830604656000755,
+    "bias": -0.2835531926214961,
+    "last_mse": 0.21954057811360275
+  },
+  "monitoring_mse": [
+    0.5271071371897845,
+    0.43323436925109005,
+    0.9405654929053615,
+    0.6725503197858032,
+    0.6166165534039618
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "label": "r3_v4",
+  "dataset": "ili",
+  "horizon": 48,
+  "lookback": 104,
+  "channels": 7,
+  "seed": 2021,
+  "gpu": 2,
+  "gpu_free_at_start_mib": 19746,
+  "params": 30230,
+  "trainable_params": 30230,
+  "train_seconds": 1.6496688812039793,
+  "calibration_seconds": 0.11312831472605467,
+  "batch": 32,
+  "microbatch": 32,
+  "train_peak_mib": 270.1708984375,
+  "physical_peak_mib": 754,
+  "eval_peak_mib": 270.1708984375,
+  "inference_ms_per_microbatch": 2.8039681116739907,
+  "best_epoch": 3,
+  "monitoring_mse": [
+    0.27720093727111816,
+    0.24786345660686493,
+    0.24354712665081024,
+    0.25446298718452454,
+    0.24512597918510437,
+    0.24575643241405487
+  ],
+  "summary": {
+    "early": {
+      "windows": 1,
+      "elements": 336,
+      "first_origin": 676,
+      "last_origin": 676,
+      "stats": {
+        "ee": 0.2386570745589552,
+        "abs": 0.2968435170339598,
+        "diff_mse": 0.04902753244435927,
+        "complex_l1": 0.2769453274834502
+      }
+    },
+    "gap": {
+      "windows": 47,
+      "elements": 15792,
+      "first_origin": 677,
+      "last_origin": 723,
+      "stats": {
+        "ee": 0.23051329400693796,
+        "abs": 0.2967489091805954,
+        "diff_mse": 0.04091579131513616,
+        "complex_l1": 0.2709380936552169
+      }
+    },
+    "late": {
+      "windows": 2,
+      "elements": 672,
+      "first_origin": 724,
+      "last_origin": 725,
+      "stats": {
+        "ee": 0.32651596793542254,
+        "abs": 0.32679361424552983,
+        "diff_mse": 0.05426500068066761,
+        "complex_l1": 0.31837302467985346
+      }
+    },
+    "full": {
+      "windows": 50,
+      "elements": 16800,
+      "stats": {
+        "ee": 0.23451627657511764,
+        "abs": 0.29795258954026005,
+        "diff_mse": 0.04161199451234188,
+        "complex_l1": 0.27295563557276703
+      }
+    }
+  },
+  "gate": null,
+  "weights": null,
+  "source_checkpoint_sha256": {},
+  "checkpoint_sha256": "fa0c1cefda372eb89bf695570e5215cb424ede47f8d945f18852507acff346d3",
+  "code_sha256": "aa6dfa4b65fa43223b4f209910c0a0ee2efed797193ff8cbb868cce6fbb66cb7",
+  "freq": 0.01,
+  "diff": 0.01,
+  "loss_scales": [
+    0.4427814483642578,
+    0.14115992188453674
+  ],
+  "MSE": 0.23451627638803393,
+  "MAE": 0.2979525894548888,
+  "windows": 50,
+  "arm": "r3_s11",
+  "selection": {
+    "point_pass": true,
+    "block_pass": {
+      "early": true,
+      "late": true
+    },
+    "structure_ratios": {
+      "diff_mse": 1.0002339621625367,
+      "complex_l1": 0.9997180029892895
+    },
+    "missing_purged_blocks": []
+  }
+}

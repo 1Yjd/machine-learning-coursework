@@ -1,0 +1,82 @@
+{
+  "dataset": "exchange_rate",
+  "lookback": 336,
+  "horizon": 720,
+  "seed": 2021,
+  "gpu": 3,
+  "channels": 8,
+  "batch": 32,
+  "microbatch": 32,
+  "learning_rate": 0.0005,
+  "params": 502368,
+  "version": "v1_lowrank",
+  "variant": "full",
+  "code_sha256": "e50950147471d10b0814b3b40aafa70df3e27ab23eb2816c11daec49e378b107",
+  "checkpoint_sha256": "b33c468d996831fc70b7d596ce56a87c737fb8d5a9651c7a67ed38703fcc6a6d",
+  "best_epoch": 3,
+  "train_seconds": 6.933329701423645,
+  "train_peak_mib": 28.9140625,
+  "physical_peak_mib": 370,
+  "eval_peak_mib": 28.9140625,
+  "inference_ms_per_microbatch": 0.47991466522216797,
+  "gpu_free_at_start_mib": 20879,
+  "MSE": 2.612118844699949,
+  "MAE": 1.3704550591198068,
+  "windows": 41,
+  "first_mse": 0.05670201751153644,
+  "late_mse": 3.980281370442088,
+  "diff_power_ratio": 1.1067590992620011,
+  "last_value_mse": 1.1442745865845099,
+  "spectral_high_error_fraction": null,
+  "channel_mse": [
+    4.390010436441209,
+    0.4455565734907669,
+    1.725749877943379,
+    4.9854927019835555,
+    0.37108961790807327,
+    3.999018155795318,
+    3.2195030860826055,
+    1.7605303079546843
+  ],
+  "model_diagnostics": {
+    "correction_rms": 0.35343371149970265,
+    "correction_relative": 0.3797061828578391,
+    "affinity": -0.36579220687470787
+  },
+  "high_J_low": {
+    "n": 0,
+    "mse": null,
+    "first_mse": null,
+    "bias": null,
+    "last_mse": null
+  },
+  "high_J_high": {
+    "n": 2,
+    "mse": 2.4917120933532715,
+    "first_mse": 0.06171053275465965,
+    "bias": -1.233941674232483,
+    "last_mse": 1.004033625125885
+  },
+  "volatility_low": {
+    "n": 0,
+    "mse": null,
+    "first_mse": null,
+    "bias": null,
+    "last_mse": null
+  },
+  "volatility_high": {
+    "n": 18,
+    "mse": 2.6912410921520658,
+    "first_mse": 0.05637594064076742,
+    "bias": -1.2815481821695964,
+    "last_mse": 1.2235162456830342
+  },
+  "monitoring_mse": [
+    3.840616226196289,
+    2.9230754375457764,
+    2.6040449142456055,
+    3.5991554260253906,
+    3.636592388153076,
+    2.7514278888702393
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "label": "r2_v4",
+  "dataset": "traffic",
+  "horizon": 720,
+  "lookback": 336,
+  "channels": 862,
+  "seed": 2021,
+  "params": 509659,
+  "trainable_params": 0,
+  "train_seconds": 0.0,
+  "calibration_seconds": 1.4531239229254425,
+  "batch": 16,
+  "microbatch": 4,
+  "train_peak_mib": 0.0,
+  "best_epoch": null,
+  "monitoring_mse": [],
+  "gate": {
+    "reason": "insufficient_late_gain",
+    "ridge": 0.0007826229461376796,
+    "candidate": 0.2245260813303693,
+    "beta": 0.0,
+    "minimum_relative_gain": 0.0001,
+    "blocks": {
+      "early": {
+        "windows": 159,
+        "elements": 98681760,
+        "raw_v3_relative_gain": -0.013187787142373812,
+        "candidate_relative_gain": 0.0015765206787363415,
+        "applied_relative_gain": -0.0
+      },
+      "late": {
+        "windows": 159,
+        "elements": 98681760,
+        "raw_v3_relative_gain": -0.10016349688811883,
+        "candidate_relative_gain": -0.00500632367316075,
+        "applied_relative_gain": -0.0
+      },
+      "full": {
+        "windows": 1037,
+        "elements": 643603680,
+        "raw_v3_relative_gain": -0.02720554443342276,
+        "candidate_relative_gain": -0.0005930674267657881,
+        "applied_relative_gain": -0.0
+      }
+    }
+  },
+  "weights": 0.0,
+  "source_checkpoint_sha256": {
+    "anchor": "822e59024cde28ee8eea56682431ccfe3c49d3f067b88035dc1b05edea668860",
+    "lag": "8df6d27778a70e3b61827b67eee966f67b54a8c7b060189c7f8c57a4767d82ad"
+  },
+  "checkpoint_sha256": null,
+  "code_sha256": "e362bc466a05af19df37ef094cf11934ded11517f8b2555db7a3b5307d87ece3",
+  "freq": 0.0,
+  "diff": 0.0,
+  "loss_scales": [
+    1.0,
+    1.0
+  ],
+  "MSE": 0.46616559991585094,
+  "MAE": 0.31574064793991535,
+  "windows": 2789,
+  "arm": "r2_v4",
+  "gpu": 3,
+  "gpu_free_at_start_mib": 22062,
+  "physical_peak_mib": 488,
+  "eval_peak_mib": 147.95751953125,
+  "inference_ms_per_microbatch": 0.4549119869867961,
+  "sealed_validation_sha256": "b4bcbf7cb8cfa5f3fa12cd38aee250da5ff0fc5e81b6493252e1495142dc9599"
+}

@@ -1,0 +1,70 @@
+{
+  "label": "r2_v4",
+  "dataset": "traffic",
+  "horizon": 336,
+  "lookback": 336,
+  "channels": 862,
+  "seed": 2021,
+  "params": 244699,
+  "trainable_params": 0,
+  "train_seconds": 0.0,
+  "calibration_seconds": 1.4449727567844093,
+  "batch": 16,
+  "microbatch": 4,
+  "train_peak_mib": 0.0,
+  "best_epoch": null,
+  "monitoring_mse": [],
+  "gate": {
+    "reason": "insufficient_late_gain",
+    "ridge": 0.0003171498121258762,
+    "candidate": 0.556642443565407,
+    "beta": 0.0,
+    "minimum_relative_gain": 0.0001,
+    "blocks": {
+      "early": {
+        "windows": 543,
+        "elements": 157270176,
+        "raw_v3_relative_gain": 0.0024984472311433306,
+        "candidate_relative_gain": 0.004135884937482503,
+        "applied_relative_gain": -0.0
+      },
+      "late": {
+        "windows": 543,
+        "elements": 157270176,
+        "raw_v3_relative_gain": -0.07585207420782523,
+        "candidate_relative_gain": -0.026739720191507905,
+        "applied_relative_gain": -0.0
+      },
+      "full": {
+        "windows": 1421,
+        "elements": 411567072,
+        "raw_v3_relative_gain": -0.03348381005620576,
+        "candidate_relative_gain": -0.010431234005513915,
+        "applied_relative_gain": -0.0
+      }
+    }
+  },
+  "weights": 0.0,
+  "source_checkpoint_sha256": {
+    "anchor": "ef0353e5fb0bfe53895a1e76ea1210fbbe7e6d79f35b3b1ff078ec4529696e92",
+    "lag": "f7e39cb7ad781c3db95210c1152cdaff2795f3c25a7af4e8dfecf1212ea0c522"
+  },
+  "checkpoint_sha256": null,
+  "code_sha256": "e362bc466a05af19df37ef094cf11934ded11517f8b2555db7a3b5307d87ece3",
+  "freq": 0.0,
+  "diff": 0.0,
+  "loss_scales": [
+    1.0,
+    1.0
+  ],
+  "MSE": 0.4376169883119263,
+  "MAE": 0.29855529924159435,
+  "windows": 3173,
+  "arm": "r2_v4",
+  "gpu": 3,
+  "gpu_free_at_start_mib": 22258,
+  "physical_peak_mib": 446,
+  "eval_peak_mib": 111.904296875,
+  "inference_ms_per_microbatch": 0.3285333315531413,
+  "sealed_validation_sha256": "4616f31d1f475e01f3be1f697c0c9d89cdfc6ba566dc97c3a277e0a831f3dbd1"
+}

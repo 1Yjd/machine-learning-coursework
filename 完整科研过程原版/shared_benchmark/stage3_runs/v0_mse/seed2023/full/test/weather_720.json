@@ -1,0 +1,42 @@
+{
+  "label": "v0_mse",
+  "method": "dlinear",
+  "variant": "full",
+  "dataset": "weather",
+  "horizon": 720,
+  "lookback": 336,
+  "seed": 2023,
+  "channels": 21,
+  "batch": 16,
+  "microbatch": 16,
+  "params": 485280,
+  "trainable_params": 485280,
+  "anchor_sha256": null,
+  "code_sha256": "e1b67d4b61895ad33f225aa24e34356d23bfcdea76bfab34741bca3e555eca13",
+  "checkpoint_sha256": "9a7c46f84982fe9d8f312cd9712dc2045a1d8eee4fac54ca6e3e54fa24d0596f",
+  "freq": 0.0,
+  "diff": 0.0,
+  "loss_scales": [
+    1.0,
+    1.0
+  ],
+  "monitoring_mse": [
+    0.6381549855143251,
+    0.6208620157460092,
+    0.6212760858552556,
+    0.6244100315470091,
+    0.624211459512442
+  ],
+  "best_epoch": 2,
+  "train_seconds": 10.215936996974051,
+  "train_peak_mib": 107.00341796875,
+  "physical_peak_mib": 500,
+  "inference_ms_per_microbatch": 0.30984532833099365,
+  "grad_objective": "cuda_graph",
+  "eval_peak_mib": 21.96142578125,
+  "gpu": 3,
+  "gpu_free_at_start_mib": 20562,
+  "MSE": 0.3270404582584692,
+  "MAE": 0.3672820902243738,
+  "windows": 9820
+}

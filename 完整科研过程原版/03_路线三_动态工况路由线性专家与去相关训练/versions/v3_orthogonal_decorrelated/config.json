@@ -1,0 +1,16 @@
+{
+  "version": "v3_orthogonal_decorrelated",
+  "architecture": "A_bal",
+  "status": "implemented_pending_validation",
+  "test_data_used_for_design": false,
+  "experts": ["fixed_recent_level", "train_calibrated_phase_fold", "full_DLinear_seasonal_trend"],
+  "dlinear": {"moving_average": 25, "padding": "replicate", "individual": false, "dense_maps": 2, "initial_weight": "1/lookback", "initial_bias": 0},
+  "anchor": "0.5*last + 0.5*mean(last min(32,L))",
+  "period": {"train_windows": 128, "detrend": true, "hann": true, "fft_length": "4*L", "range": "3..floor(L/2)", "nine_bin_power_threshold": 0.35, "invalid_fallback": "anchor", "learned_calibration": "anchor + (1+0.25*tanh(shared_horizon_gain))*(phase_fold-anchor); unsupported periods are exact anchor"},
+  "router": {"per_channel": true, "shared_parameters": true, "features": 10, "hidden": 16, "activation": "tanh", "normalization": "train_only_mean_std", "inference_floor": 0},
+  "training_penalty": {"auxiliary_DLinear_MSE": 0.1, "auxiliary_supported_phase_MSE": 0.1, "negative_gate_entropy": 0.001, "same_in_all_architecture_loss_arms": true, "prior_KL": 0, "fast_path": "training_step(x,y) -> (prediction, scalar_penalty)"},
+  "variants": ["full", "uniform", "constant", "shuffled_stats"],
+  "shuffled_stats": "At train and eval, stats use previous circular donor channel; if C=1, circularly rotate the visible history by floor(L/2). Expert inputs and targets remain paired. No cross-batch mixing; past-only finite negative control, not a causal proof.",
+  "structured_loss": "Shared trainer owns normalized full complex ortho FFT L1 plus future-internal diff L1 and validation-only coefficient selection.",
+  "comparison": "A_bal MSE vs A_bal structured; matched original DLinear MSE vs structured; identical A_bal auxiliary and entropy terms in both A_bal loss arms."
+}

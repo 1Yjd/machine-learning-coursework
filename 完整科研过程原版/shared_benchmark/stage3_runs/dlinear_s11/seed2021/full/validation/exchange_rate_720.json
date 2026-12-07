@@ -1,0 +1,86 @@
+{
+  "label": "dlinear_s11",
+  "method": "dlinear",
+  "variant": "full",
+  "dataset": "exchange_rate",
+  "horizon": 720,
+  "lookback": 336,
+  "seed": 2021,
+  "channels": 8,
+  "batch": 32,
+  "microbatch": 32,
+  "params": 485280,
+  "trainable_params": 485280,
+  "anchor_sha256": null,
+  "code_sha256": "09081181ed9a6a4aa1025177c33e4c287507428b79c1adc9566afc1ea0ba93af",
+  "checkpoint_sha256": "adf6ea1ec3cc20d17d760ad01f468ed641f14c909e71e88b9801ac77b8f8ed3a",
+  "freq": 0.01,
+  "diff": 0.01,
+  "loss_scales": [
+    0.1443426012992859,
+    0.029894502833485603
+  ],
+  "monitoring_mse": [
+    3.3988518714904785,
+    3.885061502456665,
+    4.1500701904296875,
+    4.047782897949219
+  ],
+  "best_epoch": 1,
+  "train_seconds": 1.383662334177643,
+  "train_peak_mib": 250.783203125,
+  "physical_peak_mib": 702,
+  "inference_ms_per_microbatch": 0.8405360380808512,
+  "grad_objective": "cuda_graph",
+  "eval_peak_mib": 250.783203125,
+  "gpu": 2,
+  "gpu_free_at_start_mib": 19634,
+  "MSE": 3.395691634400379,
+  "MAE": 1.53451309689096,
+  "windows": 41,
+  "first_mse": 0.10458927892330216,
+  "late_mse": 5.417991289278356,
+  "diff_power_ratio": 1.0095633662216483,
+  "last_value_mse": 1.1442745865845099,
+  "spectral_high_error_fraction": 0.0008901450871862856,
+  "diff_mse": 0.006484318451656447,
+  "high_complex_l1": 0.07143656166782436,
+  "channel_mse": [
+    5.182585188050291,
+    0.22597686537370584,
+    1.5410397616757492,
+    7.637689847903014,
+    0.2931426859300632,
+    5.432094457813044,
+    4.483867436560268,
+    2.3691368318968946
+  ],
+  "high_J_low": {
+    "n": 0,
+    "mse": null,
+    "first_mse": null,
+    "bias": null,
+    "last_mse": null
+  },
+  "high_J_high": {
+    "n": 2,
+    "mse": 3.4075355529785156,
+    "first_mse": 0.12621884793043137,
+    "bias": -1.5391505360603333,
+    "last_mse": 1.004033625125885
+  },
+  "volatility_low": {
+    "n": 0,
+    "mse": null,
+    "first_mse": null,
+    "bias": null,
+    "last_mse": null
+  },
+  "volatility_high": {
+    "n": 18,
+    "mse": 3.3940098683039346,
+    "first_mse": 0.09378928442796071,
+    "bias": -1.5261643727620442,
+    "last_mse": 1.2235162456830342
+  }
+}

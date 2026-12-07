@@ -1,0 +1,83 @@
+{
+  "dataset": "exchange_rate",
+  "lookback": 336,
+  "horizon": 720,
+  "seed": 2021,
+  "gpu": 2,
+  "channels": 8,
+  "batch": 32,
+  "microbatch": 32,
+  "learning_rate": 0.0005,
+  "params": 2150,
+  "version": "v2_bridge",
+  "variant": "full",
+  "code_sha256": "b19322a6d3784df16905ecea85d0765a2c44180e114d371fab9bd849c3c6f555",
+  "checkpoint_sha256": "d6aaab796c996bdd642389d99bdc18dd9b5b4fa585f2c88cb6990f74792301f5",
+  "best_epoch": 1,
+  "train_seconds": 1.5779816070571542,
+  "train_peak_mib": 421.69580078125,
+  "physical_peak_mib": 1038,
+  "eval_peak_mib": 421.90673828125,
+  "inference_ms_per_microbatch": 1.3835093180338542,
+  "gpu_free_at_start_mib": 19760,
+  "MSE": 1.1077423609344255,
+  "MAE": 0.8513882280144396,
+  "windows": 41,
+  "first_mse": 0.10173779008228605,
+  "late_mse": 1.5225902708565318,
+  "diff_power_ratio": 0.038540623292550605,
+  "last_value_mse": 1.1442745865845099,
+  "spectral_high_error_fraction": 0.0019006622527704365,
+  "channel_mse": [
+    1.7245422138985684,
+    0.051399969554103225,
+    0.2607435437829755,
+    2.2648467041208473,
+    0.10605015894823544,
+    1.787167438224648,
+    1.8707909860516838,
+    0.7963978728943426
+  ],
+  "model_diagnostics": {
+    "gate": 0.8983380649147964,
+    "gate_second_moment": 0.807044604929482,
+    "J": 0.07991919175880711,
+    "J_second_moment": 0.34382212888903735,
+    "gate_J_cross_moment": 0.06889139670060902
+  },
+  "high_J_low": {
+    "n": 0,
+    "mse": null,
+    "first_mse": null,
+    "bias": null,
+    "last_mse": null
+  },
+  "high_J_high": {
+    "n": 2,
+    "mse": 1.1179598569869995,
+    "first_mse": 0.05170399323105812,
+    "bias": -0.8484395146369934,
+    "last_mse": 1.004033625125885
+  },
+  "volatility_low": {
+    "n": 0,
+    "mse": null,
+    "first_mse": null,
+    "bias": null,
+    "last_mse": null
+  },
+  "volatility_high": {
+    "n": 18,
+    "mse": 1.1056969165802002,
+    "first_mse": 0.11124353338446882,
+    "bias": -0.8266870809925927,
+    "last_mse": 1.2235162456830342
+  },
+  "training_engine": "cuda_graph",
+  "monitoring_mse": [
+    1.1072672605514526,
+    1.1549124717712402,
+    1.1804444789886475,
+    1.1922521591186523
+  ]
+}

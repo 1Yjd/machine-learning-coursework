@@ -1,0 +1,49 @@
+{
+  "seed": 2021,
+  "selection_split": "validation",
+  "candidates": [
+    {
+      "tag": "s11",
+      "freq": 0.01,
+      "diff": 0.01,
+      "ratio": 0.9957643598359176,
+      "matched_settings": 5
+    },
+    {
+      "tag": "s15",
+      "freq": 0.01,
+      "diff": 0.05,
+      "ratio": 1.0118423749980208,
+      "matched_settings": 5
+    }
+  ],
+  "selected": {
+    "tag": "s11",
+    "freq": 0.01,
+    "diff": 0.01,
+    "ratio": 0.9957643598359176,
+    "matched_settings": 5
+  },
+  "validation_sha256": {
+    "dlinear_s11/ettm2_192": "6bbfd4faebd321cb2e73b7f87c96c8213028e4e88db77caab780af65e087e258",
+    "dlinear_s11/exchange_rate_192": "49d49fc71946f99b20f905d1cb261095bc241606f9adcb52df77c47d3edb690f",
+    "dlinear_s11/ili_48": "cfb2efc10bcbcc1ae4b6320e2b8e63879036f9ffd6aefe422558873287ebb11d",
+    "dlinear_s11/etth2_96": "ab32cf605a3ee8215c3104e6696ffb8f74e2bcbdc516fa7e478d79833c8e89a2",
+    "dlinear_s11/weather_96": "59f8171a44345ff2d3b3bad8f61eae9843bc1428aeb94e716adb1c314b65e6c1",
+    "r3_s11/ettm2_192": "7098f826032be7060a5cccc54f04d8633f124e9fe3c598b7d1ddfacaee02f656",
+    "r3_s11/exchange_rate_192": "b6f17eefae0f20ca40db8ec86ca0f1fc59327a72508a00f221adad362a43f1d9",
+    "r3_s11/ili_48": "e36380631eb80aad07f346795d84d4408b39bb261fb6c4d34e966f666a9d4f91",
+    "r3_s11/etth2_96": "7fff03fd0abefc6940cfc8c58dba25f03fef9e190ea8585717cdfb61d9c07db8",
+    "r3_s11/weather_96": "272adb80de19c3d69c0a3609701cf16b6a9af116162d453c9c40f11cf0e5c418",
+    "dlinear_s15/ettm2_192": "1dfb71224111896a29e15458ddf36f68bd99eebd1316ffa5954e10e5680893fd",
+    "dlinear_s15/exchange_rate_192": "8f4cbb1310d48fc900359d0a50465d167478872dc7689cc9ab467904fe1c20d1",
+    "dlinear_s15/ili_48": "3e0dc41cf4c97b1e3c7276ba844877d2fc38e2554da9b822f04871668d19eaf5",
+    "dlinear_s15/etth2_96": "7d66a7129a362e814533c40de512adb9bc7543bcba0ddb1fb4c556b08d086493",
+    "dlinear_s15/weather_96": "84a9eb510158022b9484b91f0a07d783c27463e756c7a523400afc24f7130d51",
+    "r3_s15/ettm2_192": "ad2cd0b27212680deb5299f1a2d63d6579d11d36bee5a6a14937fa9dbd59eb47",
+    "r3_s15/exchange_rate_192": "2355820f2364d403e0c20a68de733898f49cdf6cfcb1d1ecf28d1ca26bf7bac0",
+    "r3_s15/ili_48": "34206395ab0aa7bbd2cd8fe039fba5f54a26fb8c48aa8e2836307a1126ba1f95",
+    "r3_s15/etth2_96": "bfd8291df9d806483bbd125c1d34fd9748fd72ac1355c0e1c9108fde47ca89e1",
+    "r3_s15/weather_96": "469450516725711d9f69a175b7967d8e89ed649bae282be8ff53ce037347efeb"
+  }
+}

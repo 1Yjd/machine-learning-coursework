@@ -1,0 +1,42 @@
+{
+  "label": "r3_s11",
+  "method": "r3",
+  "variant": "full",
+  "dataset": "ili",
+  "horizon": 48,
+  "lookback": 104,
+  "seed": 2021,
+  "channels": 7,
+  "batch": 32,
+  "microbatch": 32,
+  "params": 10358,
+  "trainable_params": 10358,
+  "anchor_sha256": null,
+  "code_sha256": "dc7de69297870a2f01eb386b19d63a728570fef77a15a2b3d24d90c61f8f9d77",
+  "checkpoint_sha256": "310cd837d9299532a51b42f0fb0e090fb107efb80d472851760168800cecc492",
+  "freq": 0.01,
+  "diff": 0.01,
+  "loss_scales": [
+    0.4427814483642578,
+    0.14115992188453674
+  ],
+  "monitoring_mse": [
+    0.2697625756263733,
+    0.20980027318000793,
+    0.22264260053634644,
+    0.2224310040473938,
+    0.21226690709590912
+  ],
+  "best_epoch": 2,
+  "train_seconds": 1.3078483040444553,
+  "train_peak_mib": 74.82421875,
+  "physical_peak_mib": 482,
+  "inference_ms_per_microbatch": 1.553749402364095,
+  "grad_objective": "cuda_graph",
+  "eval_peak_mib": 9.6650390625,
+  "gpu": 2,
+  "gpu_free_at_start_mib": 20504,
+  "MSE": 2.2644222595687573,
+  "MAE": 1.068246468693275,
+  "windows": 146
+}
