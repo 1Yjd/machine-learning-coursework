@@ -1,0 +1,44 @@
+{
+  "version": "final",
+  "temporal": {
+    "training_loss": "MSE",
+    "instance_anchor": "Last observed value with a learned shift toward the adaptive final smooth level",
+    "instance_scale": "Channel-window population standard deviation with 1e-5 added to the variance",
+    "causal_widths": [
+      5,
+      25,
+      97
+    ],
+    "scale_gate": "Channel-window softmax using the recent-to-full difference activity ratio and absolute recent level displacement",
+    "trend": "Trailing least-squares slopes with learned nonnegative amplitude and width-specific lead damping",
+    "own_channel_lags": "Dense residual history-to-lead linear map and a linear map of up to 32 smooth-trend knots",
+    "cross_channel_lags": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      13,
+      21,
+      34,
+      55,
+      89,
+      144,
+      233
+    ],
+    "cross_channel_rank_cap": 8,
+    "cross_channel_damping": "1 / sqrt(1 + lead / 97), with the first lead equal to 1"
+  },
+  "spectral": {
+    "source": "spectral.py",
+    "variant": "full",
+    "frozen": true,
+    "expected_checkpoint": "Packed spectral state in the model checkpoint",
+    "output": "Full-band phase-coherent forecast with level and local correction"
+  },
+  "aggregation": {
+    "default_forward": "Equal-weight temporal and spectral components for standalone use",
+    "benchmark": "Validation-calibrated convex mixture of DLinear, temporal, and spectral forecasts",
+    "fallback": "Use the original DLinear forecast exactly when the shared validation guard selects it"
+  }
+}

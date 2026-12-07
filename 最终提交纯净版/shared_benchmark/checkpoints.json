@@ -1,0 +1,1701 @@
+{
+  "coverage": {
+    "main": 36,
+    "representative": 24,
+    "seeds": [
+      2021,
+      2022,
+      2023
+    ]
+  },
+  "runs": {
+    "v0": {
+      "2021/electricity_192": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2021/electricity_192.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2021/electricity_192.pt",
+        "sha256": "b1b8e25b9a4ece49323885747e290fd9c0e326e9c8445e847bcfd5e7caf77459"
+      },
+      "2021/electricity_336": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2021/electricity_336.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2021/electricity_336.pt",
+        "sha256": "b259133a706fb70f73d32e2df92df8db85cacf38d9faa1175a7271b6b11b16d0"
+      },
+      "2021/electricity_720": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2021/electricity_720.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2021/electricity_720.pt",
+        "sha256": "056225bbcd7fc93939254f1decb49c374a841dede67bf8ceb2d330f9eda715e5"
+      },
+      "2021/electricity_96": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2021/electricity_96.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2021/electricity_96.pt",
+        "sha256": "e5668651924f2a09d6756a7afd3d13c4ee56cda80394759dd13ad6ae0b16a370"
+      },
+      "2021/etth1_192": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2021/etth1_192.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2021/etth1_192.pt",
+        "sha256": "da58487653a5a7c7d04e841d87295e5fae94c32a2e447db7210c4a136eb9d47b"
+      },
+      "2021/etth1_336": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2021/etth1_336.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2021/etth1_336.pt",
+        "sha256": "b9f001aaef4127b8e6aece461172f79682ecb7d563df1cfbe80b4c1fc2dd59c0"
+      },
+      "2021/etth1_720": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2021/etth1_720.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2021/etth1_720.pt",
+        "sha256": "25648d80da9c9141b293db93987fa167c8851e573ed558fb14453fec20b22f45"
+      },
+      "2021/etth1_96": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2021/etth1_96.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2021/etth1_96.pt",
+        "sha256": "978d6400766e672a1acbaedd0b71ea45b3048e851baf995499c38f8113d16523"
+      },
+      "2021/etth2_192": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2021/etth2_192.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2021/etth2_192.pt",
+        "sha256": "908ea2a256f3e5b97df98571f7de21886fec0403831025837895ac4a866ee65d"
+      },
+      "2021/etth2_336": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2021/etth2_336.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2021/etth2_336.pt",
+        "sha256": "8f50077ebae36ca0acf09664c4a9c1136dee15585e10b6b41ac043a6f674aeb6"
+      },
+      "2021/etth2_720": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2021/etth2_720.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2021/etth2_720.pt",
+        "sha256": "60251e02a5712e63f1a78fc192d5bfc8cfab667d744c9335c9f7ac52153b86b4"
+      },
+      "2021/etth2_96": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2021/etth2_96.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2021/etth2_96.pt",
+        "sha256": "fc0ddbd3e1dc8033fac82a400afaa42c41615423a2b2449d6d92ef718873fe48"
+      },
+      "2021/ettm1_192": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2021/ettm1_192.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2021/ettm1_192.pt",
+        "sha256": "11c47ea74399a24233c4625a45f888a8702f9904d285ce33a6fb5e5f23526394"
+      },
+      "2021/ettm1_336": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2021/ettm1_336.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2021/ettm1_336.pt",
+        "sha256": "cad6e761030d85efa716cde3a20df11eb9292dedb26487f8c917bd695d1af361"
+      },
+      "2021/ettm1_720": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2021/ettm1_720.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2021/ettm1_720.pt",
+        "sha256": "d6e2caaae7f0b34fc710781644908bed623c24738e2d42c3db3fa79b26763e7f"
+      },
+      "2021/ettm1_96": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2021/ettm1_96.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2021/ettm1_96.pt",
+        "sha256": "d0fbbf77e17f9cf4152783b9fa4da85ee131f05dc4b53b592a304046dc3e0a8e"
+      },
+      "2021/ettm2_192": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2021/ettm2_192.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2021/ettm2_192.pt",
+        "sha256": "572d3f9a6e57a6e81627c36fdc8abb2a02c681bba205272b3db2ee1fff625d40"
+      },
+      "2021/ettm2_336": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2021/ettm2_336.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2021/ettm2_336.pt",
+        "sha256": "75443a8a7b2c86c834d1c0cc5920da06d195a96da70eecf7a9eb1f08bdb75329"
+      },
+      "2021/ettm2_720": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2021/ettm2_720.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2021/ettm2_720.pt",
+        "sha256": "313207dad2f2d154a742342b1d396dc41fbe31030f21ac80fdc40d1b51a7a8dc"
+      },
+      "2021/ettm2_96": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2021/ettm2_96.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2021/ettm2_96.pt",
+        "sha256": "f3af6db6886225337602c5851ff88e889eab30dff0e6b15b490ff46260621cfd"
+      },
+      "2021/exchange_rate_192": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2021/exchange_rate_192.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2021/exchange_rate_192.pt",
+        "sha256": "b0cda66a217e452e8e579490440c506bdbf6b1c6ff7a967b94020657c36980c1"
+      },
+      "2021/exchange_rate_336": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2021/exchange_rate_336.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2021/exchange_rate_336.pt",
+        "sha256": "2903f2d89552996f642417b056f723aa0b3b32988d07b08bf204a13a97aa2aff"
+      },
+      "2021/exchange_rate_720": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2021/exchange_rate_720.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2021/exchange_rate_720.pt",
+        "sha256": "9719a9b79ad86b53b3e45bcd74a22b97cdd8b377a8004c68389b9b6a6822d751"
+      },
+      "2021/exchange_rate_96": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2021/exchange_rate_96.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2021/exchange_rate_96.pt",
+        "sha256": "9ccddf80982038922c56316587c0471ba0a9e14ee8dc5c54cd0665ab6a1627f2"
+      },
+      "2021/ili_24": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2021/ili_24.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2021/ili_24.pt",
+        "sha256": "a665cbe58d857ad56a0936f6e9b231127958a1102d23efdef99c001353ee87dc"
+      },
+      "2021/ili_36": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2021/ili_36.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2021/ili_36.pt",
+        "sha256": "841ba4d5b519b2ba8d3818070b6df8906d88e101896d725b21403be14502bd61"
+      },
+      "2021/ili_48": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2021/ili_48.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2021/ili_48.pt",
+        "sha256": "1a607fdc42d1f738650ae92442c9f6baa9150f4feee6af257157fb6e9b69c7ea"
+      },
+      "2021/ili_60": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2021/ili_60.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2021/ili_60.pt",
+        "sha256": "1195d2511a04fc14a55d7747f7f7b58a8692566e447b6caef9d251a7b3645697"
+      },
+      "2021/traffic_192": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2021/traffic_192.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2021/traffic_192.pt",
+        "sha256": "a4280d1d8bad46c8b08fd483b3cf7c49992d4a179a1ae3f15161291cce51db66"
+      },
+      "2021/traffic_336": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2021/traffic_336.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2021/traffic_336.pt",
+        "sha256": "173a386043ff6af7f9cb8aa50fac22a12064c1f1448e5ff4053ebf0d4230ef74"
+      },
+      "2021/traffic_720": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2021/traffic_720.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2021/traffic_720.pt",
+        "sha256": "314cdf524af56bbdf0e4f49b3fe55aa748baef7b418dca0c230c077e5572e782"
+      },
+      "2021/traffic_96": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2021/traffic_96.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2021/traffic_96.pt",
+        "sha256": "2ec54f8b309a23322f292ac19ba5c24c6d6219739c952a9a975c188487428df5"
+      },
+      "2021/weather_192": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2021/weather_192.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2021/weather_192.pt",
+        "sha256": "6bd98245371c2331856b1461e8ec783b2b02e0e3fc5e5717e059318f7dc58f7f"
+      },
+      "2021/weather_336": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2021/weather_336.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2021/weather_336.pt",
+        "sha256": "7ed4f4f28fa7d5a1925a07a0aececf3c220a3f55a4b7bfd7a8f46b58d597ba15"
+      },
+      "2021/weather_720": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2021/weather_720.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2021/weather_720.pt",
+        "sha256": "f96828fe4dbaa715bb9c3107bf157d3698521c0961c859e6278778000aca24a0"
+      },
+      "2021/weather_96": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2021/weather_96.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2021/weather_96.pt",
+        "sha256": "217086dd266ef65d9873e0c3c624714a028a3c5351e07e6aeb826510d6975939"
+      },
+      "2022/electricity_192": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2022/electricity_192.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2022/electricity_192.pt",
+        "sha256": "28669117ee0cf7e8caf688277653e8644915dd009bb337b2a1228ccd36366679"
+      },
+      "2022/electricity_336": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2022/electricity_336.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2022/electricity_336.pt",
+        "sha256": "a3ce4c1677e362d9b9fbccc589daa50613ca76c04ed90c2acc8e87db3aba5f4e"
+      },
+      "2022/electricity_720": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2022/electricity_720.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2022/electricity_720.pt",
+        "sha256": "269de40648ef3e168b11ebc952a480917c0f42c2a3331cf3ca964789009e71ec"
+      },
+      "2022/electricity_96": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2022/electricity_96.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2022/electricity_96.pt",
+        "sha256": "b60108e2df547da0595a651d454c04db752c4281b5aa678d0b4d9bd3acf8c5cb"
+      },
+      "2022/etth1_192": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2022/etth1_192.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2022/etth1_192.pt",
+        "sha256": "b22d8a6b7be0229cc1cbd7b8425b8dbde23b910cc1f92877c1f592de987a48dd"
+      },
+      "2022/etth1_336": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2022/etth1_336.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2022/etth1_336.pt",
+        "sha256": "b5b06b56eed6a9ae84ed8dea1f3166d2a930a6ad253b4d474c4310012d422510"
+      },
+      "2022/etth1_720": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2022/etth1_720.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2022/etth1_720.pt",
+        "sha256": "bb700da3e935d26ddcae2d0334f72bfed17ee2bf4ce313e993aa0e196f180641"
+      },
+      "2022/etth1_96": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2022/etth1_96.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2022/etth1_96.pt",
+        "sha256": "c6b47cde6934e919f8500bc984799127fca57ce6db4d27820df9d9f4213ba134"
+      },
+      "2022/etth2_192": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2022/etth2_192.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2022/etth2_192.pt",
+        "sha256": "7fe576134713d9f755c3d80d9ff6d1901d9048e9bb5e77ed23fd0553142350aa"
+      },
+      "2022/etth2_336": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2022/etth2_336.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2022/etth2_336.pt",
+        "sha256": "88ee542e6cd6a1307824167f1457905aa0690ff83e6cc1cca56eea992ddc624e"
+      },
+      "2022/etth2_720": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2022/etth2_720.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2022/etth2_720.pt",
+        "sha256": "6e62ffa53200f8cd509be6c86c1748b48b913f95651eb1313376c0ac180d4657"
+      },
+      "2022/etth2_96": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2022/etth2_96.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2022/etth2_96.pt",
+        "sha256": "730c7d2ff0e228ad96e661662ed6c218f321437efd467a4107dfbfd4d68027b7"
+      },
+      "2022/ettm2_192": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2022/ettm2_192.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2022/ettm2_192.pt",
+        "sha256": "b82c129c1edf5da444799c5f2fc75cfd4ff0ff104739794481eb6011e7d71965"
+      },
+      "2022/ettm2_336": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2022/ettm2_336.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2022/ettm2_336.pt",
+        "sha256": "3e1e9e911eb4a923bc0054ead143dbf37080566af6761f824cb42b36d87e87c4"
+      },
+      "2022/ettm2_720": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2022/ettm2_720.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2022/ettm2_720.pt",
+        "sha256": "e657e4e34ac90c423058def21cb691a61b995b1881caf80c4ea577d1827ab360"
+      },
+      "2022/ettm2_96": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2022/ettm2_96.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2022/ettm2_96.pt",
+        "sha256": "b4bc9676f5e0e5cd8397137090a3c152bd03feb9f1cc82d541b68f7eae0fdaac"
+      },
+      "2022/exchange_rate_192": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2022/exchange_rate_192.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2022/exchange_rate_192.pt",
+        "sha256": "bfafd18514aab161d6f92e2ce508543e61564e0f127b1e1ee46121f485874438"
+      },
+      "2022/exchange_rate_336": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2022/exchange_rate_336.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2022/exchange_rate_336.pt",
+        "sha256": "d7e147a3893e5210561aae557daf47ce3080cea3cc93ef73fd54239ff743f537"
+      },
+      "2022/exchange_rate_720": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2022/exchange_rate_720.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2022/exchange_rate_720.pt",
+        "sha256": "d6ad0110e8ac3b19889e333d01f6495d7bb5cd14ef4b66bb480a0670494ade04"
+      },
+      "2022/exchange_rate_96": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2022/exchange_rate_96.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2022/exchange_rate_96.pt",
+        "sha256": "30262b8c3d004eab65f7e3b5fb055d40d01ad9976183da286cce4456a2eac32c"
+      },
+      "2022/weather_192": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2022/weather_192.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2022/weather_192.pt",
+        "sha256": "8f2fd6950e25439a5c3d5ce81aee08a6ffa11cea6649cc2123b43482c7b0a742"
+      },
+      "2022/weather_336": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2022/weather_336.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2022/weather_336.pt",
+        "sha256": "fdbe53d61af7afc2931f1adf935f70f2fbbe56d93d4a31554f072125ceeaa3df"
+      },
+      "2022/weather_720": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2022/weather_720.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2022/weather_720.pt",
+        "sha256": "a6ee8b5d7525b6882087e8bcd774cc1608dc5e7d1cdb29597be3c880ce79a436"
+      },
+      "2022/weather_96": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2022/weather_96.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2022/weather_96.pt",
+        "sha256": "c2101839b01eb741d6bdb49be04a0d9f08de0cf0f8d674d294118bed3d6001df"
+      },
+      "2023/electricity_192": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2023/electricity_192.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2023/electricity_192.pt",
+        "sha256": "d5df8f79dfc8d3bddd5b81a39d86e01a5a2c7bcff525ecad28aea03574d406ba"
+      },
+      "2023/electricity_336": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2023/electricity_336.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2023/electricity_336.pt",
+        "sha256": "4c8cea4fa3ad2ec52fc5d2975d28ea5e7132459560ca9566c91916a97b9bd6be"
+      },
+      "2023/electricity_720": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2023/electricity_720.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2023/electricity_720.pt",
+        "sha256": "03976250310f566ec5e2166094305d3fe929ad34aa74b472e01e9716e6d2b667"
+      },
+      "2023/electricity_96": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2023/electricity_96.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2023/electricity_96.pt",
+        "sha256": "66b973bfb99873237200ac7ec70c5bb08f0a979a64b1bed9f5d70e176c17b5a7"
+      },
+      "2023/etth1_192": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2023/etth1_192.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2023/etth1_192.pt",
+        "sha256": "28d2f55969a774b5081df966329c4be29501cb31552b0b17833de0bb2649cc23"
+      },
+      "2023/etth1_336": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2023/etth1_336.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2023/etth1_336.pt",
+        "sha256": "9ac0eb0bb6590697c651d8770119016b97132902a159ffb2e566b125f628bc0b"
+      },
+      "2023/etth1_720": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2023/etth1_720.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2023/etth1_720.pt",
+        "sha256": "a06995a32555f24ea65bd25f5b015c1c21b243c52948b64aea4dba227badadf4"
+      },
+      "2023/etth1_96": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2023/etth1_96.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2023/etth1_96.pt",
+        "sha256": "57cc85f97fdf0e2cc7e85b0cf5b6d2c9975d3d970f8c05299cd9b38ca5d9c5c7"
+      },
+      "2023/etth2_192": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2023/etth2_192.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2023/etth2_192.pt",
+        "sha256": "3641d7e1caba53111f37db148b78bd37ccfb0bf908e416aea6ab830dc648b184"
+      },
+      "2023/etth2_336": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2023/etth2_336.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2023/etth2_336.pt",
+        "sha256": "9d528cc7f650b55040430ba57fe453a81942312a7338d6048c32b21b1ccf9531"
+      },
+      "2023/etth2_720": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2023/etth2_720.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2023/etth2_720.pt",
+        "sha256": "19451fdee8d9ae8d93d9e5824ed6f536ecfd4cdab7673d0553febdf106f6ecc5"
+      },
+      "2023/etth2_96": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2023/etth2_96.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2023/etth2_96.pt",
+        "sha256": "6b887084fd4667aaa600b2eb7337989ca11422913c56515c3bfdbbfffd65d227"
+      },
+      "2023/ettm2_192": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2023/ettm2_192.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2023/ettm2_192.pt",
+        "sha256": "5de8440bfb9a082f999ffe61665212e59db282c842e55f2cbf1fab9578669e37"
+      },
+      "2023/ettm2_336": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2023/ettm2_336.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2023/ettm2_336.pt",
+        "sha256": "0e619ecfcdc0628f8c6e21c86cb34589be4a43ba5404a12df3df5cf063582ec4"
+      },
+      "2023/ettm2_720": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2023/ettm2_720.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2023/ettm2_720.pt",
+        "sha256": "f09c69b066b6e6f129c41b6cee2b79aea31f437797a226837e800a1eb69e2b8e"
+      },
+      "2023/ettm2_96": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2023/ettm2_96.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2023/ettm2_96.pt",
+        "sha256": "5586404f6aa48cf60ca6b3b8dddf3c712ec7d9f707b41679da944a6fd48c7966"
+      },
+      "2023/exchange_rate_192": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2023/exchange_rate_192.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2023/exchange_rate_192.pt",
+        "sha256": "c09a5ac1f8270c6220308dfb684c1ac00f871f13cd4d5ae208be147e249687cb"
+      },
+      "2023/exchange_rate_336": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2023/exchange_rate_336.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2023/exchange_rate_336.pt",
+        "sha256": "02956e97a2884859b6986bc91d7691152036a237d137baef567fdbd59efad35e"
+      },
+      "2023/exchange_rate_720": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2023/exchange_rate_720.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2023/exchange_rate_720.pt",
+        "sha256": "1079d430aef7aeb6ebdd192c3eae51049ecf589e619d347237d8ad21a7863e16"
+      },
+      "2023/exchange_rate_96": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2023/exchange_rate_96.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2023/exchange_rate_96.pt",
+        "sha256": "fd58ba1b0f1755b846180ceab9483c21b83397c717bcfbdef67badda147dc638"
+      },
+      "2023/weather_192": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2023/weather_192.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2023/weather_192.pt",
+        "sha256": "cd8c1d320fbdd37eec027f64d979ec44e337de3bac57d1acfb8a671ea2d95ada"
+      },
+      "2023/weather_336": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2023/weather_336.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2023/weather_336.pt",
+        "sha256": "2764dfc3c638fa659218184a77427281b67020cd71cd2854978970604047be4d"
+      },
+      "2023/weather_720": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2023/weather_720.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2023/weather_720.pt",
+        "sha256": "9a7c46f84982fe9d8f312cd9712dc2045a1d8eee4fac54ca6e3e54fa24d0596f"
+      },
+      "2023/weather_96": {
+        "record": "shared_benchmark/v0_DLinear/records/seed2023/weather_96.json",
+        "weight": "shared_benchmark/v0_DLinear/weights/seed2023/weather_96.pt",
+        "sha256": "391d7bddf193db70652eb14a75b027dfcc08e96e44ee985af0b00fe4b979d1bd"
+      }
+    },
+    "1": {
+      "2021/electricity_192": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2021/electricity_192.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2021/electricity_192.pt",
+        "sha256": "2d6e27aa96caa112e1d479b72dd9c1c85cd7f6b316aaaeca6c2926abb96b94c6"
+      },
+      "2021/electricity_336": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2021/electricity_336.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2021/electricity_336.pt",
+        "sha256": "a15c49f1c37da4916a7b2d17f1ccc3efaf0ad5a4bf63653da40447bdae39fcf5"
+      },
+      "2021/electricity_720": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2021/electricity_720.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2021/electricity_720.pt",
+        "sha256": "2a7c6481cadaf46a2c87c6961c2ab59ed0ce4c36a43768a131bc386db60dd066"
+      },
+      "2021/electricity_96": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2021/electricity_96.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2021/electricity_96.pt",
+        "sha256": "e017916acac9ce23633d174530e26302b66fc60e5a66716e5b3afe833396dd75"
+      },
+      "2021/etth1_192": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2021/etth1_192.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2021/etth1_192.pt",
+        "sha256": "8ad8290847612e52f5816486d832379938d86a32c189a18393cab95bb8f07200"
+      },
+      "2021/etth1_336": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2021/etth1_336.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2021/etth1_336.pt",
+        "sha256": "daef86ce590c196a57288d0793967078262c042821c017036fd425adaab9e0bc"
+      },
+      "2021/etth1_720": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2021/etth1_720.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2021/etth1_720.pt",
+        "sha256": "df8a0046b9a6ac597370cff14f7e769582d3e70f4e733730f0b520284aa81014"
+      },
+      "2021/etth1_96": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2021/etth1_96.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2021/etth1_96.pt",
+        "sha256": "4c4591bf6593536911cfb4406425c3d66ad64fad7ba5b8ddf92f1bd0567f8c03"
+      },
+      "2021/etth2_192": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2021/etth2_192.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2021/etth2_192.pt",
+        "sha256": "dc08014a19fd4c778e4b320ec459b172c98d75681698f85c282f797ce067a39f"
+      },
+      "2021/etth2_336": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2021/etth2_336.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2021/etth2_336.pt",
+        "sha256": "65835155627a5db45c9faf6e656591c24feb62d3f151448c53a4c8fa83a65846"
+      },
+      "2021/etth2_720": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2021/etth2_720.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2021/etth2_720.pt",
+        "sha256": "9e40082e4060346f8c710a8cd13e40758008128a561e01a59ae282f72bbda235"
+      },
+      "2021/etth2_96": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2021/etth2_96.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2021/etth2_96.pt",
+        "sha256": "be7402ce62de46134b08cba453cdd833e6b9708884ff8f99c5a91b90786a4882"
+      },
+      "2021/ettm1_192": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2021/ettm1_192.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2021/ettm1_192.pt",
+        "sha256": "7dd1a7b916109f84a6f66eef390823f26bca585604efea6f58914b7746a47698"
+      },
+      "2021/ettm1_336": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2021/ettm1_336.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2021/ettm1_336.pt",
+        "sha256": "6ea2b247fde4e02c42b545716e4a8b84843f582efd101fa245264506fa8700b9"
+      },
+      "2021/ettm1_720": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2021/ettm1_720.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2021/ettm1_720.pt",
+        "sha256": "47f0e4dc361cb93ddb695f19b48d9304596e58b791aac7d6620da0468fec5700"
+      },
+      "2021/ettm1_96": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2021/ettm1_96.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2021/ettm1_96.pt",
+        "sha256": "723b1eb6f15dd0046c3a8bcf73cc332d0a06cf5b6f871576a1a521d9ffd6de19"
+      },
+      "2021/ettm2_192": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2021/ettm2_192.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2021/ettm2_192.pt",
+        "sha256": "b67310df04200cf7a21978d3e64034d5f955c6147e8a5e24896dff57fca713cf"
+      },
+      "2021/ettm2_336": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2021/ettm2_336.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2021/ettm2_336.pt",
+        "sha256": "d33082f6f89ffdd70f3b8ca9bf75f1e95d53a6d5db4c7ab5680eb392a99852f9"
+      },
+      "2021/ettm2_720": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2021/ettm2_720.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2021/ettm2_720.pt",
+        "sha256": "95b48d1ecd585100c59701d7373300b170ba88059d3475f8e662e3c8e0dfeebf"
+      },
+      "2021/ettm2_96": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2021/ettm2_96.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2021/ettm2_96.pt",
+        "sha256": "2ac7b73699ac7bb270bd287807f628c7e7b5934116f62912c172e2f6902940b4"
+      },
+      "2021/exchange_rate_192": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2021/exchange_rate_192.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2021/exchange_rate_192.pt",
+        "sha256": "dc536be49b2820a5161ce0d57a2a0ee487597f7242a1dec5dda898b3e815409e"
+      },
+      "2021/exchange_rate_336": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2021/exchange_rate_336.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2021/exchange_rate_336.pt",
+        "sha256": "82628a6440deb8cb0f8df8e48372dcea350fe28ba244030e42e26fa2d5af2fb1"
+      },
+      "2021/exchange_rate_720": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2021/exchange_rate_720.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2021/exchange_rate_720.pt",
+        "sha256": "35bd5bab98e06eaa83a106e317d3d122a6d89e7b3f9d74d47b2efd69f1d27a91"
+      },
+      "2021/exchange_rate_96": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2021/exchange_rate_96.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2021/exchange_rate_96.pt",
+        "sha256": "c54800dc533f7b9667488c0220298cf33fc06cb69fd00d7db452fadef3aca4a1"
+      },
+      "2021/ili_24": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2021/ili_24.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2021/ili_24.pt",
+        "sha256": "2b7eee5c510c343fd444b37be152bae084a4d5bbd4c5d15d80dd5c2716ead78b"
+      },
+      "2021/ili_36": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2021/ili_36.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2021/ili_36.pt",
+        "sha256": "f09a111b67f83497a0809fe12188caba618b739f06e35305a0a4c6df981267a2"
+      },
+      "2021/ili_48": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2021/ili_48.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2021/ili_48.pt",
+        "sha256": "5da9e7fe6c84875f0ef96a233ceb6145c1520d87775b3e76147773f4dd6f3289"
+      },
+      "2021/ili_60": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2021/ili_60.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2021/ili_60.pt",
+        "sha256": "8526b1db5a1885d7ccdda92540646ade82eb3641912aeb4bd18249620f13a7fb"
+      },
+      "2021/traffic_192": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2021/traffic_192.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2021/traffic_192.pt",
+        "sha256": "e041ae4ec570bd0071c61c7ef97a65906a8a14c467b850f8bb9752e0bc01dbd8"
+      },
+      "2021/traffic_336": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2021/traffic_336.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2021/traffic_336.pt",
+        "sha256": "827c4bba67802662e0e524d7ce472f44ae6a6c56513bb3660fca6f560e1a6689"
+      },
+      "2021/traffic_720": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2021/traffic_720.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2021/traffic_720.pt",
+        "sha256": "a33d76d7369357feca34cc598e8bfb13f5e263827a9fbf0ddbe2630f53997d2e"
+      },
+      "2021/traffic_96": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2021/traffic_96.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2021/traffic_96.pt",
+        "sha256": "824f79386b675a75fc3e0b21177efd17cb8682ac6dd7c67e41027ef8fa0b55e8"
+      },
+      "2021/weather_192": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2021/weather_192.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2021/weather_192.pt",
+        "sha256": "82d50a1a810b56857a05505ddc1eb07b5fb396449049968d7cb4bacb29002e2f"
+      },
+      "2021/weather_336": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2021/weather_336.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2021/weather_336.pt",
+        "sha256": "8598ef76552265e81310bd900f8cdbf39309118366bd7aa24da7ba051b38d308"
+      },
+      "2021/weather_720": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2021/weather_720.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2021/weather_720.pt",
+        "sha256": "ce5b95251506b526dfef3d79a991b5a5c15e8d0f1579a344e06da93b805d3a40"
+      },
+      "2021/weather_96": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2021/weather_96.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2021/weather_96.pt",
+        "sha256": "77cac4a98fa506eab4ce62e6a09ef884cd352a536f884a4a95352c5a8363e39c"
+      },
+      "2022/electricity_192": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2022/electricity_192.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2022/electricity_192.pt",
+        "sha256": "757c3c6f5092a2faae654c445dbb8a99a7a8965d40c65c8fa9f0e8e1e0ccdad4"
+      },
+      "2022/electricity_336": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2022/electricity_336.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2022/electricity_336.pt",
+        "sha256": "4b1d4310edb0ac1ac7df4f9e1ce092550f1073796c6cd2f8dcb68b2d4b4df905"
+      },
+      "2022/electricity_720": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2022/electricity_720.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2022/electricity_720.pt",
+        "sha256": "1aff3aefc66b3fb2624f2f10defd21dd1a62239757ecf2000766348e3d315574"
+      },
+      "2022/electricity_96": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2022/electricity_96.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2022/electricity_96.pt",
+        "sha256": "a6b1156b6c89611c1bee3a75e6850a5fe3e7a381d260f3595c9d01179938e8f7"
+      },
+      "2022/etth1_192": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2022/etth1_192.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2022/etth1_192.pt",
+        "sha256": "6fe538f7e96ba611690f47d47f418c9da2218703a7fedf203de17a99bfb68285"
+      },
+      "2022/etth1_336": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2022/etth1_336.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2022/etth1_336.pt",
+        "sha256": "7e41967855ed4f98c4fe8404a25839b4b806439b7631e44fced96bfdcb28770d"
+      },
+      "2022/etth1_720": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2022/etth1_720.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2022/etth1_720.pt",
+        "sha256": "d7b5146b20d191a11ebc456e3dde2f3f7e1563d46ea3e6d4c4801db617e7bb17"
+      },
+      "2022/etth1_96": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2022/etth1_96.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2022/etth1_96.pt",
+        "sha256": "b7b4936c774dfbadf7973c522e312748481cdb3eec02a1d833291fc44d0bc19a"
+      },
+      "2022/etth2_192": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2022/etth2_192.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2022/etth2_192.pt",
+        "sha256": "de285d6877f5a4b2c7c61c05d139059dffde5fe2cd40759582be6a05528c01c3"
+      },
+      "2022/etth2_336": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2022/etth2_336.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2022/etth2_336.pt",
+        "sha256": "a0e8878743c61775a39813ef1778e972608127058c947cd8748099546cf5cfda"
+      },
+      "2022/etth2_720": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2022/etth2_720.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2022/etth2_720.pt",
+        "sha256": "4142186748b58b586c79c736dacab8fd7e07dc66ed738372b2e79e8575dfcfbe"
+      },
+      "2022/etth2_96": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2022/etth2_96.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2022/etth2_96.pt",
+        "sha256": "d51406fddcdf261812be4703544caa02169e0069ceca049c3b199a0b714a79e1"
+      },
+      "2022/ettm2_192": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2022/ettm2_192.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2022/ettm2_192.pt",
+        "sha256": "9a76e08cca70d756fd1a13728121b68665b775e09f70ba72e83bda78e0c1ff72"
+      },
+      "2022/ettm2_336": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2022/ettm2_336.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2022/ettm2_336.pt",
+        "sha256": "f68469eeda4997d523199f657ad0fe0faa4aa049cc675194800449ad6ebdf28e"
+      },
+      "2022/ettm2_720": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2022/ettm2_720.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2022/ettm2_720.pt",
+        "sha256": "5deea373123904a1dcfa3fe16ebd6ae34f87ae98d7a66ecd93fdeefc4e649721"
+      },
+      "2022/ettm2_96": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2022/ettm2_96.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2022/ettm2_96.pt",
+        "sha256": "191f60019161b982152b1e176989f14580b35b4c9b9a040cb7ddb166bb7545ad"
+      },
+      "2022/exchange_rate_192": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2022/exchange_rate_192.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2022/exchange_rate_192.pt",
+        "sha256": "668cd6b5ec4f149be77834347f283e22964ddaed88752e5e965226c894706a84"
+      },
+      "2022/exchange_rate_336": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2022/exchange_rate_336.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2022/exchange_rate_336.pt",
+        "sha256": "9f8fa87a09e0c44c9c4f832c300c221c21125f8acae7a38b66810d438059c450"
+      },
+      "2022/exchange_rate_720": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2022/exchange_rate_720.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2022/exchange_rate_720.pt",
+        "sha256": "43ddf7ff72ad0aa823bcc4efe082bd2b3774982726954def7b2ba27acabf4155"
+      },
+      "2022/exchange_rate_96": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2022/exchange_rate_96.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2022/exchange_rate_96.pt",
+        "sha256": "56fd20a817ab2c2059efdc8f4857edecbe5f9d3ffd86787521e0261ac1e62ac8"
+      },
+      "2022/weather_192": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2022/weather_192.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2022/weather_192.pt",
+        "sha256": "9de65ed68f758f6af48caeb5596f9e68d54dd7a8543f147e7bd2fea28ab1ffcc"
+      },
+      "2022/weather_336": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2022/weather_336.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2022/weather_336.pt",
+        "sha256": "adc7b09b4377890e44cd9b4a69b884f329431ed4ae3c73e537180b2878da023a"
+      },
+      "2022/weather_720": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2022/weather_720.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2022/weather_720.pt",
+        "sha256": "f27b13ed144deaa7b7551c4e74f92b0286f874e916e0e33f37195c63f545a17a"
+      },
+      "2022/weather_96": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2022/weather_96.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2022/weather_96.pt",
+        "sha256": "21f3059394f71b14bbc8519e40aec0037a6a9f00aa188ca2fa08ac8f960dd52b"
+      },
+      "2023/electricity_192": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2023/electricity_192.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2023/electricity_192.pt",
+        "sha256": "7aa80c478ceeced71dcd6e4c38e9846904d90f4934bc5b11cd427bcb32ea334c"
+      },
+      "2023/electricity_336": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2023/electricity_336.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2023/electricity_336.pt",
+        "sha256": "658c289027df804bac055955a41d6d46a5dee192d1923276b96ee1a5ebd122b0"
+      },
+      "2023/electricity_720": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2023/electricity_720.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2023/electricity_720.pt",
+        "sha256": "b1bc2ce31fffc84be169bbce3397826800439deb3ead9fbd1b3a5261630fdd5f"
+      },
+      "2023/electricity_96": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2023/electricity_96.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2023/electricity_96.pt",
+        "sha256": "af7450fa406ce90f2b689b036af0354be443c8192a7c41df2fc57f087ab32869"
+      },
+      "2023/etth1_192": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2023/etth1_192.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2023/etth1_192.pt",
+        "sha256": "956cf131adb6f17a1dbee25c53e7d9b3af52ac67ddbeab8edb669037f034f0fa"
+      },
+      "2023/etth1_336": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2023/etth1_336.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2023/etth1_336.pt",
+        "sha256": "82e66a38801529f1dbd86c46ed7cbd005491cb1bfa306c751ed24ba79dae6549"
+      },
+      "2023/etth1_720": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2023/etth1_720.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2023/etth1_720.pt",
+        "sha256": "faa07e2a42c7d78e878230994db1964dcaaa72bc05e9949eeaa02a12cf18e04d"
+      },
+      "2023/etth1_96": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2023/etth1_96.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2023/etth1_96.pt",
+        "sha256": "4045cac3922532e41b52b87e07ce35ff40548ee3b7a05faba7a1e65a4cd84b08"
+      },
+      "2023/etth2_192": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2023/etth2_192.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2023/etth2_192.pt",
+        "sha256": "c0ae8437c7daf59a8b2e946913157a8c812444643a57fb6b0a0c4fb3747d9d36"
+      },
+      "2023/etth2_336": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2023/etth2_336.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2023/etth2_336.pt",
+        "sha256": "2e7b7e061d9dd4d8ac9be31de6704c4d8fabac73ca6c931c7566cf0e47fcb375"
+      },
+      "2023/etth2_720": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2023/etth2_720.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2023/etth2_720.pt",
+        "sha256": "215a81089fa320978d73590eca4cb8cce4f9d14a892e05a338aab56892800aad"
+      },
+      "2023/etth2_96": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2023/etth2_96.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2023/etth2_96.pt",
+        "sha256": "4c6c29dcafd18800b0775db586c18dc36da827ac8665fdecaa3e10ac1d8f0593"
+      },
+      "2023/ettm2_192": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2023/ettm2_192.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2023/ettm2_192.pt",
+        "sha256": "7441a0d678a548351a5c91b6afa19a9f876a4adc914eb351c15193c5488616f6"
+      },
+      "2023/ettm2_336": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2023/ettm2_336.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2023/ettm2_336.pt",
+        "sha256": "5e57bd617d62a4c871e15e3b928b7f5430bb67e99f7261cb9cbc4e4533ec85c2"
+      },
+      "2023/ettm2_720": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2023/ettm2_720.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2023/ettm2_720.pt",
+        "sha256": "2c2cfeebc308283bf6a08c65b4afb5bab00008ff0786cf96060384f7e6c09f2e"
+      },
+      "2023/ettm2_96": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2023/ettm2_96.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2023/ettm2_96.pt",
+        "sha256": "84acd8ce15197c8d34618ce3bb7f7b9232b56631cb1df96c5da22aa0a0746dca"
+      },
+      "2023/exchange_rate_192": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2023/exchange_rate_192.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2023/exchange_rate_192.pt",
+        "sha256": "a03de8928e5fa69c92d77aab1600b34fadc5ed2865398cdccb6ee2f74b85be65"
+      },
+      "2023/exchange_rate_336": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2023/exchange_rate_336.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2023/exchange_rate_336.pt",
+        "sha256": "ba2b5648af296ecdbea1eb918133e4d54083e0a4b9ddad2cc1a7a7b067058e72"
+      },
+      "2023/exchange_rate_720": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2023/exchange_rate_720.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2023/exchange_rate_720.pt",
+        "sha256": "aea96e840a259e3fe9c76f350ab2fdc59b63bd47d291d295d6bb22df79ac7248"
+      },
+      "2023/exchange_rate_96": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2023/exchange_rate_96.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2023/exchange_rate_96.pt",
+        "sha256": "b4d8a27126ba124063c2e4c47bb6b7e75fa60d157df4ed2b19d96b22feb0f525"
+      },
+      "2023/weather_192": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2023/weather_192.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2023/weather_192.pt",
+        "sha256": "4d8cb399f23f9054b7fa37e91c1ea6e02fbb6e94be8373eda559501100514b10"
+      },
+      "2023/weather_336": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2023/weather_336.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2023/weather_336.pt",
+        "sha256": "8cc2b5b9a2b920ca98fc9acdb37a311312c93203c897971a02fdcdab544f75d3"
+      },
+      "2023/weather_720": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2023/weather_720.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2023/weather_720.pt",
+        "sha256": "888266b5ff7cf916142dd18af6ce4b3bfbfd5fab2a5fb0875c9600c770bd5a8f"
+      },
+      "2023/weather_96": {
+        "record": "01_路线一_频域感知与自适应多尺度分解/results/records/seed2023/weather_96.json",
+        "weight": "01_路线一_频域感知与自适应多尺度分解/results/weights/seed2023/weather_96.pt",
+        "sha256": "b6656d7ddf6c327f4ee168d82ef1606bc7376009d5fa0a1f7a695820abb2c47a"
+      }
+    },
+    "2": {
+      "2021/electricity_192": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2021/electricity_192.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2021/electricity_192.pt",
+        "sha256": "16505f0033db740fb1ff4ac812c4c1d4098878dbea66bf8a1f4b30121c3c7469"
+      },
+      "2021/electricity_336": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2021/electricity_336.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2021/electricity_336.pt",
+        "sha256": "2d5044ddadb8fdaf14a59d3bf983591338b2838201851b4a5f293ef133e980db"
+      },
+      "2021/electricity_720": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2021/electricity_720.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2021/electricity_720.pt",
+        "sha256": "8921a6e853fb0298ec3f4ee636bc5a994e2cb6167bafc288822ea1464539ba12"
+      },
+      "2021/electricity_96": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2021/electricity_96.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2021/electricity_96.pt",
+        "sha256": "8ba6b4133acef5bb4a83309b328b50c040d2bdcbf52e916f89ecdca7276ad9e1"
+      },
+      "2021/etth1_192": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2021/etth1_192.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2021/etth1_192.pt",
+        "sha256": "dc27fda40d9e306d77e5639c46f0a04ab5d2d14979865904dc11844948f2bb78"
+      },
+      "2021/etth1_336": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2021/etth1_336.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2021/etth1_336.pt",
+        "sha256": "53ede58b34ad068586c8a6b8b67ae1dd6db6564980f1dac96e14da186b989f08"
+      },
+      "2021/etth1_720": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2021/etth1_720.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2021/etth1_720.pt",
+        "sha256": "267962e2b14bfcbf0d3abb120c985bdc82846d8459bac963cf08409337537509"
+      },
+      "2021/etth1_96": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2021/etth1_96.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2021/etth1_96.pt",
+        "sha256": "9e07398b8b0067d849641536bf43b103d12183678defb6eb02b1c4ecd3d65ab5"
+      },
+      "2021/etth2_192": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2021/etth2_192.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2021/etth2_192.pt",
+        "sha256": "4ae4c781431676ed86616612cb13a2cc9ee37f96f2167b53046c80a36dec985f"
+      },
+      "2021/etth2_336": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2021/etth2_336.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2021/etth2_336.pt",
+        "sha256": "451d1e4bd1b6afc516feb351f212bfd71894e25250bf67624752c85ac47146e9"
+      },
+      "2021/etth2_720": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2021/etth2_720.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2021/etth2_720.pt",
+        "sha256": "55b2a13094cf4de96e2198efd5d330dee8f63537820d9e55a5f8ec9db0c05f39"
+      },
+      "2021/etth2_96": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2021/etth2_96.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2021/etth2_96.pt",
+        "sha256": "937bda51b3e3a5b0db04c65eb9a2c02adf2eb7d37311c1f8f730cb4b3d7b6a9e"
+      },
+      "2021/ettm1_192": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2021/ettm1_192.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2021/ettm1_192.pt",
+        "sha256": "a2c07dfcb981e756ddfc9bf035aefcea48fee4ac5dbf096dda12db3e780eedaa"
+      },
+      "2021/ettm1_336": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2021/ettm1_336.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2021/ettm1_336.pt",
+        "sha256": "abe43ddbb57dfce1772b4745e311a5c6cd4171cd42d7da252120f15d8766722b"
+      },
+      "2021/ettm1_720": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2021/ettm1_720.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2021/ettm1_720.pt",
+        "sha256": "5edc2677a5a64db07bcaee1740efc8466c8cd699d0ba6f184dcdce8dd512cc6c"
+      },
+      "2021/ettm1_96": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2021/ettm1_96.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2021/ettm1_96.pt",
+        "sha256": "84193a3e4aaef0f203588f0a8ca2503d7ea6d1732a990e435d2f79ef784c804d"
+      },
+      "2021/ettm2_192": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2021/ettm2_192.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2021/ettm2_192.pt",
+        "sha256": "38e4508da7e9edfe1b70bea938586a10aa0ffb556e32dddc8989dd782a51dd9e"
+      },
+      "2021/ettm2_336": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2021/ettm2_336.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2021/ettm2_336.pt",
+        "sha256": "eb956fec2fa1544d35a0e8013aeddbfe27f999a5912eda925293f4ecfa1be93d"
+      },
+      "2021/ettm2_720": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2021/ettm2_720.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2021/ettm2_720.pt",
+        "sha256": "6d7daf4b4a55851caade559da1685cc13d5c807981e1bcbeb2f2b7cd9eef6fbc"
+      },
+      "2021/ettm2_96": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2021/ettm2_96.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2021/ettm2_96.pt",
+        "sha256": "e63c812b8b1d42dac17f0e81bbd1e9a52bc51eaeded6c47ccdd8c0892963e6fb"
+      },
+      "2021/exchange_rate_192": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2021/exchange_rate_192.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2021/exchange_rate_192.pt",
+        "sha256": "fb4908d4e09cc5518e37b935acaf37edbc0c2fbe8eb7f51f4a6d8c87d29a754e"
+      },
+      "2021/exchange_rate_336": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2021/exchange_rate_336.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2021/exchange_rate_336.pt",
+        "sha256": "d3045cf7470c1e94f754f2c77ca664fe6f89222a057d07dda7a027d43f547b36"
+      },
+      "2021/exchange_rate_720": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2021/exchange_rate_720.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2021/exchange_rate_720.pt",
+        "sha256": "e47ec624766a0379153a21a0853a526286f4534f38ffea1fdc1711d0627d681c"
+      },
+      "2021/exchange_rate_96": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2021/exchange_rate_96.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2021/exchange_rate_96.pt",
+        "sha256": "196da7420c0e87ea0b80526d6cf00c37f4da7d29306ef4a3ff5fbb21676faa5d"
+      },
+      "2021/ili_24": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2021/ili_24.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2021/ili_24.pt",
+        "sha256": "5a0677c160f948754875f68229d93c96563423d8a5d6a5af578e342819c2b42e"
+      },
+      "2021/ili_36": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2021/ili_36.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2021/ili_36.pt",
+        "sha256": "fac992ad473a25c72fd7eb6f11fab82cd72e1037395ec3cde193b74704c511e8"
+      },
+      "2021/ili_48": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2021/ili_48.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2021/ili_48.pt",
+        "sha256": "96baba0169fb6cc0bef7d19cde327c93f05de0c1014a7e0aac9358e02788c718"
+      },
+      "2021/ili_60": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2021/ili_60.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2021/ili_60.pt",
+        "sha256": "1d7daae1bfcf2de45ce643365fd73f668e05b731a7436c873453150dd3a7b398"
+      },
+      "2021/traffic_192": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2021/traffic_192.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2021/traffic_192.pt",
+        "sha256": "12fda4e0ea6655809c75cd9cb361cd83b562a46255eed66edff5e5dcb5394456"
+      },
+      "2021/traffic_336": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2021/traffic_336.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2021/traffic_336.pt",
+        "sha256": "f7e39cb7ad781c3db95210c1152cdaff2795f3c25a7af4e8dfecf1212ea0c522"
+      },
+      "2021/traffic_720": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2021/traffic_720.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2021/traffic_720.pt",
+        "sha256": "8df6d27778a70e3b61827b67eee966f67b54a8c7b060189c7f8c57a4767d82ad"
+      },
+      "2021/traffic_96": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2021/traffic_96.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2021/traffic_96.pt",
+        "sha256": "29ff05edecbfcfa6e3e082d2579d8fdbd6f266e81bd5c28108739222d115d6f8"
+      },
+      "2021/weather_192": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2021/weather_192.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2021/weather_192.pt",
+        "sha256": "dccbbf91ece2999cba49a0659bd9ea74952acd8ffb317b87ece71a1d9eb3b5b1"
+      },
+      "2021/weather_336": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2021/weather_336.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2021/weather_336.pt",
+        "sha256": "e95c80bd8c489b41018d77a1efea2c8a8142e69fc03d85876cb0f8cc5c9a81a4"
+      },
+      "2021/weather_720": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2021/weather_720.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2021/weather_720.pt",
+        "sha256": "a75de84b11814c679f5b563b4ec9c044ecdd689cf17f398f5419ecaf289eff4b"
+      },
+      "2021/weather_96": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2021/weather_96.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2021/weather_96.pt",
+        "sha256": "26e7c327e55da258135d562c4007a2b2abd2c4cc259e4382d75747f6b7be3e7b"
+      },
+      "2022/electricity_192": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2022/electricity_192.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2022/electricity_192.pt",
+        "sha256": "4d9e4e541e94d39eb19ba864477cc6cfed1f06ddd1b828386df2408d3be0228b"
+      },
+      "2022/electricity_336": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2022/electricity_336.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2022/electricity_336.pt",
+        "sha256": "f5e3ec995663b52e0c7650e335930004db51a84fd1130a6053aec99885ff982f"
+      },
+      "2022/electricity_720": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2022/electricity_720.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2022/electricity_720.pt",
+        "sha256": "34ba1407439bdd4aed9228c232088fbf00ccb2b5b706354838cd00e0796f1cbd"
+      },
+      "2022/electricity_96": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2022/electricity_96.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2022/electricity_96.pt",
+        "sha256": "4a8a8c0b665a841d072c923dba3d0fa863f633b7a37ab6c12dc376668e3df1fe"
+      },
+      "2022/etth1_192": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2022/etth1_192.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2022/etth1_192.pt",
+        "sha256": "e89bbf5109560eee261072895065bad80f803c02a6cc9d53fb48718c398ddd5f"
+      },
+      "2022/etth1_336": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2022/etth1_336.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2022/etth1_336.pt",
+        "sha256": "54ced5a3ef41386af5e1701a6911f3bd31680475583a3406bd8f9b7a55226304"
+      },
+      "2022/etth1_720": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2022/etth1_720.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2022/etth1_720.pt",
+        "sha256": "e0c3d6b24d252f64150f0b99813dcf98e239d8c705adb7336d6aa840e62ddf5b"
+      },
+      "2022/etth1_96": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2022/etth1_96.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2022/etth1_96.pt",
+        "sha256": "26e4deb5b6e854e83f72fca3327b7dd62e1ffb87a05d8f08d36b731e0beb14ee"
+      },
+      "2022/etth2_192": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2022/etth2_192.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2022/etth2_192.pt",
+        "sha256": "318e2e7788b9e8e0b1183bdffc56c2de2ca7b1eddc197467a4e8b0becaf6951e"
+      },
+      "2022/etth2_336": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2022/etth2_336.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2022/etth2_336.pt",
+        "sha256": "b7472ea6ad483e8a83b1c6323196064892a7eb7e92e724f00e8750eafc8fd6b8"
+      },
+      "2022/etth2_720": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2022/etth2_720.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2022/etth2_720.pt",
+        "sha256": "486e383836ad81436c73aee016870f2166f8073f53e7e199026d42eb415ad7b9"
+      },
+      "2022/etth2_96": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2022/etth2_96.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2022/etth2_96.pt",
+        "sha256": "dd821828dba04fb9f7c0f6e3d05598750204d652f47dadc5ae7b2c65e6157663"
+      },
+      "2022/ettm2_192": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2022/ettm2_192.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2022/ettm2_192.pt",
+        "sha256": "601a1e0bb04d3abb9a1d837c3ed081164aad35608a220d9c27bca758d0f42ee6"
+      },
+      "2022/ettm2_336": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2022/ettm2_336.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2022/ettm2_336.pt",
+        "sha256": "b203a97eb254edd439bfa280572cfe4fbb0fbd965a71fe6b1e0bfb06087f0472"
+      },
+      "2022/ettm2_720": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2022/ettm2_720.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2022/ettm2_720.pt",
+        "sha256": "d4a475d1d5fa40bfc5e00cc991ddb96dc884deb1d41aa903891674055412af98"
+      },
+      "2022/ettm2_96": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2022/ettm2_96.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2022/ettm2_96.pt",
+        "sha256": "7e52fc7873b526078e7bbddc6c84f7dd006cd4deda431585b76598c3be9edee9"
+      },
+      "2022/exchange_rate_192": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2022/exchange_rate_192.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2022/exchange_rate_192.pt",
+        "sha256": "ac21dd6a67e51b4f40c1441fa74649065f27a23e7b6fca3c23d13ee31c58f073"
+      },
+      "2022/exchange_rate_336": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2022/exchange_rate_336.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2022/exchange_rate_336.pt",
+        "sha256": "0c5d6a265177e80b8237c64d94613c77ee24dc4b5c1efeae9045411fc87fd469"
+      },
+      "2022/exchange_rate_720": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2022/exchange_rate_720.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2022/exchange_rate_720.pt",
+        "sha256": "3c53cfc83e0432aca5462109eb684ca414556b0a8f270fb6034acaf685d57c3c"
+      },
+      "2022/exchange_rate_96": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2022/exchange_rate_96.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2022/exchange_rate_96.pt",
+        "sha256": "14e833fb2a5375cb4dc7f90902d9db608f685dd0135ebe1d34c7afe09cd58412"
+      },
+      "2022/weather_192": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2022/weather_192.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2022/weather_192.pt",
+        "sha256": "84769515c90e59fa6e9d319174ae6e00d3c0229aebdc4c214c6f10df47dbc81a"
+      },
+      "2022/weather_336": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2022/weather_336.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2022/weather_336.pt",
+        "sha256": "edb8099dc84cad0b9fcd91f601d8d65c2c73f4388cceca5fa82d559a1835c7c0"
+      },
+      "2022/weather_720": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2022/weather_720.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2022/weather_720.pt",
+        "sha256": "c4f8a55d25b921a8aeba7d0e26cffed15e8ffaaf740cba341f438b1cc8aeb6a5"
+      },
+      "2022/weather_96": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2022/weather_96.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2022/weather_96.pt",
+        "sha256": "e210370070bfddc345279138bf15f203262ce45010c1f8499eb4fb98704a74fa"
+      },
+      "2023/electricity_192": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2023/electricity_192.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2023/electricity_192.pt",
+        "sha256": "052f3e61a45e725c749cfe1f237a5e749c9129fb82499155ad0c1cca76d02754"
+      },
+      "2023/electricity_336": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2023/electricity_336.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2023/electricity_336.pt",
+        "sha256": "eaa8bbb942e1f70e40a1b15d00cfde37c565cc5f9bea8dcb5ccac41a865e4977"
+      },
+      "2023/electricity_720": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2023/electricity_720.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2023/electricity_720.pt",
+        "sha256": "50bf7a9021e33b22bf63890db3a581c7457b79160dbe476d71020ecfd2fdffe2"
+      },
+      "2023/electricity_96": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2023/electricity_96.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2023/electricity_96.pt",
+        "sha256": "69eb70fa911833fba0eb5dbf029e6997c5d0f15dabcb6733c4eb18470f7dc405"
+      },
+      "2023/etth1_192": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2023/etth1_192.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2023/etth1_192.pt",
+        "sha256": "d47c879bd9cbf23e1914e8562e9d72f2bc3fd617e754afe2ec5f506f19b980b5"
+      },
+      "2023/etth1_336": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2023/etth1_336.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2023/etth1_336.pt",
+        "sha256": "a57e6b88f4a27527cc8c3941914ff7889011996132fa4a57196da688e66f388d"
+      },
+      "2023/etth1_720": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2023/etth1_720.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2023/etth1_720.pt",
+        "sha256": "3d106365b6653fcf179a8598539def86818d18e0086e3a469c53dc6b98cd5a2e"
+      },
+      "2023/etth1_96": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2023/etth1_96.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2023/etth1_96.pt",
+        "sha256": "7258fae31336291bea240e9f0d8dd4abb91ce40591ee6f8d26ab8b6d95a4c6d3"
+      },
+      "2023/etth2_192": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2023/etth2_192.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2023/etth2_192.pt",
+        "sha256": "9fdddff92019f5ae087e7ab3ba8c9c5119c6a8992f4a964f4c2a3352b17768c4"
+      },
+      "2023/etth2_336": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2023/etth2_336.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2023/etth2_336.pt",
+        "sha256": "7e5b4d4cefe19f9251f57e11ba143fcd9020b1b0dacfa532175f072502a6b9c0"
+      },
+      "2023/etth2_720": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2023/etth2_720.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2023/etth2_720.pt",
+        "sha256": "a2524e9880937bd562dc3b3e9a9e6ff29e18b9215084232268bbbe290f69fc37"
+      },
+      "2023/etth2_96": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2023/etth2_96.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2023/etth2_96.pt",
+        "sha256": "9298e61ec0b673bc428afeab857d80882717a33840e0271d91b5b6b30e2f0391"
+      },
+      "2023/ettm2_192": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2023/ettm2_192.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2023/ettm2_192.pt",
+        "sha256": "567a1a2bac6045a4be987aa89a402a43948e6da1aa947c35620468af88ec785a"
+      },
+      "2023/ettm2_336": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2023/ettm2_336.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2023/ettm2_336.pt",
+        "sha256": "2e61990bcfe4a2bb3a2662b1f87220e554b8d812e0d2dfe84cdbbea5fb6a4a57"
+      },
+      "2023/ettm2_720": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2023/ettm2_720.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2023/ettm2_720.pt",
+        "sha256": "2aed1d91bb48080003c95aac3125c1559e6b68f1058670b6671efe7852fbad4b"
+      },
+      "2023/ettm2_96": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2023/ettm2_96.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2023/ettm2_96.pt",
+        "sha256": "03536090302e38346589aa1b5ead1050558b647ccc14c6691c6ab20f45bc5cf7"
+      },
+      "2023/exchange_rate_192": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2023/exchange_rate_192.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2023/exchange_rate_192.pt",
+        "sha256": "65c386fdf7f1927c78e0fd5b449bbc9b45e892748d18d8c9b9cedf92acafbb86"
+      },
+      "2023/exchange_rate_336": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2023/exchange_rate_336.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2023/exchange_rate_336.pt",
+        "sha256": "1f611b1c87ce66426536f8ec82c60f774f17ae2538ba9b8dc69e8eeffc521a0f"
+      },
+      "2023/exchange_rate_720": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2023/exchange_rate_720.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2023/exchange_rate_720.pt",
+        "sha256": "cf7e8577aeb713182ecad98dc71099fb018771b0dcd7c538335a8fdd37a5137c"
+      },
+      "2023/exchange_rate_96": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2023/exchange_rate_96.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2023/exchange_rate_96.pt",
+        "sha256": "5b2acb630400288bd6f21289d17616db732081349a873bdefc050e1aed260892"
+      },
+      "2023/weather_192": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2023/weather_192.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2023/weather_192.pt",
+        "sha256": "2e6ecaf597c4bf1247f0113802bd98bc7655a613bd8480687658f51e316cee8c"
+      },
+      "2023/weather_336": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2023/weather_336.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2023/weather_336.pt",
+        "sha256": "5e89cdbfe10645d5e3676317a04fc6c4d2d180523211b4c2f83ad7aed79ada4b"
+      },
+      "2023/weather_720": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2023/weather_720.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2023/weather_720.pt",
+        "sha256": "c6efe31ef38b7b95fea23246248733596467ed190ff15ed3e177b47737418735"
+      },
+      "2023/weather_96": {
+        "record": "02_路线二_变量交互与低秩门控跨通道耦合/results/records/seed2023/weather_96.json",
+        "weight": "02_路线二_变量交互与低秩门控跨通道耦合/results/weights/seed2023/weather_96.pt",
+        "sha256": "4224c037d96dc1d376c00af0f202e817482561bc991c774bd87f0f2d9cda11d0"
+      }
+    },
+    "3": {
+      "2021/electricity_192": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2021/electricity_192.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2021/electricity_192.pt",
+        "sha256": "5f8ba0bfac0695ae2e02f9f8bfe16b0366bf9a60a233770f75855515eb4bc04c"
+      },
+      "2021/electricity_336": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2021/electricity_336.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2021/electricity_336.pt",
+        "sha256": "7ad1726ff44c9d5802702b15142208afdde5ee3720c83dc931dedd2efa5c8e08"
+      },
+      "2021/electricity_720": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2021/electricity_720.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2021/electricity_720.pt",
+        "sha256": "f9a71e17c94e5745ed36c10dccffdf47c63a0d5063a2d52ad53d93c423eec897"
+      },
+      "2021/electricity_96": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2021/electricity_96.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2021/electricity_96.pt",
+        "sha256": "e9e45895b3cab034f5be82decbce059e93898e8c0676b907940a64cae7651ec5"
+      },
+      "2021/etth1_192": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2021/etth1_192.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2021/etth1_192.pt",
+        "sha256": "1bcd0f4accf28a39bc905c19619dc4d01500652bbe69a41e271d565cd1c6dcc4"
+      },
+      "2021/etth1_336": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2021/etth1_336.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2021/etth1_336.pt",
+        "sha256": "c589db515f16bce17cef8a32565523554e3ab79ae555c133a2a2020528f348b4"
+      },
+      "2021/etth1_720": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2021/etth1_720.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2021/etth1_720.pt",
+        "sha256": "84be0fb1735a4830bf0da6528f67a9e42e03f186a870496226d9c2f87f6fb531"
+      },
+      "2021/etth1_96": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2021/etth1_96.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2021/etth1_96.pt",
+        "sha256": "0da43e3a6690fd6fb87cd04bcf91048f0528af2bde348c93abb9d7e406a1c750"
+      },
+      "2021/etth2_192": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2021/etth2_192.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2021/etth2_192.pt",
+        "sha256": "6cb8188e1d63af7487b3de1597587efc07020d0c91523d38379b0d05470d630c"
+      },
+      "2021/etth2_336": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2021/etth2_336.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2021/etth2_336.pt",
+        "sha256": "428409ad3ccd9f46d5ebde6e1fbb1ab4cb62af21e054bbf3d1df5619ee8814b4"
+      },
+      "2021/etth2_720": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2021/etth2_720.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2021/etth2_720.pt",
+        "sha256": "44a96fbef9593ff61ae24dfaa6a162c1ecbb2aa269efb9a9ea4903fb8d30ef0c"
+      },
+      "2021/etth2_96": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2021/etth2_96.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2021/etth2_96.pt",
+        "sha256": "cb2362d5c30cf3b7969bd4f47dddbcd88863ea9ad0825e771a8eca42309ef75f"
+      },
+      "2021/ettm1_192": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2021/ettm1_192.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2021/ettm1_192.pt",
+        "sha256": "bcd5cd621742d69f3e054a8e3dc34ace4379ce18c2fd0934d199fd9f39d4e0ed"
+      },
+      "2021/ettm1_336": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2021/ettm1_336.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2021/ettm1_336.pt",
+        "sha256": "32bd8c4a2d9bfc61fa0aa5a36a4966279f37c0e035d3a9f2addf844ab7967d4b"
+      },
+      "2021/ettm1_720": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2021/ettm1_720.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2021/ettm1_720.pt",
+        "sha256": "e95fc95c9580c9d2b8fe832276e0e55368e259f6c314b1b1d2695be5e6f3caee"
+      },
+      "2021/ettm1_96": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2021/ettm1_96.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2021/ettm1_96.pt",
+        "sha256": "a1407f347ad658f68dbf8be8a57032fbb1e7700fbb52288c4e26cec16e7ffc2e"
+      },
+      "2021/ettm2_192": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2021/ettm2_192.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2021/ettm2_192.pt",
+        "sha256": "1918ff275a9cc7b2731984772adc31feee845abbbe269ebe45ea6c88cd0994ea"
+      },
+      "2021/ettm2_336": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2021/ettm2_336.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2021/ettm2_336.pt",
+        "sha256": "cbf6ef0218bc004af8fb0e5856ffc38e66a4c96900cfda9d79e607b5b74432ce"
+      },
+      "2021/ettm2_720": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2021/ettm2_720.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2021/ettm2_720.pt",
+        "sha256": "5e05382f313d52d48b22dc204b9dcbf158d69bdbc4da0a7b6b4c971a9718dbab"
+      },
+      "2021/ettm2_96": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2021/ettm2_96.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2021/ettm2_96.pt",
+        "sha256": "7ff2bf3f0ff7f8395be154dbb37fd4a0fb5c6bd5240f1c38b53e9d8dc9dd80a7"
+      },
+      "2021/exchange_rate_192": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2021/exchange_rate_192.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2021/exchange_rate_192.pt",
+        "sha256": "23ca776c7c92c12c91e2834c264d3fadc99856beae3b545b1a6170d249a4b5e3"
+      },
+      "2021/exchange_rate_336": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2021/exchange_rate_336.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2021/exchange_rate_336.pt",
+        "sha256": "1a3c61dec8760420f74290d6f7a17ed7779cd70202d1299990ae026012eb9d6e"
+      },
+      "2021/exchange_rate_720": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2021/exchange_rate_720.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2021/exchange_rate_720.pt",
+        "sha256": "6ab8e0a5800726d4a48c79cefd1d397018e581dccab92b6bcaa4116baec3f256"
+      },
+      "2021/exchange_rate_96": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2021/exchange_rate_96.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2021/exchange_rate_96.pt",
+        "sha256": "bc1e2705022e6b791c99f0ca0659726b2d641b6e1abd00f8776a63c7e62d0c43"
+      },
+      "2021/ili_24": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2021/ili_24.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2021/ili_24.pt",
+        "sha256": "ebe3fdf421c63f0fbbeed045afde1a0ebdbfac126a8bc13079f9b5553aa86978"
+      },
+      "2021/ili_36": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2021/ili_36.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2021/ili_36.pt",
+        "sha256": "af0523c536718c2ab7155a80ba4f4984a7a7affe3c313a8f92f3a5e64564e61f"
+      },
+      "2021/ili_48": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2021/ili_48.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2021/ili_48.pt",
+        "sha256": "fa0c1cefda372eb89bf695570e5215cb424ede47f8d945f18852507acff346d3"
+      },
+      "2021/ili_60": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2021/ili_60.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2021/ili_60.pt",
+        "sha256": "86d861c7b0ac5c6ceb71f2464f5182a5218d0f65f7a9011d23fe92743ba28a9f"
+      },
+      "2021/traffic_192": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2021/traffic_192.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2021/traffic_192.pt",
+        "sha256": "40a8dc7425e634e787cdffb87fadd91661091a5450149d338f5db59f2eb88b9c"
+      },
+      "2021/traffic_336": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2021/traffic_336.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2021/traffic_336.pt",
+        "sha256": "5200322f22f1bdd716dacf5269616bd257638418dea408e0d5abec9e7abb8d33"
+      },
+      "2021/traffic_720": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2021/traffic_720.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2021/traffic_720.pt",
+        "sha256": "01c13e31834c5b6d931fc3001033c9a4e330bdf85e0f8874906c2c93a2c9ab17"
+      },
+      "2021/traffic_96": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2021/traffic_96.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2021/traffic_96.pt",
+        "sha256": "3523bdbf1503e473ba419990eba84fc99bd89f8bf7c2d7236339fdc5a1db53ae"
+      },
+      "2021/weather_192": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2021/weather_192.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2021/weather_192.pt",
+        "sha256": "d2eed6e5c39b66af7802a20c7d701709eff3bc30a226ba1c5dd80303bac5ba83"
+      },
+      "2021/weather_336": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2021/weather_336.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2021/weather_336.pt",
+        "sha256": "55d20ce533688dc4fcc2d016c465241d1322cd2951e18eab3b100d71d132660a"
+      },
+      "2021/weather_720": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2021/weather_720.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2021/weather_720.pt",
+        "sha256": "698199f4b86dda26a8822bfa3cf4eae854853ed58539cd921ec8647632e7eb09"
+      },
+      "2021/weather_96": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2021/weather_96.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2021/weather_96.pt",
+        "sha256": "e1b72ebfe2fba062f50f983c208e0b587da8af545bba36a7725742b80c33b422"
+      },
+      "2022/electricity_192": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2022/electricity_192.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2022/electricity_192.pt",
+        "sha256": "02fdf2c50227e12bc839511a552a5ee4a83d0e5cf8988fb537823da20380c684"
+      },
+      "2022/electricity_336": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2022/electricity_336.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2022/electricity_336.pt",
+        "sha256": "061c6af1fe1e27f306de4ba30cfe093bba7f285fe4fd823253670c9a2772f3d0"
+      },
+      "2022/electricity_720": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2022/electricity_720.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2022/electricity_720.pt",
+        "sha256": "e2fd19ea4ecd12dc5f634bc294073fc5ece58cf19023b01c647cf0b58a85fadb"
+      },
+      "2022/electricity_96": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2022/electricity_96.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2022/electricity_96.pt",
+        "sha256": "3a1152046cf7f2a8118543a0912a75c2ce7aa0016a244c80b367fd648963a4a0"
+      },
+      "2022/etth1_192": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2022/etth1_192.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2022/etth1_192.pt",
+        "sha256": "4cc9f7b874ed4f793338403a88b6945622e20332a01e60e585fdae9956a0eaee"
+      },
+      "2022/etth1_336": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2022/etth1_336.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2022/etth1_336.pt",
+        "sha256": "cb5979c41e0c746ac1b2da316923d59647e99a5f760ea45fba5fbc28134671b1"
+      },
+      "2022/etth1_720": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2022/etth1_720.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2022/etth1_720.pt",
+        "sha256": "4a163566616c57702dfa2a05de474356c386923beae9d081bce472860fe51615"
+      },
+      "2022/etth1_96": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2022/etth1_96.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2022/etth1_96.pt",
+        "sha256": "62b42c02c3bb21b708a39f98518cf33ac194603edf3bd647a3900fa156798ac2"
+      },
+      "2022/etth2_192": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2022/etth2_192.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2022/etth2_192.pt",
+        "sha256": "984c9a35b61251f07f42f2d328e5ab64e253e00c78e835d0cc189b91756d37a3"
+      },
+      "2022/etth2_336": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2022/etth2_336.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2022/etth2_336.pt",
+        "sha256": "e121110d5ef71329fe14611a154c36b67ae272baa25fb03e1c002cfe48f4104e"
+      },
+      "2022/etth2_720": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2022/etth2_720.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2022/etth2_720.pt",
+        "sha256": "1144e24aaeaba27830235711d8ab502144a294f0151d00b2e10ecb5bee6c771d"
+      },
+      "2022/etth2_96": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2022/etth2_96.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2022/etth2_96.pt",
+        "sha256": "4d796c63c9a2409a45ecea856eea59b8eb49705021868842bbc740d3d2aeb08b"
+      },
+      "2022/ettm2_192": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2022/ettm2_192.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2022/ettm2_192.pt",
+        "sha256": "d6c95b01f0c6b5ddc8639234405dc7581ea8b0e12729f62c996b9ed943864fc3"
+      },
+      "2022/ettm2_336": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2022/ettm2_336.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2022/ettm2_336.pt",
+        "sha256": "a414a2b70ab45277924da48e5bd9181d17d33baf490c098a7e85ba8042d652e3"
+      },
+      "2022/ettm2_720": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2022/ettm2_720.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2022/ettm2_720.pt",
+        "sha256": "e70e3ffbf470edc5377aa5b5d93bcc5a42e470b8eeab6cc830fe515b770436d2"
+      },
+      "2022/ettm2_96": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2022/ettm2_96.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2022/ettm2_96.pt",
+        "sha256": "2e0201f4c5f0755c7d7b09a83c86cd130d37c90cc9c582dc607a422da4ee9379"
+      },
+      "2022/exchange_rate_192": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2022/exchange_rate_192.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2022/exchange_rate_192.pt",
+        "sha256": "587cde72acf7a155409dcd938f72def371b7471cea1e17ba5595889bf59eb478"
+      },
+      "2022/exchange_rate_336": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2022/exchange_rate_336.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2022/exchange_rate_336.pt",
+        "sha256": "bcd44f9a80fbfdd4d367700cc0065c4046f01795bb6ffd4f6b584461975d4403"
+      },
+      "2022/exchange_rate_720": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2022/exchange_rate_720.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2022/exchange_rate_720.pt",
+        "sha256": "08d59c9112d800e09935af4353dc75b07495819c1b5bd1fea880c9f9181726ec"
+      },
+      "2022/exchange_rate_96": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2022/exchange_rate_96.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2022/exchange_rate_96.pt",
+        "sha256": "7fc68a726a1785f88da6f58072bdfe5355140220762324f1e1235819724f58fd"
+      },
+      "2022/weather_192": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2022/weather_192.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2022/weather_192.pt",
+        "sha256": "ad4be3f9f396c51aefb276d23010fcaaef88600bdc7c6a986bf52401b61996fa"
+      },
+      "2022/weather_336": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2022/weather_336.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2022/weather_336.pt",
+        "sha256": "a5b025948e6a7fd7345d8c9d81c206e60c665dd85b0674eaf733a9b1e0c2bbe7"
+      },
+      "2022/weather_720": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2022/weather_720.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2022/weather_720.pt",
+        "sha256": "553e6997477540f0f0015cfaa89afec64649aadd9a889490e32e2b7ab63a07a2"
+      },
+      "2022/weather_96": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2022/weather_96.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2022/weather_96.pt",
+        "sha256": "2b2f2bd3ec06a58b3956b8d6c0b02c64b08bc05ea706a9207440222c6e28b0d8"
+      },
+      "2023/electricity_192": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2023/electricity_192.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2023/electricity_192.pt",
+        "sha256": "26c0087d031a0e94a5e1c04f13f3a4a18ff5b2d300a3e115409bd48f91e0891e"
+      },
+      "2023/electricity_336": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2023/electricity_336.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2023/electricity_336.pt",
+        "sha256": "d8df2627b4e479402584352e00c6727cfddac1e672b26560fc1fc3ccc43d388e"
+      },
+      "2023/electricity_720": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2023/electricity_720.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2023/electricity_720.pt",
+        "sha256": "4504fc970fa080d0d86e0cbd53019f64fe59540a0db78304cc23e48b60e046f6"
+      },
+      "2023/electricity_96": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2023/electricity_96.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2023/electricity_96.pt",
+        "sha256": "81ed39e8b8969a6919e9200b7f2279fc990753904159bf7dee36419c494071ff"
+      },
+      "2023/etth1_192": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2023/etth1_192.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2023/etth1_192.pt",
+        "sha256": "585605e7c54048c9bbe86f127882966aa2091013535d4c6317d7a92758eca420"
+      },
+      "2023/etth1_336": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2023/etth1_336.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2023/etth1_336.pt",
+        "sha256": "9deac416212ee64ffbea7940e6a86b88c45ee6e3da138b07a5b0a33983497f93"
+      },
+      "2023/etth1_720": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2023/etth1_720.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2023/etth1_720.pt",
+        "sha256": "a51ad1f45c97b811da9c2bd300af94ea76fac0828d521d636a6fda6779429a07"
+      },
+      "2023/etth1_96": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2023/etth1_96.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2023/etth1_96.pt",
+        "sha256": "50dba12eb2833bea42592aed0186a1463926d26572edb696055c8bcfea414bad"
+      },
+      "2023/etth2_192": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2023/etth2_192.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2023/etth2_192.pt",
+        "sha256": "507ca8e931e662cb19b6a1e2f2d3f2320ab21d3efc8aa36a72906ece50d4a939"
+      },
+      "2023/etth2_336": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2023/etth2_336.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2023/etth2_336.pt",
+        "sha256": "167aef496777223b3798290a0669ab51445143860a52bd7c8f2959d75e46ce92"
+      },
+      "2023/etth2_720": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2023/etth2_720.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2023/etth2_720.pt",
+        "sha256": "da9ddeeb78a498008f82669c5447a6a26fdc49022cd9ec29754240a6f0b8fe96"
+      },
+      "2023/etth2_96": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2023/etth2_96.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2023/etth2_96.pt",
+        "sha256": "4be70b54d8f20ec2be01702ab296b74005b6edbc77f4d3e86ba54498d77ae2eb"
+      },
+      "2023/ettm2_192": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2023/ettm2_192.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2023/ettm2_192.pt",
+        "sha256": "5a57ce9d1d9fb56c7d1c46344b34a58d4d1078cd0e0d72983f7cc94ac6001fa7"
+      },
+      "2023/ettm2_336": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2023/ettm2_336.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2023/ettm2_336.pt",
+        "sha256": "f6468de6f98b825abaf36f46c2a829cf49b2d242b57812ce8fc548c5d62372a5"
+      },
+      "2023/ettm2_720": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2023/ettm2_720.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2023/ettm2_720.pt",
+        "sha256": "2719939f5c409701908e096101e4c237f73687b0c485fc724c4bfca6695a000c"
+      },
+      "2023/ettm2_96": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2023/ettm2_96.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2023/ettm2_96.pt",
+        "sha256": "ff51723eda8fb4f930831d2d7896684021944b9823572a82998cca9136fc5f3d"
+      },
+      "2023/exchange_rate_192": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2023/exchange_rate_192.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2023/exchange_rate_192.pt",
+        "sha256": "61075f7324816e2fbe179d0808f8fcff80e0ccdb560fba75dba14082e77c795a"
+      },
+      "2023/exchange_rate_336": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2023/exchange_rate_336.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2023/exchange_rate_336.pt",
+        "sha256": "acfdb979c97df6926ad3f7c65965328703c88efbdd577e3338f35a3c3d3b0bf7"
+      },
+      "2023/exchange_rate_720": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2023/exchange_rate_720.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2023/exchange_rate_720.pt",
+        "sha256": "18c42a38192f961bad32b0c3a8bc59950dd19f57279cf4929e2ecec19d1077a0"
+      },
+      "2023/exchange_rate_96": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2023/exchange_rate_96.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2023/exchange_rate_96.pt",
+        "sha256": "f185e512830c1b456b5b74353f4040eae2a274c2243565ef881131a8c23ee250"
+      },
+      "2023/weather_192": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2023/weather_192.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2023/weather_192.pt",
+        "sha256": "3403d33d0a56c2da54c8a3165ba632cca5f364128882991e75a3df1b8c5ea99f"
+      },
+      "2023/weather_336": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2023/weather_336.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2023/weather_336.pt",
+        "sha256": "2a4c1abe46e788c6406577c38db465cb3cb9e7b3cbb53a83bb08241676503b21"
+      },
+      "2023/weather_720": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2023/weather_720.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2023/weather_720.pt",
+        "sha256": "6b4ed6bb8d25470faf78f31e4bd7d67847413b6670ceadc0f80b937985008542"
+      },
+      "2023/weather_96": {
+        "record": "03_路线三_动态工况路由线性专家与去相关训练/results/records/seed2023/weather_96.json",
+        "weight": "03_路线三_动态工况路由线性专家与去相关训练/results/weights/seed2023/weather_96.pt",
+        "sha256": "11b7801c1782e2fa6a657b3e1f6d289580f0b7733945af4c5dd00569cc27a0ac"
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "dataset": "ili",
+  "horizon": 36,
+  "mse": 2.285261813311829,
+  "mae": 1.0682587512130568,
+  "test_windows": 158,
+  "best_epoch": 6,
+  "validation": [
+    0.4153990149497986,
+    0.31685495376586914,
+    0.2660646140575409,
+    0.2433701604604721,
+    0.2654043138027191,
+    0.2425490766763687,
+    0.2906932234764099,
+    0.26417282223701477,
+    0.269544780254364
+  ],
+  "seconds": 0.6,
+  "peak_mib": 18.0,
+  "config": {
+    "seq_len": 104,
+    "pred_len": 36,
+    "enc_in": 7,
+    "individual": false,
+    "data": "custom",
+    "file": "national_illness.csv",
+    "batch": 32,
+    "learning_rate": 0.01,
+    "lradj": "type1"
+  },
+  "seed": 2023
+}

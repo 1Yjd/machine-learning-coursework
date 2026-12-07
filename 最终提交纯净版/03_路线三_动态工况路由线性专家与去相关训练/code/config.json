@@ -1,0 +1,82 @@
+{
+  "version": "final",
+  "architecture": "A_bal_centered",
+  "test_data_used_for_design": false,
+  "experts": [
+    "fixed_recent_level",
+    "train_calibrated_centered_phase_fold",
+    "centered_multiscale_causal_trend_residual_linear"
+  ],
+  "anchor": "A=.5*last+.5*mean(last min(32,L)); zero learned parameters",
+  "centered_linear": {
+    "input": "u=x-A",
+    "output": "A+sum_s(W_residual_s*(u-M_s*u)+W_trend_s*M_s*u)",
+    "causal_widths": [
+      5,
+      25,
+      65
+    ],
+    "short_lookback_rule": "sort(unique(min(width,L)))",
+    "padding": "left_replicate_only",
+    "dense_maps": "two independent full L-to-H maps per scale, shared across channels",
+    "bias": false,
+    "initial_weight": "1/(number_of_scales*L)",
+    "initial_output": "visible_history_mean",
+    "forward_kernel": "compose fixed causal smoothing into one effective H-by-L map using weight prefix sums; one input GEMM",
+    "functional_scope": "linear in centered input; multiscale parameterization changes optimization, not nonlinear capacity"
+  },
+  "period": {
+    "train_windows_default": 128,
+    "actual_windows": "inherited runner passes logical batch as windows argument",
+    "detrend": true,
+    "hann": true,
+    "fft_length": "4*L",
+    "range": "3..floor(L/2)",
+    "nine_bin_power_threshold": 0.35,
+    "output": "A+(1+.25*tanh(g_h))*phase_fold(x-A)",
+    "invalid_fallback": "exact anchor",
+    "runtime": "precomputed history/future indices and inverse counts; one fixed-shape scatter/gather"
+  },
+  "router": {
+    "per_channel": true,
+    "shared_parameters": true,
+    "features": 10,
+    "hidden": 16,
+    "activation": "tanh",
+    "feature_definition": [
+      "log1p(short_std/full_std)",
+      "abs(full_slope)/full_std",
+      "abs(short_slope)/full_std",
+      "rms_diff/full_std",
+      "corr_lag1",
+      "corr_lag_min24_Ldiv3",
+      "abs(short_mean-full_mean)/full_std",
+      "abs(last-full_mean)/full_std",
+      "rms_second_diff/full_std",
+      "log1p(late_half_std/(early_half_std+late_half_std))"
+    ],
+    "normalization": "train_only_mean_std; std floor .05 applied to feature normalization",
+    "zero_variance_rule": "replace exact-zero denominator by 1; finite nan_to_num then clip",
+    "invariance": "per-channel affine transforms with nonzero scale, including negative scale; floating point tolerance applies",
+    "inference_floor": 0
+  },
+  "training_penalty": {
+    "auxiliary_centered_linear_MSE": 0.1,
+    "auxiliary_supported_phase_MSE": 0.1,
+    "negative_gate_entropy": 0.001,
+    "same_in_all_loss_arms": true,
+    "fast_path": "training_step(x,y)->(prediction,scalar_penalty)"
+  },
+  "components": "dict: experts[B,C,3,H], gates[B,C,3]",
+  "objectives": {
+    "mse": {
+      "freq": 0,
+      "diff": 0
+    },
+    "s11": {
+      "freq": 0.01,
+      "diff": 0.01
+    }
+  },
+  "selection": "Chronological validation MSE and structure gates"
+}

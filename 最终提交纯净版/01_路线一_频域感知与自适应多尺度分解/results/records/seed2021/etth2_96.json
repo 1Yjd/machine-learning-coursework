@@ -1,0 +1,50 @@
+{
+  "method": "route1",
+  "seed": 2021,
+  "mixture": [
+    0.07463791777011111,
+    0.49383493301048403
+  ],
+  "validation": {
+    "dataset": "etth2",
+    "horizon": 96,
+    "lookback": 336,
+    "channels": 7,
+    "params": 102028,
+    "trainable_params": 36591,
+    "train_seconds": 6.665611265227199,
+    "calibration_seconds": 1.3159096692688763,
+    "batch": 32,
+    "microbatch": 32,
+    "train_peak_mib": 36.662109375,
+    "eval_peak_mib": 47.455078125,
+    "physical_peak_mib": 434,
+    "inference_ms_per_microbatch": 4.223487854003906,
+    "best_epoch": 6,
+    "windows": 2785,
+    "MSE": 0.20310359650473628,
+    "MAE": 0.3084060553414137,
+    "gpu": 3
+  },
+  "test": {
+    "dataset": "etth2",
+    "horizon": 96,
+    "lookback": 336,
+    "channels": 7,
+    "params": 102028,
+    "trainable_params": 36591,
+    "train_seconds": 6.665611265227199,
+    "calibration_seconds": 1.3159096692688763,
+    "batch": 32,
+    "microbatch": 32,
+    "train_peak_mib": 36.662109375,
+    "eval_peak_mib": 14.8876953125,
+    "physical_peak_mib": 434,
+    "inference_ms_per_microbatch": 5.025792121887207,
+    "best_epoch": 6,
+    "windows": 2785,
+    "MSE": 0.27951373175941174,
+    "MAE": 0.338167821858741,
+    "gpu": 3
+  }
+}

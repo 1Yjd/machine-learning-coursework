@@ -1,0 +1,50 @@
+{
+  "method": "route1",
+  "seed": 2023,
+  "mixture": [
+    0.03695582639136424,
+    0.0
+  ],
+  "validation": {
+    "dataset": "electricity",
+    "horizon": 720,
+    "lookback": 336,
+    "channels": 321,
+    "params": 764762,
+    "trainable_params": 278749,
+    "train_seconds": 46.83148029912263,
+    "calibration_seconds": 3.735668853856623,
+    "batch": 16,
+    "microbatch": 4,
+    "train_peak_mib": 163.6513671875,
+    "eval_peak_mib": 186.099609375,
+    "physical_peak_mib": 748,
+    "inference_ms_per_microbatch": 1.391701380411784,
+    "best_epoch": 1,
+    "windows": 1913,
+    "MSE": 0.1715986118703636,
+    "MAE": 0.26892428073608876,
+    "gpu": 2
+  },
+  "test": {
+    "dataset": "electricity",
+    "horizon": 720,
+    "lookback": 336,
+    "channels": 321,
+    "params": 764762,
+    "trainable_params": 278749,
+    "train_seconds": 46.83148029912263,
+    "calibration_seconds": 3.735668853856623,
+    "batch": 16,
+    "microbatch": 4,
+    "train_peak_mib": 163.6513671875,
+    "eval_peak_mib": 92.43310546875,
+    "physical_peak_mib": 748,
+    "inference_ms_per_microbatch": 1.4105599721272786,
+    "best_epoch": 1,
+    "windows": 4541,
+    "MSE": 0.20307836625973863,
+    "MAE": 0.3000954308301625,
+    "gpu": 2
+  }
+}

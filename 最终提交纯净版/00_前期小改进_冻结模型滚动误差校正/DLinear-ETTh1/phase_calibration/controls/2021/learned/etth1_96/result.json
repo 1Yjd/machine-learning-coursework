@@ -1,0 +1,31 @@
+{
+  "dataset": "etth1",
+  "horizon": 96,
+  "mse": 0.3782163384176228,
+  "mae": 0.40006793917243066,
+  "test_windows": 2785,
+  "best_epoch": 4,
+  "validation": [
+    0.6974957324992651,
+    0.6633017385142973,
+    0.7037831109830703,
+    0.64105056414659,
+    0.6689656486456421,
+    0.6651031392059107,
+    0.6614465823118714
+  ],
+  "seconds": 9.6,
+  "peak_mib": 21.34,
+  "config": {
+    "seq_len": 336,
+    "pred_len": 96,
+    "enc_in": 7,
+    "individual": false,
+    "data": "ETTh1",
+    "file": "ETTh1.csv",
+    "batch": 32,
+    "learning_rate": 0.005,
+    "lradj": "type1"
+  },
+  "seed": 2021
+}

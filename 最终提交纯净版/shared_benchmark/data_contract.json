@@ -1,0 +1,137 @@
+{
+  "electricity": {
+    "file": "electricity.csv",
+    "sha256": "7e45845d54c5219bad0ae6bc1b5316cf8ff9cead5d33fa998a5a51c2e4a497ad",
+    "rows": 26304,
+    "train_end": 18412,
+    "val_end": 21044,
+    "test_end": 26304,
+    "lookback": 336,
+    "horizons": [
+      96,
+      192,
+      336,
+      720
+    ]
+  },
+  "etth1": {
+    "file": "ETTh1.csv",
+    "sha256": "f18de3ad269cef59bb07b5438d79bb3042d3be49bdeecf01c1cd6d29695ee066",
+    "rows": 17420,
+    "train_end": 8640,
+    "val_end": 11520,
+    "test_end": 14400,
+    "lookback": 336,
+    "horizons": [
+      96,
+      192,
+      336,
+      720
+    ]
+  },
+  "etth2": {
+    "file": "ETTh2.csv",
+    "sha256": "a3dc2c597b9218c7ce1cd55eb77b283fd459a1d09d753063f944967dd6b9218b",
+    "rows": 17420,
+    "train_end": 8640,
+    "val_end": 11520,
+    "test_end": 14400,
+    "lookback": 336,
+    "horizons": [
+      96,
+      192,
+      336,
+      720
+    ]
+  },
+  "ettm1": {
+    "file": "ETTm1.csv",
+    "sha256": "6ce1759b1a18e3328421d5d75fadcb316c449fcd7cec32820c8dafda71986c9e",
+    "rows": 69680,
+    "train_end": 34560,
+    "val_end": 46080,
+    "test_end": 57600,
+    "lookback": 336,
+    "horizons": [
+      96,
+      192,
+      336,
+      720
+    ]
+  },
+  "ettm2": {
+    "file": "ETTm2.csv",
+    "sha256": "db973ca252c6410a30d0469b13d696cf919648d0f3fd588c60f03fdbdbadd1fd",
+    "rows": 69680,
+    "train_end": 34560,
+    "val_end": 46080,
+    "test_end": 57600,
+    "lookback": 336,
+    "horizons": [
+      96,
+      192,
+      336,
+      720
+    ]
+  },
+  "exchange_rate": {
+    "file": "exchange_rate.csv",
+    "sha256": "48b4d9d3d508f5104162e85b9a6042e3557fde11aa9f2944eba8c0d0efc89842",
+    "rows": 7588,
+    "train_end": 5311,
+    "val_end": 6071,
+    "test_end": 7588,
+    "lookback": 336,
+    "horizons": [
+      96,
+      192,
+      336,
+      720
+    ]
+  },
+  "ili": {
+    "file": "national_illness.csv",
+    "sha256": "93601f64d2566dc796ca4305adad8b8560c2db1a1ff04543c3bd813a7263570a",
+    "rows": 966,
+    "train_end": 676,
+    "val_end": 773,
+    "test_end": 966,
+    "lookback": 104,
+    "horizons": [
+      24,
+      36,
+      48,
+      60
+    ]
+  },
+  "traffic": {
+    "file": "traffic.csv",
+    "sha256": "cb06463d56fa17d87f47027cd9389ceae82a69eddee51cdb61480e120dab0b16",
+    "rows": 17544,
+    "train_end": 12280,
+    "val_end": 14036,
+    "test_end": 17544,
+    "lookback": 336,
+    "horizons": [
+      96,
+      192,
+      336,
+      720
+    ]
+  },
+  "weather": {
+    "file": "weather.csv",
+    "sha256": "34ee981d07313e51da2a50bb600072c8ae4a69cb4b0651f4cb93a069d7a2ba63",
+    "rows": 52696,
+    "train_end": 36887,
+    "val_end": 42157,
+    "test_end": 52696,
+    "lookback": 336,
+    "horizons": [
+      96,
+      192,
+      336,
+      720
+    ]
+  }
+}

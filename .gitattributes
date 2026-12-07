@@ -1,0 +1,16 @@
+* -text
+最终提交纯净版/00_前期小改进_冻结模型滚动误差校正/DLinear-ETTh1/LTSF-Linear/dataset/traffic.csv filter=lfs diff=lfs merge=lfs -text
+最终提交纯净版/00_前期小改进_冻结模型滚动误差校正/DLinear-ETTh1/structured_forecast/electricity_720.pt filter=lfs diff=lfs merge=lfs -text
+最终提交纯净版/00_前期小改进_冻结模型滚动误差校正/DLinear-ETTh1/structured_forecast/traffic_336.pt filter=lfs diff=lfs merge=lfs -text
+完整科研过程原版/00_前期小改进_冻结模型滚动误差校正/DLinear-ETTh1/structured_forecast/electricity_720.pt filter=lfs diff=lfs merge=lfs -text
+完整科研过程原版/00_前期小改进_冻结模型滚动误差校正/DLinear-ETTh1/structured_forecast/traffic_336.pt filter=lfs diff=lfs merge=lfs -text
+完整科研过程原版/shared_benchmark/datasets/electricity.csv filter=lfs diff=lfs merge=lfs -text
+完整科研过程原版/shared_benchmark/datasets/traffic.csv filter=lfs diff=lfs merge=lfs -text
+最终提交纯净版/00_前期小改进_冻结模型滚动误差校正/DLinear-ETTh1/structured_forecast/traffic_720.pt filter=lfs diff=lfs merge=lfs -text
+最终提交纯净版/00_前期小改进_冻结模型滚动误差校正/DLinear-ETTh1/structured_forecast/traffic_192.pt filter=lfs diff=lfs merge=lfs -text
+完整科研过程原版/00_前期小改进_冻结模型滚动误差校正/DLinear-ETTh1/LTSF-Linear/dataset/traffic.csv filter=lfs diff=lfs merge=lfs -text
+完整科研过程原版/00_前期小改进_冻结模型滚动误差校正/DLinear-ETTh1/structured_forecast/traffic_192.pt filter=lfs diff=lfs merge=lfs -text
+完整科研过程原版/00_前期小改进_冻结模型滚动误差校正/DLinear-ETTh1/structured_forecast/traffic_720.pt filter=lfs diff=lfs merge=lfs -text
+最终提交纯净版/00_前期小改进_冻结模型滚动误差校正/DLinear-ETTh1/LTSF-Linear/dataset/electricity.csv filter=lfs diff=lfs merge=lfs -text
+完整科研过程原版/00_前期小改进_冻结模型滚动误差校正/DLinear-ETTh1.zip filter=lfs diff=lfs merge=lfs -text
+完整科研过程原版/00_前期小改进_冻结模型滚动误差校正/DLinear-ETTh1/LTSF-Linear/dataset/electricity.csv filter=lfs diff=lfs merge=lfs -text
